@@ -5,23 +5,23 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2026-11-30T10:35:15.637Z</updated>
+  <updated>2026-11-30T23:42:08.706Z</updated>
   <entry>
     <id>https://github.com/trustno1-coder/VIctory-NVIDIA</id>
     <title>trustno1-coder/VIctory-NVIDIA</title>
     <link href="https://github.com/trustno1-coder/VIctory-NVIDIA"/>
-    <updated>2026-11-29T22:54:50.000Z</updated>
+    <updated>2026-11-30T23:38:23.000Z</updated>
     <published>2026-11-25T23:35:29.000Z</published>
-    <summary>VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included. — ★ 10074 (2447.3/day)</summary>
+    <summary>VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included. — ★ 10849 (2164.4/day)</summary>
     <author><name>trustno1-coder</name></author>
   </entry>
   <entry>
     <id>https://github.com/gary23w/f-ck_data_brokers</id>
     <title>gary23w/f-ck_data_brokers</title>
     <link href="https://github.com/gary23w/f-ck_data_brokers"/>
-    <updated>2026-11-30T10:25:21.000Z</updated>
+    <updated>2026-11-30T23:31:18.000Z</updated>
     <published>2026-11-26T17:53:07.000Z</published>
-    <summary>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. — ★ 2699 (997.8/day)</summary>
+    <summary>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. — ★ 3294 (1022.8/day)</summary>
     <author><name>gary23w</name></author>
   </entry>
   <entry>
@@ -30,17 +30,62 @@
     <link href="https://github.com/Reukix/Reloc"/>
     <updated>2026-11-30T07:42:12.000Z</updated>
     <published>2026-11-25T17:29:48.000Z</published>
-    <summary>iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) — ★ 3784 (857.6/day)</summary>
+    <summary>iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) — ★ 4023 (742.1/day)</summary>
     <author><name>Reukix</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/stonemillkeystone33/nsp-box-emulator-x64</id>
+    <title>stonemillkeystone33/nsp-box-emulator-x64</title>
+    <link href="https://github.com/stonemillkeystone33/nsp-box-emulator-x64"/>
+    <updated>2026-11-30T20:31:34.000Z</updated>
+    <published>2026-11-30T20:31:14.000Z</published>
+    <summary>NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator — ★ 686 (686.0/day)</summary>
+    <author><name>stonemillkeystone33</name></author>
   </entry>
   <entry>
     <id>https://github.com/alesha-pro/llm.asm</id>
     <title>alesha-pro/llm.asm</title>
     <link href="https://github.com/alesha-pro/llm.asm"/>
-    <updated>2026-11-29T19:35:30.000Z</updated>
+    <updated>2026-11-30T22:36:07.000Z</updated>
     <published>2026-11-25T07:28:51.000Z</published>
-    <summary>Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. — ★ 3904 (742.5/day)</summary>
+    <summary>Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. — ★ 4187 (680.7/day)</summary>
     <author><name>alesha-pro</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/oatraven/pro-tools-audio-x64</id>
+    <title>oatraven/pro-tools-audio-x64</title>
+    <link href="https://github.com/oatraven/pro-tools-audio-x64"/>
+    <updated>2026-11-30T07:12:50.000Z</updated>
+    <published>2026-11-30T07:12:27.000Z</published>
+    <summary>Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools — ★ 675 (675.0/day)</summary>
+    <author><name>oatraven</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/EchoStretch/kstuff-ng</id>
+    <title>EchoStretch/kstuff-ng</title>
+    <link href="https://github.com/EchoStretch/kstuff-ng"/>
+    <updated>2026-11-30T20:01:30.000Z</updated>
+    <published>2026-11-30T01:52:39.000Z</published>
+    <summary>No description. — ★ 656 (656.0/day)</summary>
+    <author><name>EchoStretch</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Wangdev0/ebti</id>
+    <title>Wangdev0/ebti</title>
+    <link href="https://github.com/Wangdev0/ebti"/>
+    <updated>2026-11-30T17:12:00.000Z</updated>
+    <published>2026-11-30T16:12:36.000Z</published>
+    <summary>Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. — ★ 634 (634.0/day)</summary>
+    <author><name>Wangdev0</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/chunkbuffer/gemma-3-local-ai-win64</id>
+    <title>chunkbuffer/gemma-3-local-ai-win64</title>
+    <link href="https://github.com/chunkbuffer/gemma-3-local-ai-win64"/>
+    <updated>2026-11-30T02:41:36.000Z</updated>
+    <published>2026-11-30T02:41:13.000Z</published>
+    <summary>Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI — ★ 619 (619.0/day)</summary>
+    <author><name>chunkbuffer</name></author>
   </entry>
   <entry>
     <id>https://github.com/egretprairie62787/solana-bot-cli</id>
@@ -48,26 +93,26 @@
     <link href="https://github.com/egretprairie62787/solana-bot-cli"/>
     <updated>2026-11-30T04:27:49.000Z</updated>
     <published>2026-11-30T04:27:26.000Z</published>
-    <summary>Solana — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v2.4.5). — ★ 707 (707.0/day)</summary>
+    <summary>Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana — ★ 598 (598.0/day)</summary>
     <author><name>egretprairie62787</name></author>
   </entry>
   <entry>
     <id>https://github.com/nexu-io/opengame</id>
     <title>nexu-io/opengame</title>
     <link href="https://github.com/nexu-io/opengame"/>
-    <updated>2026-11-30T10:30:15.000Z</updated>
+    <updated>2026-11-30T20:04:29.000Z</updated>
     <published>2026-11-25T10:35:45.000Z</published>
-    <summary>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more). — ★ 3924 (700.8/day)</summary>
+    <summary>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more). — ★ 4101 (597.2/day)</summary>
     <author><name>nexu-io</name></author>
   </entry>
   <entry>
-    <id>https://github.com/clipy-recorder/clipy</id>
-    <title>clipy-recorder/clipy</title>
-    <link href="https://github.com/clipy-recorder/clipy"/>
-    <updated>2026-11-30T10:23:53.000Z</updated>
-    <published>2026-11-22T16:08:49.000Z</published>
-    <summary>The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. — ★ 1565 (696.7/day)</summary>
-    <author><name>clipy-recorder</name></author>
+    <id>https://github.com/DeadInternetStudios/100x-engineer-skill</id>
+    <title>DeadInternetStudios/100x-engineer-skill</title>
+    <link href="https://github.com/DeadInternetStudios/100x-engineer-skill"/>
+    <updated>2026-11-30T22:24:58.000Z</updated>
+    <published>2026-11-23T11:06:07.000Z</published>
+    <summary>100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code — ★ 2867 (590.2/day)</summary>
+    <author><name>DeadInternetStudios</name></author>
   </entry>
   <entry>
     <id>https://github.com/douglas3554/uniswap-v4-mev-bot</id>
@@ -75,188 +120,80 @@
     <link href="https://github.com/douglas3554/uniswap-v4-mev-bot"/>
     <updated>2026-11-30T04:20:59.000Z</updated>
     <published>2026-11-30T04:20:36.000Z</published>
-    <summary>Uniswap V4 MEV Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v1.5.8). — ★ 696 (696.0/day)</summary>
+    <summary>Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 MEV Bot — ★ 583 (583.0/day)</summary>
     <author><name>douglas3554</name></author>
   </entry>
   <entry>
-    <id>https://github.com/DeadInternetStudios/100x-engineer-skill</id>
-    <title>DeadInternetStudios/100x-engineer-skill</title>
-    <link href="https://github.com/DeadInternetStudios/100x-engineer-skill"/>
-    <updated>2026-11-30T09:59:50.000Z</updated>
-    <published>2026-11-23T11:06:07.000Z</published>
-    <summary>100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code — ★ 2584 (617.6/day)</summary>
-    <author><name>DeadInternetStudios</name></author>
+    <id>https://github.com/clipy-recorder/clipy</id>
+    <title>clipy-recorder/clipy</title>
+    <link href="https://github.com/clipy-recorder/clipy"/>
+    <updated>2026-11-30T21:13:15.000Z</updated>
+    <published>2026-11-22T16:08:49.000Z</published>
+    <summary>The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. — ★ 1714 (580.1/day)</summary>
+    <author><name>clipy-recorder</name></author>
   </entry>
   <entry>
-    <id>https://github.com/sol1560/Captae</id>
-    <title>sol1560/Captae</title>
-    <link href="https://github.com/sol1560/Captae"/>
-    <updated>2026-11-30T10:18:06.000Z</updated>
-    <published>2026-11-26T17:28:47.000Z</published>
-    <summary>Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants — ★ 1425 (585.6/day)</summary>
-    <author><name>sol1560</name></author>
+    <id>https://github.com/sparktart87/localsend-pro</id>
+    <title>sparktart87/localsend-pro</title>
+    <link href="https://github.com/sparktart87/localsend-pro"/>
+    <updated>2026-11-30T03:08:10.000Z</updated>
+    <published>2026-11-30T03:07:47.000Z</published>
+    <summary>LocalSend, LocalSend Download Free Windows x64, LocalSend Pro Portable Setup Studio Edition, Localsend — ★ 556 (556.0/day)</summary>
+    <author><name>sparktart87</name></author>
   </entry>
   <entry>
-    <id>https://github.com/Mata60/jupiter-trading-bot</id>
-    <title>Mata60/jupiter-trading-bot</title>
-    <link href="https://github.com/Mata60/jupiter-trading-bot"/>
-    <updated>2026-11-30T04:19:22.000Z</updated>
-    <published>2026-11-30T04:19:01.000Z</published>
-    <summary>Jupiter — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v2.8.6). — ★ 562 (562.0/day)</summary>
-    <author><name>Mata60</name></author>
+    <id>https://github.com/umbra527/windows-multi-store-game-launcher</id>
+    <title>umbra527/windows-multi-store-game-launcher</title>
+    <link href="https://github.com/umbra527/windows-multi-store-game-launcher"/>
+    <updated>2026-11-29T11:52:11.000Z</updated>
+    <published>2026-11-29T11:51:24.000Z</published>
+    <summary>Free open-source Windows game launcher for Epic Games, GOG and Amazon Games libraries in one desktop app. — ★ 818 (547.7/day)</summary>
+    <author><name>umbra527</name></author>
   </entry>
   <entry>
-    <id>https://github.com/gokayfem/glsl-studies</id>
-    <title>gokayfem/glsl-studies</title>
-    <link href="https://github.com/gokayfem/glsl-studies"/>
-    <updated>2026-11-30T10:29:17.000Z</updated>
-    <published>2026-11-27T09:15:43.000Z</published>
-    <summary>367 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview. — ★ 727 (480.2/day)</summary>
-    <author><name>gokayfem</name></author>
+    <id>https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit</id>
+    <title>Wispbyte8777/unreal-engine-lua-modding-toolkit</title>
+    <link href="https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit"/>
+    <updated>2026-11-29T12:04:11.000Z</updated>
+    <published>2026-11-29T12:03:33.000Z</published>
+    <summary>Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit. — ★ 810 (545.4/day)</summary>
+    <author><name>Wispbyte8777</name></author>
   </entry>
   <entry>
-    <id>https://github.com/mocasus/unprompted</id>
-    <title>mocasus/unprompted</title>
-    <link href="https://github.com/mocasus/unprompted"/>
-    <updated>2026-11-30T05:36:29.000Z</updated>
-    <published>2026-11-29T15:09:21.000Z</published>
-    <summary>Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents — ★ 460 (460.0/day)</summary>
-    <author><name>mocasus</name></author>
+    <id>https://github.com/statorwander4815/reaper-daw</id>
+    <title>statorwander4815/reaper-daw</title>
+    <link href="https://github.com/statorwander4815/reaper-daw"/>
+    <updated>2026-11-30T17:02:11.000Z</updated>
+    <published>2026-11-30T01:11:13.000Z</published>
+    <summary>Reaper Daw, Reaper Daw Windows, Reaper Daw, Reaper — ★ 545 (545.0/day)</summary>
+    <author><name>statorwander4815</name></author>
   </entry>
   <entry>
-    <id>https://github.com/sienna247/binance-trading-bot-sniper</id>
-    <title>sienna247/binance-trading-bot-sniper</title>
-    <link href="https://github.com/sienna247/binance-trading-bot-sniper"/>
-    <updated>2026-11-30T04:24:55.000Z</updated>
-    <published>2026-11-30T04:24:33.000Z</published>
-    <summary>Binance Trading Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v3.6.5). — ★ 457 (457.0/day)</summary>
-    <author><name>sienna247</name></author>
+    <id>https://github.com/Kite725/doom-engine-windows</id>
+    <title>Kite725/doom-engine-windows</title>
+    <link href="https://github.com/Kite725/doom-engine-windows"/>
+    <updated>2026-11-29T11:19:03.000Z</updated>
+    <published>2026-11-29T11:15:25.000Z</published>
+    <summary>Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support. — ★ 824 (542.6/day)</summary>
+    <author><name>Kite725</name></author>
   </entry>
   <entry>
-    <id>https://github.com/marblekilnwork/metamask-sniper-bot</id>
-    <title>marblekilnwork/metamask-sniper-bot</title>
-    <link href="https://github.com/marblekilnwork/metamask-sniper-bot"/>
-    <updated>2026-11-30T04:27:46.000Z</updated>
-    <published>2026-11-30T04:27:25.000Z</published>
-    <summary>MetaMask — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v3.6.9). — ★ 444 (444.0/day)</summary>
-    <author><name>marblekilnwork</name></author>
+    <id>https://github.com/xeno131747/unreal-engine-archive-explorer</id>
+    <title>xeno131747/unreal-engine-archive-explorer</title>
+    <link href="https://github.com/xeno131747/unreal-engine-archive-explorer"/>
+    <updated>2026-11-29T11:56:26.000Z</updated>
+    <published>2026-11-29T11:55:07.000Z</published>
+    <summary>Free Windows Unreal Engine 4 &amp; 5 archive viewer to browse PAK files, inspect game assets, preview 3D models and export textures. — ★ 809 (542.6/day)</summary>
+    <author><name>xeno131747</name></author>
   </entry>
   <entry>
-    <id>https://github.com/beautifulrem/tdl-next</id>
-    <title>beautifulrem/tdl-next</title>
-    <link href="https://github.com/beautifulrem/tdl-next"/>
-    <updated>2026-11-30T09:08:33.000Z</updated>
-    <published>2026-11-26T17:00:03.000Z</published>
-    <summary>A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. — ★ 1104 (443.4/day)</summary>
-    <author><name>beautifulrem</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/xikhar/papercraft</id>
-    <title>xikhar/papercraft</title>
-    <link href="https://github.com/xikhar/papercraft"/>
-    <updated>2026-11-28T00:04:30.000Z</updated>
-    <published>2026-11-21T00:29:56.000Z</published>
-    <summary>Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style — ★ 1953 (429.5/day)</summary>
-    <author><name>xikhar</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/EchoStretch/kstuff-ng</id>
-    <title>EchoStretch/kstuff-ng</title>
-    <link href="https://github.com/EchoStretch/kstuff-ng"/>
-    <updated>2026-11-30T09:14:54.000Z</updated>
-    <published>2026-11-30T01:52:39.000Z</published>
-    <summary>No description. — ★ 391 (391.0/day)</summary>
-    <author><name>EchoStretch</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Nwflower/Reims-Go</id>
-    <title>Nwflower/Reims-Go</title>
-    <link href="https://github.com/Nwflower/Reims-Go"/>
-    <updated>2026-11-30T09:50:44.000Z</updated>
-    <published>2026-11-28T10:38:22.000Z</published>
-    <summary>Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机 — ★ 771 (385.9/day)</summary>
-    <author><name>Nwflower</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/hawkwarder/meteora-sniper-bot-trading</id>
-    <title>hawkwarder/meteora-sniper-bot-trading</title>
-    <link href="https://github.com/hawkwarder/meteora-sniper-bot-trading"/>
-    <updated>2026-11-30T04:20:15.000Z</updated>
-    <published>2026-11-30T04:19:54.000Z</published>
-    <summary>Meteora Sniper Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v3.2.4). — ★ 381 (381.0/day)</summary>
-    <author><name>hawkwarder</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/4lwayz/portwatch-vi</id>
-    <title>4lwayz/portwatch-vi</title>
-    <link href="https://github.com/4lwayz/portwatch-vi"/>
-    <updated>2026-11-30T10:03:32.000Z</updated>
-    <published>2026-11-21T23:16:41.000Z</published>
-    <summary>Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily. — ★ 7781 (375.4/day)</summary>
-    <author><name>4lwayz</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Hayden72/meteora-sniper-bot</id>
-    <title>Hayden72/meteora-sniper-bot</title>
-    <link href="https://github.com/Hayden72/meteora-sniper-bot"/>
-    <updated>2026-11-30T04:20:19.000Z</updated>
-    <published>2026-11-30T04:19:55.000Z</published>
-    <summary>Meteora — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v3.1.2). — ★ 370 (370.0/day)</summary>
-    <author><name>Hayden72</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/morainefailover5640/rabby-wallet-bot-cli</id>
-    <title>morainefailover5640/rabby-wallet-bot-cli</title>
-    <link href="https://github.com/morainefailover5640/rabby-wallet-bot-cli"/>
-    <updated>2026-11-30T04:28:24.000Z</updated>
-    <published>2026-11-30T04:28:03.000Z</published>
-    <summary>Rabby Wallet — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v1.2.5). — ★ 330 (330.0/day)</summary>
-    <author><name>morainefailover5640</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/submoduleharbor/bullx-sniper-bot</id>
-    <title>submoduleharbor/bullx-sniper-bot</title>
-    <link href="https://github.com/submoduleharbor/bullx-sniper-bot"/>
-    <updated>2026-11-30T04:21:01.000Z</updated>
-    <published>2026-11-30T04:20:31.000Z</published>
-    <summary>BullX — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v3.3.5). — ★ 322 (322.0/day)</summary>
-    <author><name>submoduleharbor</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/gable81/gmgn-sniper-bot-mev-x64</id>
-    <title>gable81/gmgn-sniper-bot-mev-x64</title>
-    <link href="https://github.com/gable81/gmgn-sniper-bot-mev-x64"/>
-    <updated>2026-11-30T02:13:39.000Z</updated>
-    <published>2026-11-30T02:13:18.000Z</published>
-    <summary>GMGN Sniper Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v2.1.7). — ★ 317 (317.0/day)</summary>
-    <author><name>gable81</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/astridhopkins/raydium-liquidity-sniper-bot-cli</id>
-    <title>astridhopkins/raydium-liquidity-sniper-bot-cli</title>
-    <link href="https://github.com/astridhopkins/raydium-liquidity-sniper-bot-cli"/>
-    <updated>2026-11-30T04:19:17.000Z</updated>
-    <published>2026-11-30T04:18:57.000Z</published>
-    <summary>Raydium Liquidity Sniper — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v3.0.7). — ★ 315 (315.0/day)</summary>
-    <author><name>astridhopkins</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/INK-Q/agy-fast</id>
-    <title>INK-Q/agy-fast</title>
-    <link href="https://github.com/INK-Q/agy-fast"/>
-    <updated>2026-11-30T09:00:56.000Z</updated>
-    <published>2026-11-19T04:58:46.000Z</published>
-    <summary>Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs. — ★ 2836 (306.0/day)</summary>
-    <author><name>INK-Q</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/xenonindex/photon-sol-mev-bot</id>
-    <title>xenonindex/photon-sol-mev-bot</title>
-    <link href="https://github.com/xenonindex/photon-sol-mev-bot"/>
-    <updated>2026-11-30T04:20:16.000Z</updated>
-    <published>2026-11-30T04:19:55.000Z</published>
-    <summary>Photon Sol — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v3.3.3). — ★ 305 (305.0/day)</summary>
-    <author><name>xenonindex</name></author>
+    <id>https://github.com/loop474/league-of-legends-client-toolkit</id>
+    <title>loop474/league-of-legends-client-toolkit</title>
+    <link href="https://github.com/loop474/league-of-legends-client-toolkit"/>
+    <updated>2026-11-29T12:06:01.000Z</updated>
+    <published>2026-11-29T12:05:18.000Z</published>
+    <summary>Free open-source League of Legends client manager, LCU API toolkit, automation and desktop utilities for Windows. — ★ 804 (541.8/day)</summary>
+    <author><name>loop474</name></author>
   </entry>
   <entry>
     <id>https://github.com/elkar84/openxcom-windows-strategy-game</id>
@@ -264,16 +201,79 @@
     <link href="https://github.com/elkar84/openxcom-windows-strategy-game"/>
     <updated>2026-11-29T10:47:50.000Z</updated>
     <published>2026-11-29T10:47:08.000Z</published>
-    <summary>Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-based combat, tactical missions and mod support. — ★ 299 (299.0/day)</summary>
+    <summary>Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-based combat, tactical missions and mod support. — ★ 833 (541.5/day)</summary>
     <author><name>elkar84</name></author>
   </entry>
   <entry>
-    <id>https://github.com/Nova0684/ffxiv-windows-launcher</id>
-    <title>Nova0684/ffxiv-windows-launcher</title>
-    <link href="https://github.com/Nova0684/ffxiv-windows-launcher"/>
-    <updated>2026-11-29T10:35:23.000Z</updated>
-    <published>2026-11-29T10:34:54.000Z</published>
-    <summary>Free open-source FFXIV launcher for Windows with faster login, auto-login, Discord integration and game enhancements. — ★ 299 (298.9/day)</summary>
-    <author><name>Nova0684</name></author>
+    <id>https://github.com/zephyr-85/windows-dlss-fsr-xess-manager</id>
+    <title>zephyr-85/windows-dlss-fsr-xess-manager</title>
+    <link href="https://github.com/zephyr-85/windows-dlss-fsr-xess-manager"/>
+    <updated>2026-11-29T11:57:58.000Z</updated>
+    <published>2026-11-29T11:57:27.000Z</published>
+    <summary>Free Windows GUI to download, manage, and swap NVIDIA DLSS, AMD FSR, and Intel XeSS game upscaling DLLs. — ★ 805 (540.5/day)</summary>
+    <author><name>zephyr-85</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/rowanbyte83/windows-volume-mixer</id>
+    <title>rowanbyte83/windows-volume-mixer</title>
+    <link href="https://github.com/rowanbyte83/windows-volume-mixer"/>
+    <updated>2026-11-29T12:02:30.000Z</updated>
+    <published>2026-11-29T12:01:56.000Z</published>
+    <summary>Free Windows volume mixer to control app audio, manage playback devices, and customize sound settings. — ★ 796 (535.6/day)</summary>
+    <author><name>rowanbyte83</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/willowlab1083/roblox-enhanced-launcher</id>
+    <title>willowlab1083/roblox-enhanced-launcher</title>
+    <link href="https://github.com/willowlab1083/roblox-enhanced-launcher"/>
+    <updated>2026-11-29T11:43:47.000Z</updated>
+    <published>2026-11-29T11:43:15.000Z</published>
+    <summary>Free open-source Roblox launcher for Windows with custom settings, game mods, Discord Rich Presence and more. — ★ 802 (534.9/day)</summary>
+    <author><name>willowlab1083</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/neo5415/riot-game-offline-presence-manager</id>
+    <title>neo5415/riot-game-offline-presence-manager</title>
+    <link href="https://github.com/neo5415/riot-game-offline-presence-manager"/>
+    <updated>2026-11-29T12:07:15.000Z</updated>
+    <published>2026-11-29T12:06:51.000Z</published>
+    <summary>Free Windows app to appear offline in League of Legends, VALORANT and Legends of Runeterra. — ★ 793 (534.8/day)</summary>
+    <author><name>neo5415</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/vigil-47/unified-game-library-launcher</id>
+    <title>vigil-47/unified-game-library-launcher</title>
+    <link href="https://github.com/vigil-47/unified-game-library-launcher"/>
+    <updated>2026-11-29T11:54:04.000Z</updated>
+    <published>2026-11-29T11:53:29.000Z</published>
+    <summary>Free open-source Windows game library manager and launcher for PC games, emulators, and gaming platforms. — ★ 797 (534.1/day)</summary>
+    <author><name>vigil-47</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Willow-01409/windows-handheld-gaming-companion</id>
+    <title>Willow-01409/windows-handheld-gaming-companion</title>
+    <link href="https://github.com/Willow-01409/windows-handheld-gaming-companion"/>
+    <updated>2026-11-29T10:56:32.000Z</updated>
+    <published>2026-11-29T10:55:34.000Z</published>
+    <summary>Free open-source Windows handheld gaming utility with gyro controls, gamepad mapping, controller profiles and performance tools. — ★ 816 (532.5/day)</summary>
+    <author><name>Willow-01409</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/peak21/openttd-transport-tycoon-simulation</id>
+    <title>peak21/openttd-transport-tycoon-simulation</title>
+    <link href="https://github.com/peak21/openttd-transport-tycoon-simulation"/>
+    <updated>2026-11-29T11:23:59.000Z</updated>
+    <published>2026-11-29T11:23:02.000Z</published>
+    <summary>Free open-source transport tycoon and business simulation game for Windows with trains, road vehicles, ships and aircraft. — ★ 803 (530.6/day)</summary>
+    <author><name>peak21</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/ghost075364/luau-windows-runtime</id>
+    <title>ghost075364/luau-windows-runtime</title>
+    <link href="https://github.com/ghost075364/luau-windows-runtime"/>
+    <updated>2026-11-29T11:50:16.000Z</updated>
+    <published>2026-11-29T11:49:38.000Z</published>
+    <summary>Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and networking support. — ★ 793 (530.5/day)</summary>
+    <author><name>ghost075364</name></author>
   </entry>
 </feed>
