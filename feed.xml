@@ -5,24 +5,51 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2026-11-30T23:42:08.706Z</updated>
+  <updated>2026-12-01T12:13:45.443Z</updated>
+  <entry>
+    <id>https://github.com/QuixiAI/nvdriver</id>
+    <title>QuixiAI/nvdriver</title>
+    <link href="https://github.com/QuixiAI/nvdriver"/>
+    <updated>2026-12-01T05:59:59.000Z</updated>
+    <published>2026-11-27T20:42:34.000Z</published>
+    <summary>No description. — ★ 2673 (1652.1/day)</summary>
+    <author><name>QuixiAI</name></author>
+  </entry>
   <entry>
     <id>https://github.com/trustno1-coder/VIctory-NVIDIA</id>
     <title>trustno1-coder/VIctory-NVIDIA</title>
     <link href="https://github.com/trustno1-coder/VIctory-NVIDIA"/>
-    <updated>2026-11-30T23:38:23.000Z</updated>
+    <updated>2026-12-01T02:44:07.000Z</updated>
     <published>2026-11-25T23:35:29.000Z</published>
-    <summary>VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included. — ★ 10849 (2164.4/day)</summary>
+    <summary>VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included. — ★ 11215 (1586.6/day)</summary>
     <author><name>trustno1-coder</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/readmet3xt-lab/foxhound</id>
+    <title>readmet3xt-lab/foxhound</title>
+    <link href="https://github.com/readmet3xt-lab/foxhound"/>
+    <updated>2026-12-01T11:53:09.000Z</updated>
+    <published>2026-11-26T21:26:45.000Z</published>
+    <summary>Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title. — ★ 2234 (1328.2/day)</summary>
+    <author><name>readmet3xt-lab</name></author>
   </entry>
   <entry>
     <id>https://github.com/gary23w/f-ck_data_brokers</id>
     <title>gary23w/f-ck_data_brokers</title>
     <link href="https://github.com/gary23w/f-ck_data_brokers"/>
-    <updated>2026-11-30T23:31:18.000Z</updated>
+    <updated>2026-12-01T11:22:52.000Z</updated>
     <published>2026-11-26T17:53:07.000Z</published>
-    <summary>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. — ★ 3294 (1022.8/day)</summary>
+    <summary>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. — ★ 3434 (1132.1/day)</summary>
     <author><name>gary23w</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Wangdev0/ebti</id>
+    <title>Wangdev0/ebti</title>
+    <link href="https://github.com/Wangdev0/ebti"/>
+    <updated>2026-12-01T10:49:09.000Z</updated>
+    <published>2026-11-30T16:12:36.000Z</published>
+    <summary>Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. — ★ 1091 (1091.0/day)</summary>
+    <author><name>Wangdev0</name></author>
   </entry>
   <entry>
     <id>https://github.com/Reukix/Reloc</id>
@@ -30,143 +57,17 @@
     <link href="https://github.com/Reukix/Reloc"/>
     <updated>2026-11-30T07:42:12.000Z</updated>
     <published>2026-11-25T17:29:48.000Z</published>
-    <summary>iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) — ★ 4023 (742.1/day)</summary>
+    <summary>iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) — ★ 4374 (793.0/day)</summary>
     <author><name>Reukix</name></author>
   </entry>
   <entry>
-    <id>https://github.com/stonemillkeystone33/nsp-box-emulator-x64</id>
-    <title>stonemillkeystone33/nsp-box-emulator-x64</title>
-    <link href="https://github.com/stonemillkeystone33/nsp-box-emulator-x64"/>
-    <updated>2026-11-30T20:31:34.000Z</updated>
-    <published>2026-11-30T20:31:14.000Z</published>
-    <summary>NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator — ★ 686 (686.0/day)</summary>
-    <author><name>stonemillkeystone33</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/alesha-pro/llm.asm</id>
-    <title>alesha-pro/llm.asm</title>
-    <link href="https://github.com/alesha-pro/llm.asm"/>
-    <updated>2026-11-30T22:36:07.000Z</updated>
-    <published>2026-11-25T07:28:51.000Z</published>
-    <summary>Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. — ★ 4187 (680.7/day)</summary>
-    <author><name>alesha-pro</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/oatraven/pro-tools-audio-x64</id>
-    <title>oatraven/pro-tools-audio-x64</title>
-    <link href="https://github.com/oatraven/pro-tools-audio-x64"/>
-    <updated>2026-11-30T07:12:50.000Z</updated>
-    <published>2026-11-30T07:12:27.000Z</published>
-    <summary>Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools — ★ 675 (675.0/day)</summary>
-    <author><name>oatraven</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/EchoStretch/kstuff-ng</id>
-    <title>EchoStretch/kstuff-ng</title>
-    <link href="https://github.com/EchoStretch/kstuff-ng"/>
-    <updated>2026-11-30T20:01:30.000Z</updated>
-    <published>2026-11-30T01:52:39.000Z</published>
-    <summary>No description. — ★ 656 (656.0/day)</summary>
-    <author><name>EchoStretch</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Wangdev0/ebti</id>
-    <title>Wangdev0/ebti</title>
-    <link href="https://github.com/Wangdev0/ebti"/>
-    <updated>2026-11-30T17:12:00.000Z</updated>
-    <published>2026-11-30T16:12:36.000Z</published>
-    <summary>Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. — ★ 634 (634.0/day)</summary>
-    <author><name>Wangdev0</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/chunkbuffer/gemma-3-local-ai-win64</id>
-    <title>chunkbuffer/gemma-3-local-ai-win64</title>
-    <link href="https://github.com/chunkbuffer/gemma-3-local-ai-win64"/>
-    <updated>2026-11-30T02:41:36.000Z</updated>
-    <published>2026-11-30T02:41:13.000Z</published>
-    <summary>Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI — ★ 619 (619.0/day)</summary>
-    <author><name>chunkbuffer</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/egretprairie62787/solana-bot-cli</id>
-    <title>egretprairie62787/solana-bot-cli</title>
-    <link href="https://github.com/egretprairie62787/solana-bot-cli"/>
-    <updated>2026-11-30T04:27:49.000Z</updated>
-    <published>2026-11-30T04:27:26.000Z</published>
-    <summary>Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana — ★ 598 (598.0/day)</summary>
-    <author><name>egretprairie62787</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/nexu-io/opengame</id>
-    <title>nexu-io/opengame</title>
-    <link href="https://github.com/nexu-io/opengame"/>
-    <updated>2026-11-30T20:04:29.000Z</updated>
-    <published>2026-11-25T10:35:45.000Z</published>
-    <summary>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more). — ★ 4101 (597.2/day)</summary>
-    <author><name>nexu-io</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/DeadInternetStudios/100x-engineer-skill</id>
-    <title>DeadInternetStudios/100x-engineer-skill</title>
-    <link href="https://github.com/DeadInternetStudios/100x-engineer-skill"/>
-    <updated>2026-11-30T22:24:58.000Z</updated>
-    <published>2026-11-23T11:06:07.000Z</published>
-    <summary>100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code — ★ 2867 (590.2/day)</summary>
-    <author><name>DeadInternetStudios</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/douglas3554/uniswap-v4-mev-bot</id>
-    <title>douglas3554/uniswap-v4-mev-bot</title>
-    <link href="https://github.com/douglas3554/uniswap-v4-mev-bot"/>
-    <updated>2026-11-30T04:20:59.000Z</updated>
-    <published>2026-11-30T04:20:36.000Z</published>
-    <summary>Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 MEV Bot — ★ 583 (583.0/day)</summary>
-    <author><name>douglas3554</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/clipy-recorder/clipy</id>
-    <title>clipy-recorder/clipy</title>
-    <link href="https://github.com/clipy-recorder/clipy"/>
-    <updated>2026-11-30T21:13:15.000Z</updated>
-    <published>2026-11-22T16:08:49.000Z</published>
-    <summary>The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. — ★ 1714 (580.1/day)</summary>
-    <author><name>clipy-recorder</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/sparktart87/localsend-pro</id>
-    <title>sparktart87/localsend-pro</title>
-    <link href="https://github.com/sparktart87/localsend-pro"/>
-    <updated>2026-11-30T03:08:10.000Z</updated>
-    <published>2026-11-30T03:07:47.000Z</published>
-    <summary>LocalSend, LocalSend Download Free Windows x64, LocalSend Pro Portable Setup Studio Edition, Localsend — ★ 556 (556.0/day)</summary>
-    <author><name>sparktart87</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/umbra527/windows-multi-store-game-launcher</id>
-    <title>umbra527/windows-multi-store-game-launcher</title>
-    <link href="https://github.com/umbra527/windows-multi-store-game-launcher"/>
-    <updated>2026-11-29T11:52:11.000Z</updated>
-    <published>2026-11-29T11:51:24.000Z</published>
-    <summary>Free open-source Windows game launcher for Epic Games, GOG and Amazon Games libraries in one desktop app. — ★ 818 (547.7/day)</summary>
-    <author><name>umbra527</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit</id>
-    <title>Wispbyte8777/unreal-engine-lua-modding-toolkit</title>
-    <link href="https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit"/>
-    <updated>2026-11-29T12:04:11.000Z</updated>
-    <published>2026-11-29T12:03:33.000Z</published>
-    <summary>Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit. — ★ 810 (545.4/day)</summary>
-    <author><name>Wispbyte8777</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/statorwander4815/reaper-daw</id>
-    <title>statorwander4815/reaper-daw</title>
-    <link href="https://github.com/statorwander4815/reaper-daw"/>
-    <updated>2026-11-30T17:02:11.000Z</updated>
-    <published>2026-11-30T01:11:13.000Z</published>
-    <summary>Reaper Daw, Reaper Daw Windows, Reaper Daw, Reaper — ★ 545 (545.0/day)</summary>
-    <author><name>statorwander4815</name></author>
+    <id>https://github.com/Nwflower/Reims-Go</id>
+    <title>Nwflower/Reims-Go</title>
+    <link href="https://github.com/Nwflower/Reims-Go"/>
+    <updated>2026-12-01T12:07:24.000Z</updated>
+    <published>2026-11-28T10:38:22.000Z</published>
+    <summary>Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机 — ★ 1277 (777.0/day)</summary>
+    <author><name>Nwflower</name></author>
   </entry>
   <entry>
     <id>https://github.com/Kite725/doom-engine-windows</id>
@@ -174,44 +75,8 @@
     <link href="https://github.com/Kite725/doom-engine-windows"/>
     <updated>2026-11-29T11:19:03.000Z</updated>
     <published>2026-11-29T11:15:25.000Z</published>
-    <summary>Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support. — ★ 824 (542.6/day)</summary>
+    <summary>Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support. — ★ 1186 (763.1/day)</summary>
     <author><name>Kite725</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/xeno131747/unreal-engine-archive-explorer</id>
-    <title>xeno131747/unreal-engine-archive-explorer</title>
-    <link href="https://github.com/xeno131747/unreal-engine-archive-explorer"/>
-    <updated>2026-11-29T11:56:26.000Z</updated>
-    <published>2026-11-29T11:55:07.000Z</published>
-    <summary>Free Windows Unreal Engine 4 &amp; 5 archive viewer to browse PAK files, inspect game assets, preview 3D models and export textures. — ★ 809 (542.6/day)</summary>
-    <author><name>xeno131747</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/loop474/league-of-legends-client-toolkit</id>
-    <title>loop474/league-of-legends-client-toolkit</title>
-    <link href="https://github.com/loop474/league-of-legends-client-toolkit"/>
-    <updated>2026-11-29T12:06:01.000Z</updated>
-    <published>2026-11-29T12:05:18.000Z</published>
-    <summary>Free open-source League of Legends client manager, LCU API toolkit, automation and desktop utilities for Windows. — ★ 804 (541.8/day)</summary>
-    <author><name>loop474</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/elkar84/openxcom-windows-strategy-game</id>
-    <title>elkar84/openxcom-windows-strategy-game</title>
-    <link href="https://github.com/elkar84/openxcom-windows-strategy-game"/>
-    <updated>2026-11-29T10:47:50.000Z</updated>
-    <published>2026-11-29T10:47:08.000Z</published>
-    <summary>Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-based combat, tactical missions and mod support. — ★ 833 (541.5/day)</summary>
-    <author><name>elkar84</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/zephyr-85/windows-dlss-fsr-xess-manager</id>
-    <title>zephyr-85/windows-dlss-fsr-xess-manager</title>
-    <link href="https://github.com/zephyr-85/windows-dlss-fsr-xess-manager"/>
-    <updated>2026-11-29T11:57:58.000Z</updated>
-    <published>2026-11-29T11:57:27.000Z</published>
-    <summary>Free Windows GUI to download, manage, and swap NVIDIA DLSS, AMD FSR, and Intel XeSS game upscaling DLLs. — ★ 805 (540.5/day)</summary>
-    <author><name>zephyr-85</name></author>
   </entry>
   <entry>
     <id>https://github.com/rowanbyte83/windows-volume-mixer</id>
@@ -219,35 +84,44 @@
     <link href="https://github.com/rowanbyte83/windows-volume-mixer"/>
     <updated>2026-11-29T12:02:30.000Z</updated>
     <published>2026-11-29T12:01:56.000Z</published>
-    <summary>Free Windows volume mixer to control app audio, manage playback devices, and customize sound settings. — ★ 796 (535.6/day)</summary>
+    <summary>Free Windows volume mixer to control app audio, manage playback devices, and customize sound settings. — ★ 1164 (748.6/day)</summary>
     <author><name>rowanbyte83</name></author>
   </entry>
   <entry>
-    <id>https://github.com/willowlab1083/roblox-enhanced-launcher</id>
-    <title>willowlab1083/roblox-enhanced-launcher</title>
-    <link href="https://github.com/willowlab1083/roblox-enhanced-launcher"/>
-    <updated>2026-11-29T11:43:47.000Z</updated>
-    <published>2026-11-29T11:43:15.000Z</published>
-    <summary>Free open-source Roblox launcher for Windows with custom settings, game mods, Discord Rich Presence and more. — ★ 802 (534.9/day)</summary>
-    <author><name>willowlab1083</name></author>
+    <id>https://github.com/elkar84/openxcom-windows-strategy-game</id>
+    <title>elkar84/openxcom-windows-strategy-game</title>
+    <link href="https://github.com/elkar84/openxcom-windows-strategy-game"/>
+    <updated>2026-11-29T10:47:50.000Z</updated>
+    <published>2026-11-29T10:47:08.000Z</published>
+    <summary>Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-based combat, tactical missions and mod support. — ★ 1160 (746.6/day)</summary>
+    <author><name>elkar84</name></author>
   </entry>
   <entry>
-    <id>https://github.com/neo5415/riot-game-offline-presence-manager</id>
-    <title>neo5415/riot-game-offline-presence-manager</title>
-    <link href="https://github.com/neo5415/riot-game-offline-presence-manager"/>
-    <updated>2026-11-29T12:07:15.000Z</updated>
-    <published>2026-11-29T12:06:51.000Z</published>
-    <summary>Free Windows app to appear offline in League of Legends, VALORANT and Legends of Runeterra. — ★ 793 (534.8/day)</summary>
-    <author><name>neo5415</name></author>
+    <id>https://github.com/Ivory-73/cyberpunk-2077-modding-framework</id>
+    <title>Ivory-73/cyberpunk-2077-modding-framework</title>
+    <link href="https://github.com/Ivory-73/cyberpunk-2077-modding-framework"/>
+    <updated>2026-11-29T09:37:56.000Z</updated>
+    <published>2026-11-29T09:36:49.000Z</published>
+    <summary>Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization. — ★ 1167 (745.9/day)</summary>
+    <author><name>Ivory-73</name></author>
   </entry>
   <entry>
-    <id>https://github.com/vigil-47/unified-game-library-launcher</id>
-    <title>vigil-47/unified-game-library-launcher</title>
-    <link href="https://github.com/vigil-47/unified-game-library-launcher"/>
-    <updated>2026-11-29T11:54:04.000Z</updated>
-    <published>2026-11-29T11:53:29.000Z</published>
-    <summary>Free open-source Windows game library manager and launcher for PC games, emulators, and gaming platforms. — ★ 797 (534.1/day)</summary>
-    <author><name>vigil-47</name></author>
+    <id>https://github.com/wispbyte-28/mesh-network-vpn-windows</id>
+    <title>wispbyte-28/mesh-network-vpn-windows</title>
+    <link href="https://github.com/wispbyte-28/mesh-network-vpn-windows"/>
+    <updated>2026-11-29T11:13:34.000Z</updated>
+    <published>2026-11-29T11:12:51.000Z</published>
+    <summary>Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity. — ★ 1162 (745.3/day)</summary>
+    <author><name>wispbyte-28</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Delta-0126/unity-game-modding-framework</id>
+    <title>Delta-0126/unity-game-modding-framework</title>
+    <link href="https://github.com/Delta-0126/unity-game-modding-framework"/>
+    <updated>2026-11-29T10:12:54.000Z</updated>
+    <published>2026-11-29T10:12:21.000Z</published>
+    <summary>Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on Windows. — ★ 1159 (743.9/day)</summary>
+    <author><name>Delta-0126</name></author>
   </entry>
   <entry>
     <id>https://github.com/Willow-01409/windows-handheld-gaming-companion</id>
@@ -255,25 +129,151 @@
     <link href="https://github.com/Willow-01409/windows-handheld-gaming-companion"/>
     <updated>2026-11-29T10:56:32.000Z</updated>
     <published>2026-11-29T10:55:34.000Z</published>
-    <summary>Free open-source Windows handheld gaming utility with gyro controls, gamepad mapping, controller profiles and performance tools. — ★ 816 (532.5/day)</summary>
+    <summary>Free open-source Windows handheld gaming utility with gyro controls, gamepad mapping, controller profiles and performance tools. — ★ 1156 (742.6/day)</summary>
     <author><name>Willow-01409</name></author>
   </entry>
   <entry>
-    <id>https://github.com/peak21/openttd-transport-tycoon-simulation</id>
-    <title>peak21/openttd-transport-tycoon-simulation</title>
-    <link href="https://github.com/peak21/openttd-transport-tycoon-simulation"/>
-    <updated>2026-11-29T11:23:59.000Z</updated>
-    <published>2026-11-29T11:23:02.000Z</published>
-    <summary>Free open-source transport tycoon and business simulation game for Windows with trains, road vehicles, ships and aircraft. — ★ 803 (530.6/day)</summary>
-    <author><name>peak21</name></author>
+    <id>https://github.com/raven8546/directdraw-compatibility-wrapper</id>
+    <title>raven8546/directdraw-compatibility-wrapper</title>
+    <link href="https://github.com/raven8546/directdraw-compatibility-wrapper"/>
+    <updated>2026-11-29T09:32:18.000Z</updated>
+    <published>2026-11-29T09:31:57.000Z</published>
+    <summary>Free DirectDraw wrapper for Windows 10/11 that fixes classic game compatibility, adds windowed mode, upscaling and OpenGL rendering. — ★ 1156 (740.0/day)</summary>
+    <author><name>raven8546</name></author>
   </entry>
   <entry>
-    <id>https://github.com/ghost075364/luau-windows-runtime</id>
-    <title>ghost075364/luau-windows-runtime</title>
-    <link href="https://github.com/ghost075364/luau-windows-runtime"/>
-    <updated>2026-11-29T11:50:16.000Z</updated>
-    <published>2026-11-29T11:49:38.000Z</published>
-    <summary>Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and networking support. — ★ 793 (530.5/day)</summary>
-    <author><name>ghost075364</name></author>
+    <id>https://github.com/willowlab1083/roblox-enhanced-launcher</id>
+    <title>willowlab1083/roblox-enhanced-launcher</title>
+    <link href="https://github.com/willowlab1083/roblox-enhanced-launcher"/>
+    <updated>2026-11-29T11:43:47.000Z</updated>
+    <published>2026-11-29T11:43:15.000Z</published>
+    <summary>Free open-source Roblox launcher for Windows with custom settings, game mods, Discord Rich Presence and more. — ★ 1153 (738.6/day)</summary>
+    <author><name>willowlab1083</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/zephyr-85/windows-dlss-fsr-xess-manager</id>
+    <title>zephyr-85/windows-dlss-fsr-xess-manager</title>
+    <link href="https://github.com/zephyr-85/windows-dlss-fsr-xess-manager"/>
+    <updated>2026-11-29T11:57:58.000Z</updated>
+    <published>2026-11-29T11:57:27.000Z</published>
+    <summary>Free Windows GUI to download, manage, and swap NVIDIA DLSS, AMD FSR, and Intel XeSS game upscaling DLLs. — ★ 1150 (738.6/day)</summary>
+    <author><name>zephyr-85</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/quartzdev-13/universal-rgb-controller</id>
+    <title>quartzdev-13/universal-rgb-controller</title>
+    <link href="https://github.com/quartzdev-13/universal-rgb-controller"/>
+    <updated>2026-11-29T11:11:39.000Z</updated>
+    <published>2026-11-29T11:10:51.000Z</published>
+    <summary>Free open-source RGB controller for Windows. Manage PC lighting, RGB devices, colors, effects and profiles in one app. — ★ 1148 (738.0/day)</summary>
+    <author><name>quartzdev-13</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/pixel273594/dungeon-keeper-open-source-rts</id>
+    <title>pixel273594/dungeon-keeper-open-source-rts</title>
+    <link href="https://github.com/pixel273594/dungeon-keeper-open-source-rts"/>
+    <updated>2026-11-29T10:54:01.000Z</updated>
+    <published>2026-11-29T10:53:10.000Z</published>
+    <summary>Free open-source Dungeon Keeper remake and fan expansion with enhanced gameplay, modern graphics, multiplayer and mod support. — ★ 1146 (737.3/day)</summary>
+    <author><name>pixel273594</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/xeno131747/unreal-engine-archive-explorer</id>
+    <title>xeno131747/unreal-engine-archive-explorer</title>
+    <link href="https://github.com/xeno131747/unreal-engine-archive-explorer"/>
+    <updated>2026-11-29T11:56:26.000Z</updated>
+    <published>2026-11-29T11:55:07.000Z</published>
+    <summary>Free Windows Unreal Engine 4 &amp; 5 archive viewer to browse PAK files, inspect game assets, preview 3D models and export textures. — ★ 1148 (734.0/day)</summary>
+    <author><name>xeno131747</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Moth34342/openjk-star-wars-jedi-engine</id>
+    <title>Moth34342/openjk-star-wars-jedi-engine</title>
+    <link href="https://github.com/Moth34342/openjk-star-wars-jedi-engine"/>
+    <updated>2026-11-29T10:51:55.000Z</updated>
+    <published>2026-11-29T10:51:21.000Z</published>
+    <summary>Open-source Star Wars Jedi Academy and Jedi Outcast game engine for Windows, Linux and macOS — ★ 1151 (733.3/day)</summary>
+    <author><name>Moth34342</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Luna44493/dwarf-fortress-tools</id>
+    <title>Luna44493/dwarf-fortress-tools</title>
+    <link href="https://github.com/Luna44493/dwarf-fortress-tools"/>
+    <updated>2026-11-29T10:09:02.000Z</updated>
+    <published>2026-11-29T10:08:11.000Z</published>
+    <summary>Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins, mods, and utility scripts. — ★ 1143 (733.3/day)</summary>
+    <author><name>Luna44493</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Orixnova0688/terraria-mod-loader-windows</id>
+    <title>Orixnova0688/terraria-mod-loader-windows</title>
+    <link href="https://github.com/Orixnova0688/terraria-mod-loader-windows"/>
+    <updated>2026-11-29T10:05:37.000Z</updated>
+    <published>2026-11-29T10:04:20.000Z</published>
+    <summary>Free open-source Terraria mod loader and modding API for Windows with multiplayer support and Steam integration. — ★ 1149 (731.3/day)</summary>
+    <author><name>Orixnova0688</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit</id>
+    <title>Wispbyte8777/unreal-engine-lua-modding-toolkit</title>
+    <link href="https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit"/>
+    <updated>2026-11-29T12:04:11.000Z</updated>
+    <published>2026-11-29T12:03:33.000Z</published>
+    <summary>Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit. — ★ 1143 (731.3/day)</summary>
+    <author><name>Wispbyte8777</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Dusk4906/heroes3-open-source-game-engine</id>
+    <title>Dusk4906/heroes3-open-source-game-engine</title>
+    <link href="https://github.com/Dusk4906/heroes3-open-source-game-engine"/>
+    <updated>2026-11-29T11:21:23.000Z</updated>
+    <published>2026-11-29T11:20:35.000Z</published>
+    <summary>Free open-source Heroes of Might and Magic III game engine for Windows, Linux, macOS, Android and iOS. — ★ 1141 (730.7/day)</summary>
+    <author><name>Dusk4906</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/rust923/windows-game-benchmark-frametime-analyzer</id>
+    <title>rust923/windows-game-benchmark-frametime-analyzer</title>
+    <link href="https://github.com/rust923/windows-game-benchmark-frametime-analyzer"/>
+    <updated>2026-11-29T11:09:24.000Z</updated>
+    <published>2026-11-29T11:06:58.000Z</published>
+    <summary>Free Windows FPS counter, frametime analyzer, game benchmark and performance monitoring tool with in-game overlays. — ★ 1139 (728.7/day)</summary>
+    <author><name>rust923</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/nova3168-design/windows-gpu-frame-performance-monitor</id>
+    <title>nova3168-design/windows-gpu-frame-performance-monitor</title>
+    <link href="https://github.com/nova3168-design/windows-gpu-frame-performance-monitor"/>
+    <updated>2026-11-29T11:59:47.000Z</updated>
+    <published>2026-11-29T11:59:01.000Z</published>
+    <summary>Free Windows GPU and FPS monitoring tool for real-time frame time, latency, CPU and GPU performance analysis. — ★ 1136 (728.7/day)</summary>
+    <author><name>nova3168-design</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/rust504/pc-game-save-backup-manager</id>
+    <title>rust504/pc-game-save-backup-manager</title>
+    <link href="https://github.com/rust504/pc-game-save-backup-manager"/>
+    <updated>2026-11-29T11:05:18.000Z</updated>
+    <published>2026-11-29T11:04:18.000Z</published>
+    <summary>Free Windows game save backup and restore tool for Steam, Epic, GOG, PC games, and Steam Deck. — ★ 1138 (728.0/day)</summary>
+    <author><name>rust504</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Pixel20646/vulkan-directx-compatibility-layer</id>
+    <title>Pixel20646/vulkan-directx-compatibility-layer</title>
+    <link href="https://github.com/Pixel20646/vulkan-directx-compatibility-layer"/>
+    <updated>2026-11-29T09:30:57.000Z</updated>
+    <published>2026-11-29T09:30:36.000Z</published>
+    <summary>Open-source Vulkan translation layer for Direct3D 8, 9, 10 and 11 gaming on Linux with Wine compatibility. — ★ 1136 (728.0/day)</summary>
+    <author><name>Pixel20646</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/willow58-lab/path-of-exile-price-checker</id>
+    <title>willow58-lab/path-of-exile-price-checker</title>
+    <link href="https://github.com/willow58-lab/path-of-exile-price-checker"/>
+    <updated>2026-11-29T10:31:48.000Z</updated>
+    <published>2026-11-29T10:31:12.000Z</published>
+    <summary>Free open-source Path of Exile trade tool for instant item price checking, market values and in-game overlays on Windows. — ★ 1136 (727.4/day)</summary>
+    <author><name>willow58-lab</name></author>
   </entry>
 </feed>
