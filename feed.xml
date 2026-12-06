@@ -5,23 +5,23 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2026-12-06T13:20:53.781Z</updated>
+  <updated>2026-12-06T21:31:09.325Z</updated>
   <entry>
     <id>https://github.com/gamingwithhomie/larp</id>
     <title>gamingwithhomie/larp</title>
     <link href="https://github.com/gamingwithhomie/larp"/>
-    <updated>2026-12-06T12:34:47.000Z</updated>
+    <updated>2026-12-06T21:28:05.000Z</updated>
     <published>2026-12-05T11:09:19.000Z</published>
-    <summary>larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. — ★ 4002 (3666.9/day)</summary>
+    <summary>larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. — ★ 5373 (3752.5/day)</summary>
     <author><name>gamingwithhomie</name></author>
   </entry>
   <entry>
     <id>https://github.com/wrong-nebula/forma</id>
     <title>wrong-nebula/forma</title>
     <link href="https://github.com/wrong-nebula/forma"/>
-    <updated>2026-12-05T18:21:20.000Z</updated>
+    <updated>2026-12-06T19:17:18.000Z</updated>
     <published>2026-12-02T18:09:07.000Z</published>
-    <summary>A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server — ★ 10706 (2245.2/day)</summary>
+    <summary>A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server — ★ 11092 (2045.7/day)</summary>
     <author><name>wrong-nebula</name></author>
   </entry>
   <entry>
@@ -30,44 +30,8 @@
     <link href="https://github.com/openai/mcpfs"/>
     <updated>2026-12-01T22:52:24.000Z</updated>
     <published>2026-12-01T22:52:12.000Z</published>
-    <summary>MCP Filesystem Tools — ★ 2233 (1319.3/day)</summary>
+    <summary>MCP Filesystem Tools — ★ 2495 (1220.6/day)</summary>
     <author><name>openai</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/rinbayconra1977/mit-institute-free-ai-api</id>
-    <title>rinbayconra1977/mit-institute-free-ai-api</title>
-    <link href="https://github.com/rinbayconra1977/mit-institute-free-ai-api"/>
-    <updated>2026-12-04T15:15:39.000Z</updated>
-    <published>2026-12-04T15:01:52.000Z</published>
-    <summary>Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever. — ★ 1391 (720.8/day)</summary>
-    <author><name>rinbayconra1977</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/okimesem1983/blender-ai-mcp-addon</id>
-    <title>okimesem1983/blender-ai-mcp-addon</title>
-    <link href="https://github.com/okimesem1983/blender-ai-mcp-addon"/>
-    <updated>2026-12-04T15:19:32.000Z</updated>
-    <published>2026-12-04T15:18:15.000Z</published>
-    <summary>AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. — ★ 1369 (713.6/day)</summary>
-    <author><name>okimesem1983</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/mxhm11cr/WSM</id>
-    <title>mxhm11cr/WSM</title>
-    <link href="https://github.com/mxhm11cr/WSM"/>
-    <updated>2026-12-05T22:09:59.000Z</updated>
-    <published>2026-12-02T08:36:55.000Z</published>
-    <summary>Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. — ★ 4077 (685.0/day)</summary>
-    <author><name>mxhm11cr</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/tyr0nsur/Darner</id>
-    <title>tyr0nsur/Darner</title>
-    <link href="https://github.com/tyr0nsur/Darner"/>
-    <updated>2026-12-06T11:20:21.000Z</updated>
-    <published>2026-11-25T00:06:55.000Z</published>
-    <summary>Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository. — ★ 1946 (570.0/day)</summary>
-    <author><name>tyr0nsur</name></author>
   </entry>
   <entry>
     <id>https://github.com/ibelick/skills</id>
@@ -75,25 +39,97 @@
     <link href="https://github.com/ibelick/skills"/>
     <updated>2026-12-04T08:41:04.000Z</updated>
     <published>2026-11-30T08:15:42.000Z</published>
-    <summary>Making things with agents. — ★ 1050 (566.8/day)</summary>
+    <summary>Making things with agents. — ★ 1631 (771.4/day)</summary>
     <author><name>ibelick</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/mxhm11cr/WSM</id>
+    <title>mxhm11cr/WSM</title>
+    <link href="https://github.com/mxhm11cr/WSM"/>
+    <updated>2026-12-06T18:15:46.000Z</updated>
+    <published>2026-12-02T08:36:55.000Z</published>
+    <summary>Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. — ★ 4365 (713.9/day)</summary>
+    <author><name>mxhm11cr</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/okimesem1983/blender-ai-mcp-addon</id>
+    <title>okimesem1983/blender-ai-mcp-addon</title>
+    <link href="https://github.com/okimesem1983/blender-ai-mcp-addon"/>
+    <updated>2026-12-04T15:19:32.000Z</updated>
+    <published>2026-12-04T15:18:15.000Z</published>
+    <summary>AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. — ★ 1577 (698.1/day)</summary>
+    <author><name>okimesem1983</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/HKUDS/Game-Anything</id>
+    <title>HKUDS/Game-Anything</title>
+    <link href="https://github.com/HKUDS/Game-Anything"/>
+    <updated>2026-12-06T07:56:10.000Z</updated>
+    <published>2026-12-06T05:12:35.000Z</published>
+    <summary>Game-Anything: Play Games. Learn Anything — ★ 535 (535.0/day)</summary>
+    <author><name>HKUDS</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/atomsprout/vphone-windows</id>
+    <title>atomsprout/vphone-windows</title>
+    <link href="https://github.com/atomsprout/vphone-windows"/>
+    <updated>2026-12-06T21:28:50.000Z</updated>
+    <published>2026-12-06T02:37:02.000Z</published>
+    <summary>Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan. — ★ 497 (497.0/day)</summary>
+    <author><name>atomsprout</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/tyr0nsur/Darner</id>
+    <title>tyr0nsur/Darner</title>
+    <link href="https://github.com/tyr0nsur/Darner"/>
+    <updated>2026-12-06T21:10:22.000Z</updated>
+    <published>2026-11-25T00:06:55.000Z</published>
+    <summary>Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository. — ★ 1980 (485.6/day)</summary>
+    <author><name>tyr0nsur</name></author>
   </entry>
   <entry>
     <id>https://github.com/seeARMS/keystone</id>
     <title>seeARMS/keystone</title>
     <link href="https://github.com/seeARMS/keystone"/>
-    <updated>2026-12-06T05:39:33.000Z</updated>
+    <updated>2026-12-06T21:18:46.000Z</updated>
     <published>2026-12-01T19:40:17.000Z</published>
-    <summary>A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. — ★ 1139 (442.8/day)</summary>
+    <summary>A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. — ★ 1183 (386.5/day)</summary>
     <author><name>seeARMS</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/nvdriver/nvdriver</id>
+    <title>nvdriver/nvdriver</title>
+    <link href="https://github.com/nvdriver/nvdriver"/>
+    <updated>2026-12-06T20:58:05.000Z</updated>
+    <published>2026-11-27T20:42:34.000Z</published>
+    <summary>No description. — ★ 7313 (385.4/day)</summary>
+    <author><name>nvdriver</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/google-deepmind/formal-papers</id>
+    <title>google-deepmind/formal-papers</title>
+    <link href="https://github.com/google-deepmind/formal-papers"/>
+    <updated>2026-12-05T22:52:04.000Z</updated>
+    <published>2026-12-04T17:14:54.000Z</published>
+    <summary>Open collection of machine-checked mathematical and computer science formalizations in Lean 4 — ★ 817 (375.1/day)</summary>
+    <author><name>google-deepmind</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/isaac-btw/AmericasLauncher</id>
+    <title>isaac-btw/AmericasLauncher</title>
+    <link href="https://github.com/isaac-btw/AmericasLauncher"/>
+    <updated>2026-12-06T20:53:19.000Z</updated>
+    <published>2026-11-25T11:02:41.000Z</published>
+    <summary>A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in. — ★ 2229 (366.4/day)</summary>
+    <author><name>isaac-btw</name></author>
   </entry>
   <entry>
     <id>https://github.com/keklick1337/silent-hill-pc</id>
     <title>keklick1337/silent-hill-pc</title>
     <link href="https://github.com/keklick1337/silent-hill-pc"/>
-    <updated>2026-12-06T02:29:23.000Z</updated>
+    <updated>2026-12-06T21:01:05.000Z</updated>
     <published>2026-11-23T21:49:29.000Z</published>
-    <summary>A from-scratch engine that plays Silent Hill — ★ 842 (427.3/day)</summary>
+    <summary>A from-scratch engine that plays Silent Hill — ★ 865 (362.8/day)</summary>
     <author><name>keklick1337</name></author>
   </entry>
   <entry>
@@ -102,53 +138,8 @@
     <link href="https://github.com/coytx/gora"/>
     <updated>2026-12-05T22:03:49.000Z</updated>
     <published>2026-12-05T15:53:49.000Z</published>
-    <summary>A whole AI team. In one app, on your server. Made in Armenia and Russia. — ★ 409 (409.0/day)</summary>
+    <summary>A whole AI team. In one app, on your server. Made in Armenia and Russia. — ★ 409 (331.4/day)</summary>
     <author><name>coytx</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/nvdriver/nvdriver</id>
-    <title>nvdriver/nvdriver</title>
-    <link href="https://github.com/nvdriver/nvdriver"/>
-    <updated>2026-12-06T12:21:36.000Z</updated>
-    <published>2026-11-27T20:42:34.000Z</published>
-    <summary>No description. — ★ 7208 (402.3/day)</summary>
-    <author><name>nvdriver</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/isaac-btw/AmericasLauncher</id>
-    <title>isaac-btw/AmericasLauncher</title>
-    <link href="https://github.com/isaac-btw/AmericasLauncher"/>
-    <updated>2026-12-06T10:38:42.000Z</updated>
-    <published>2026-11-25T11:02:41.000Z</published>
-    <summary>A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in. — ★ 2132 (384.3/day)</summary>
-    <author><name>isaac-btw</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/open-embodied/deephand</id>
-    <title>open-embodied/deephand</title>
-    <link href="https://github.com/open-embodied/deephand"/>
-    <updated>2026-11-25T11:54:12.000Z</updated>
-    <published>2026-11-25T10:11:36.000Z</published>
-    <summary>DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源 — ★ 1080 (374.6/day)</summary>
-    <author><name>open-embodied</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/GTA-Vl-Port-PC/.github</id>
-    <title>GTA-Vl-Port-PC/.github</title>
-    <link href="https://github.com/GTA-Vl-Port-PC/.github"/>
-    <updated>2026-12-04T15:01:26.000Z</updated>
-    <published>2026-12-04T14:53:13.000Z</published>
-    <summary>Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld. — ★ 713 (368.3/day)</summary>
-    <author><name>GTA-Vl-Port-PC</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/google-deepmind/formal-papers</id>
-    <title>google-deepmind/formal-papers</title>
-    <link href="https://github.com/google-deepmind/formal-papers"/>
-    <updated>2026-12-05T22:52:04.000Z</updated>
-    <published>2026-12-04T17:14:54.000Z</published>
-    <summary>Open collection of machine-checked mathematical and computer science formalizations in Lean 4 — ★ 632 (343.9/day)</summary>
-    <author><name>google-deepmind</name></author>
   </entry>
   <entry>
     <id>https://github.com/alesha-pro/llm.asm</id>
@@ -156,26 +147,62 @@
     <link href="https://github.com/alesha-pro/llm.asm"/>
     <updated>2026-12-06T13:06:08.000Z</updated>
     <published>2026-11-25T07:28:51.000Z</published>
-    <summary>Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload). — ★ 6265 (332.9/day)</summary>
+    <summary>Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload). — ★ 6353 (319.5/day)</summary>
     <author><name>alesha-pro</name></author>
   </entry>
   <entry>
-    <id>https://github.com/DEEIX-AI/cpui</id>
-    <title>DEEIX-AI/cpui</title>
-    <link href="https://github.com/DEEIX-AI/cpui"/>
-    <updated>2026-12-06T12:45:16.000Z</updated>
-    <published>2026-11-28T09:44:59.000Z</published>
-    <summary>Native desktop apps in Rust, rendered on the CPU. — ★ 1384 (311.0/day)</summary>
-    <author><name>DEEIX-AI</name></author>
+    <id>https://github.com/baidu/Unlimited-SVG</id>
+    <title>baidu/Unlimited-SVG</title>
+    <link href="https://github.com/baidu/Unlimited-SVG"/>
+    <updated>2026-12-01T10:10:38.000Z</updated>
+    <published>2026-11-25T03:33:15.000Z</published>
+    <summary>Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything — ★ 3375 (308.4/day)</summary>
+    <author><name>baidu</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/open-embodied/deephand</id>
+    <title>open-embodied/deephand</title>
+    <link href="https://github.com/open-embodied/deephand"/>
+    <updated>2026-11-25T11:54:12.000Z</updated>
+    <published>2026-11-25T10:11:36.000Z</published>
+    <summary>DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源 — ★ 1081 (307.9/day)</summary>
+    <author><name>open-embodied</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/xikhar/pixelcore</id>
+    <title>xikhar/pixelcore</title>
+    <link href="https://github.com/xikhar/pixelcore"/>
+    <updated>2026-12-05T21:00:14.000Z</updated>
+    <published>2026-12-04T00:52:37.000Z</published>
+    <summary>An Agent Skill for making pixel art games and animations — ★ 773 (305.3/day)</summary>
+    <author><name>xikhar</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/DeadInternetStudios/100x-engineer-skill</id>
+    <title>DeadInternetStudios/100x-engineer-skill</title>
+    <link href="https://github.com/DeadInternetStudios/100x-engineer-skill"/>
+    <updated>2026-12-06T18:49:31.000Z</updated>
+    <published>2026-11-23T11:06:07.000Z</published>
+    <summary>100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code — ★ 4764 (293.1/day)</summary>
+    <author><name>DeadInternetStudios</name></author>
   </entry>
   <entry>
     <id>https://github.com/beautifulrem/tdl-next</id>
     <title>beautifulrem/tdl-next</title>
     <link href="https://github.com/beautifulrem/tdl-next"/>
-    <updated>2026-12-06T13:08:39.000Z</updated>
+    <updated>2026-12-06T21:23:29.000Z</updated>
     <published>2026-11-26T17:00:03.000Z</published>
-    <summary>A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. — ★ 2338 (305.9/day)</summary>
+    <summary>A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. — ★ 2406 (286.8/day)</summary>
     <author><name>beautifulrem</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/DEEIX-AI/cpui</id>
+    <title>DEEIX-AI/cpui</title>
+    <link href="https://github.com/DEEIX-AI/cpui"/>
+    <updated>2026-12-06T17:02:40.000Z</updated>
+    <published>2026-11-28T09:44:59.000Z</published>
+    <summary>Native desktop apps in Rust, rendered on the CPU. — ★ 1444 (286.8/day)</summary>
+    <author><name>DEEIX-AI</name></author>
   </entry>
   <entry>
     <id>https://github.com/DimitriFourny/vibeOS</id>
@@ -183,25 +210,34 @@
     <link href="https://github.com/DimitriFourny/vibeOS"/>
     <updated>2026-12-04T07:41:45.000Z</updated>
     <published>2026-12-04T07:40:42.000Z</published>
-    <summary>From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel. — ★ 683 (305.4/day)</summary>
+    <summary>From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel. — ★ 739 (286.8/day)</summary>
     <author><name>DimitriFourny</name></author>
   </entry>
   <entry>
     <id>https://github.com/vercel-labs/tui</id>
     <title>vercel-labs/tui</title>
     <link href="https://github.com/vercel-labs/tui"/>
-    <updated>2026-12-05T15:42:35.000Z</updated>
+    <updated>2026-12-06T21:17:17.000Z</updated>
     <published>2026-12-05T01:34:25.000Z</published>
-    <summary>Fast terminal apps in TypeScript, compiled to native — ★ 433 (290.5/day)</summary>
+    <summary>Fast terminal apps in TypeScript, compiled to native — ★ 499 (272.5/day)</summary>
     <author><name>vercel-labs</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/PIE-xu/WCDuoGlass</id>
+    <title>PIE-xu/WCDuoGlass</title>
+    <link href="https://github.com/PIE-xu/WCDuoGlass"/>
+    <updated>2026-12-06T14:08:20.000Z</updated>
+    <published>2026-12-05T15:49:17.000Z</published>
+    <summary>在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。 — ★ 330 (266.7/day)</summary>
+    <author><name>PIE-xu</name></author>
   </entry>
   <entry>
     <id>https://github.com/BilibiliSponsorBlock/plugin</id>
     <title>BilibiliSponsorBlock/plugin</title>
     <link href="https://github.com/BilibiliSponsorBlock/plugin"/>
-    <updated>2026-12-06T08:30:33.000Z</updated>
+    <updated>2026-12-06T14:14:51.000Z</updated>
     <published>2026-12-05T08:21:46.000Z</published>
-    <summary>小电视空降助手（Re 复活版？） — ★ 343 (284.0/day)</summary>
+    <summary>小电视空降助手（Re 复活版？） — ★ 401 (259.0/day)</summary>
     <author><name>BilibiliSponsorBlock</name></author>
   </entry>
   <entry>
@@ -210,44 +246,8 @@
     <link href="https://github.com/luka0x12/Lyra"/>
     <updated>2026-12-03T20:44:32.000Z</updated>
     <published>2026-12-02T20:52:39.000Z</published>
-    <summary>A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. — ★ 1687 (275.7/day)</summary>
+    <summary>A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. — ★ 1710 (238.3/day)</summary>
     <author><name>luka0x12</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/baidu/Unlimited-SVG</id>
-    <title>baidu/Unlimited-SVG</title>
-    <link href="https://github.com/baidu/Unlimited-SVG"/>
-    <updated>2026-12-01T10:10:38.000Z</updated>
-    <published>2026-11-25T03:33:15.000Z</published>
-    <summary>Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything — ★ 3203 (265.4/day)</summary>
-    <author><name>baidu</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/xikhar/pixelcore</id>
-    <title>xikhar/pixelcore</title>
-    <link href="https://github.com/xikhar/pixelcore"/>
-    <updated>2026-12-05T21:00:14.000Z</updated>
-    <published>2026-12-04T00:52:37.000Z</published>
-    <summary>An Agent Skill for making pixel art games and animations — ★ 594 (257.0/day)</summary>
-    <author><name>xikhar</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/DeadInternetStudios/100x-engineer-skill</id>
-    <title>DeadInternetStudios/100x-engineer-skill</title>
-    <link href="https://github.com/DeadInternetStudios/100x-engineer-skill"/>
-    <updated>2026-12-06T12:57:28.000Z</updated>
-    <published>2026-11-23T11:06:07.000Z</published>
-    <summary>100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code — ★ 4585 (242.3/day)</summary>
-    <author><name>DeadInternetStudios</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/viante-ai/free-face-recognition</id>
-    <title>viante-ai/free-face-recognition</title>
-    <link href="https://github.com/viante-ai/free-face-recognition"/>
-    <updated>2026-12-06T13:14:41.000Z</updated>
-    <published>2026-12-04T16:13:10.000Z</published>
-    <summary>face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition — ★ 455 (242.0/day)</summary>
-    <author><name>viante-ai</name></author>
   </entry>
   <entry>
     <id>https://github.com/Nwflower/Reims-Go</id>
@@ -255,25 +255,25 @@
     <link href="https://github.com/Nwflower/Reims-Go"/>
     <updated>2026-12-06T12:44:33.000Z</updated>
     <published>2026-11-28T10:38:22.000Z</published>
-    <summary>Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机 — ★ 2636 (237.8/day)</summary>
+    <summary>Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机 — ★ 2714 (236.2/day)</summary>
     <author><name>Nwflower</name></author>
   </entry>
   <entry>
-    <id>https://github.com/hyscaler/HyScribe</id>
-    <title>hyscaler/HyScribe</title>
-    <link href="https://github.com/hyscaler/HyScribe"/>
-    <updated>2026-12-06T05:06:54.000Z</updated>
-    <published>2026-11-25T04:28:31.000Z</published>
-    <summary>HyScribe: Drop-in WordPress Rust replacement — ★ 703 (229.4/day)</summary>
-    <author><name>hyscaler</name></author>
+    <id>https://github.com/viante-ai/free-face-recognition</id>
+    <title>viante-ai/free-face-recognition</title>
+    <link href="https://github.com/viante-ai/free-face-recognition"/>
+    <updated>2026-12-06T13:14:41.000Z</updated>
+    <published>2026-12-04T16:13:10.000Z</published>
+    <summary>face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition — ★ 455 (204.9/day)</summary>
+    <author><name>viante-ai</name></author>
   </entry>
   <entry>
     <id>https://github.com/nexu-io/opengame</id>
     <title>nexu-io/opengame</title>
     <link href="https://github.com/nexu-io/opengame"/>
-    <updated>2026-12-06T13:08:08.000Z</updated>
+    <updated>2026-12-06T20:28:18.000Z</updated>
     <published>2026-11-25T10:35:45.000Z</published>
-    <summary>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more). — ★ 5755 (211.4/day)</summary>
+    <summary>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin, Telegram &amp; itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok &amp; more). — ★ 5806 (200.3/day)</summary>
     <author><name>nexu-io</name></author>
   </entry>
 </feed>
