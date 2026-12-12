@@ -5,150 +5,33 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2026-12-11T09:44:41.818Z</updated>
-  <entry>
-    <id>https://github.com/tiann/iDroid</id>
-    <title>tiann/iDroid</title>
-    <link href="https://github.com/tiann/iDroid"/>
-    <updated>2026-12-11T09:29:51.000Z</updated>
-    <published>2026-12-09T12:52:57.000Z</published>
-    <summary>Open an app. You&#39;re in iOS. — ★ 6267 (3352.6/day)</summary>
-    <author><name>tiann</name></author>
-  </entry>
+  <updated>2026-12-12T02:53:58.957Z</updated>
   <entry>
     <id>https://github.com/51bodila/all-uncensored-ai</id>
     <title>51bodila/all-uncensored-ai</title>
     <link href="https://github.com/51bodila/all-uncensored-ai"/>
     <updated>2026-12-10T23:26:39.000Z</updated>
     <published>2026-12-10T16:25:28.000Z</published>
-    <summary>Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. — ★ 2814 (2814.0/day)</summary>
+    <summary>Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. — ★ 5073 (3531.6/day)</summary>
     <author><name>51bodila</name></author>
   </entry>
   <entry>
-    <id>https://github.com/wrong-nebula/sculta</id>
-    <title>wrong-nebula/sculta</title>
-    <link href="https://github.com/wrong-nebula/sculta"/>
-    <updated>2026-12-10T19:12:43.000Z</updated>
-    <published>2026-12-02T18:09:07.000Z</published>
-    <summary>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server — ★ 17865 (2191.3/day)</summary>
-    <author><name>wrong-nebula</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/51bodila/quant-trading-math</id>
-    <title>51bodila/quant-trading-math</title>
-    <link href="https://github.com/51bodila/quant-trading-math"/>
-    <updated>2026-12-10T17:31:23.000Z</updated>
-    <published>2026-12-09T22:03:13.000Z</published>
-    <summary>The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included. — ★ 3106 (2088.6/day)</summary>
-    <author><name>51bodila</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/larpcity/larp</id>
-    <title>larpcity/larp</title>
-    <link href="https://github.com/larpcity/larp"/>
-    <updated>2026-12-11T09:42:34.000Z</updated>
-    <published>2026-12-05T11:09:19.000Z</published>
-    <summary>LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp — ★ 15805 (1834.2/day)</summary>
-    <author><name>larpcity</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/HKUDS/Game-Anything</id>
-    <title>HKUDS/Game-Anything</title>
-    <link href="https://github.com/HKUDS/Game-Anything"/>
-    <updated>2026-12-10T12:08:04.000Z</updated>
-    <published>2026-12-06T05:12:35.000Z</published>
-    <summary>Game-Anything: Play Games. Learn Anything — ★ 6011 (1435.2/day)</summary>
-    <author><name>HKUDS</name></author>
+    <id>https://github.com/tiann/iDroid</id>
+    <title>tiann/iDroid</title>
+    <link href="https://github.com/tiann/iDroid"/>
+    <updated>2026-12-12T02:50:20.000Z</updated>
+    <published>2026-12-09T12:52:57.000Z</published>
+    <summary>Open an app. You&#39;re in iOS. — ★ 8267 (3503.7/day)</summary>
+    <author><name>tiann</name></author>
   </entry>
   <entry>
     <id>https://github.com/skuza-oss/vodka</id>
     <title>skuza-oss/vodka</title>
     <link href="https://github.com/skuza-oss/vodka"/>
-    <updated>2026-12-11T05:06:41.000Z</updated>
+    <updated>2026-12-11T23:18:21.000Z</updated>
     <published>2026-12-06T21:12:44.000Z</published>
-    <summary>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9 — ★ 2072 (1374.1/day)</summary>
+    <summary>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9 — ★ 3676 (2453.6/day)</summary>
     <author><name>skuza-oss</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/RitOnchain/awesome-claude-trading</id>
-    <title>RitOnchain/awesome-claude-trading</title>
-    <link href="https://github.com/RitOnchain/awesome-claude-trading"/>
-    <updated>2026-12-09T10:21:23.000Z</updated>
-    <published>2026-12-08T10:52:45.000Z</published>
-    <summary>Curated list of awesome Claude trading resources. — ★ 4268 (1263.8/day)</summary>
-    <author><name>RitOnchain</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Covex-Code/covex-neuron</id>
-    <title>Covex-Code/covex-neuron</title>
-    <link href="https://github.com/Covex-Code/covex-neuron"/>
-    <updated>2026-12-11T02:31:00.000Z</updated>
-    <published>2026-12-05T14:06:06.000Z</published>
-    <summary>Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM. — ★ 3036 (1263.8/day)</summary>
-    <author><name>Covex-Code</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Misakago/langcore-live2d-studio</id>
-    <title>Misakago/langcore-live2d-studio</title>
-    <link href="https://github.com/Misakago/langcore-live2d-studio"/>
-    <updated>2026-12-11T09:28:44.000Z</updated>
-    <published>2026-12-09T12:17:22.000Z</published>
-    <summary>Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill) — ★ 2232 (1178.5/day)</summary>
-    <author><name>Misakago</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/anomalyco/tear</id>
-    <title>anomalyco/tear</title>
-    <link href="https://github.com/anomalyco/tear"/>
-    <updated>2026-12-10T23:13:54.000Z</updated>
-    <published>2026-12-10T17:27:35.000Z</published>
-    <summary>Deterministic simulation and model-based testing. Verify your code. — ★ 1158 (1158.0/day)</summary>
-    <author><name>anomalyco</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/eltirera1986/tumblewick-sim</id>
-    <title>eltirera1986/tumblewick-sim</title>
-    <link href="https://github.com/eltirera1986/tumblewick-sim"/>
-    <updated>2026-12-11T09:42:33.000Z</updated>
-    <published>2026-12-10T06:29:33.000Z</published>
-    <summary>Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunks, a background bake queue and a cache manager that shows disk usage, finds stale caches and frees space. — ★ 983 (865.7/day)</summary>
-    <author><name>eltirera1986</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/rehihyne1982/cowlick-hair</id>
-    <title>rehihyne1982/cowlick-hair</title>
-    <link href="https://github.com/rehihyne1982/cowlick-hair"/>
-    <updated>2026-12-11T09:37:15.000Z</updated>
-    <published>2026-12-10T06:30:23.000Z</published>
-    <summary>Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add clumping and flyaways, and finish with a ready Principled Hair shader and color presets. — ★ 980 (863.5/day)</summary>
-    <author><name>rehihyne1982</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/lipszuperna1977/quadloom-retopo</id>
-    <title>lipszuperna1977/quadloom-retopo</title>
-    <link href="https://github.com/lipszuperna1977/quadloom-retopo"/>
-    <updated>2026-12-11T09:40:53.000Z</updated>
-    <published>2026-12-10T06:29:43.000Z</published>
-    <summary>Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD generation and mesh cleanup in one 3D Viewport panel. Turn a heavy sculpt into a clean, game-ready quad mesh with good edge flow. — ★ 974 (857.8/day)</summary>
-    <author><name>lipszuperna1977</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/reutalmodil1979/clayvane-sculpt</id>
-    <title>reutalmodil1979/clayvane-sculpt</title>
-    <link href="https://github.com/reutalmodil1979/clayvane-sculpt"/>
-    <updated>2026-12-11T09:39:39.000Z</updated>
-    <published>2026-12-10T06:29:40.000Z</published>
-    <summary>Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets and one-click voxel remesh in one sidebar tab for faster, cleaner digital sculpting. — ★ 973 (856.9/day)</summary>
-    <author><name>reutalmodil1979</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/orkeveli1976/thicketry-scatter</id>
-    <title>orkeveli1976/thicketry-scatter</title>
-    <link href="https://github.com/orkeveli1976/thicketry-scatter"/>
-    <updated>2026-12-11T09:37:08.000Z</updated>
-    <published>2026-12-10T06:29:27.000Z</published>
-    <summary>Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered brush, density masks by slope, height and trail, layer presets and one-click bake to real geometry. — ★ 969 (853.3/day)</summary>
-    <author><name>orkeveli1976</name></author>
   </entry>
   <entry>
     <id>https://github.com/QwenLM/Qwen-SVG</id>
@@ -156,7 +39,7 @@
     <link href="https://github.com/QwenLM/Qwen-SVG"/>
     <updated>2026-12-11T06:28:27.000Z</updated>
     <published>2026-12-08T14:10:15.000Z</published>
-    <summary>No description. — ★ 2125 (754.7/day)</summary>
+    <summary>No description. — ★ 2643 (1406.1/day)</summary>
     <author><name>QwenLM</name></author>
   </entry>
   <entry>
@@ -165,44 +48,98 @@
     <link href="https://github.com/RitOnchain/awesome-free-ai-apis"/>
     <updated>2026-12-10T21:54:21.000Z</updated>
     <published>2026-12-10T15:21:20.000Z</published>
-    <summary>Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month. — ★ 647 (647.0/day)</summary>
+    <summary>Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month. — ★ 2031 (1371.4/day)</summary>
     <author><name>RitOnchain</name></author>
   </entry>
   <entry>
-    <id>https://github.com/facebookresearch/universal-brain</id>
-    <title>facebookresearch/universal-brain</title>
-    <link href="https://github.com/facebookresearch/universal-brain"/>
-    <updated>2026-12-09T14:21:23.000Z</updated>
-    <published>2026-12-09T09:17:43.000Z</published>
-    <summary>Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS — ★ 1227 (607.8/day)</summary>
-    <author><name>facebookresearch</name></author>
+    <id>https://github.com/wrong-nebula/sculta</id>
+    <title>wrong-nebula/sculta</title>
+    <link href="https://github.com/wrong-nebula/sculta"/>
+    <updated>2026-12-12T02:44:42.000Z</updated>
+    <published>2026-12-02T18:09:07.000Z</published>
+    <summary>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server — ★ 18550 (1236.6/day)</summary>
+    <author><name>wrong-nebula</name></author>
   </entry>
   <entry>
-    <id>https://github.com/mxhm11cr/WSM</id>
-    <title>mxhm11cr/WSM</title>
-    <link href="https://github.com/mxhm11cr/WSM"/>
-    <updated>2026-12-10T15:17:21.000Z</updated>
-    <published>2026-12-02T08:36:55.000Z</published>
-    <summary>Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental. — ★ 7019 (554.8/day)</summary>
-    <author><name>mxhm11cr</name></author>
+    <id>https://github.com/anomalyco/tear</id>
+    <title>anomalyco/tear</title>
+    <link href="https://github.com/anomalyco/tear"/>
+    <updated>2026-12-12T00:47:26.000Z</updated>
+    <published>2026-12-10T17:27:35.000Z</published>
+    <summary>Deterministic simulation and model-based testing. Verify your code. — ★ 1529 (1154.5/day)</summary>
+    <author><name>anomalyco</name></author>
   </entry>
   <entry>
-    <id>https://github.com/QwinkleTee/fastsh</id>
-    <title>QwinkleTee/fastsh</title>
-    <link href="https://github.com/QwinkleTee/fastsh"/>
-    <updated>2026-12-10T22:21:22.000Z</updated>
-    <published>2026-12-06T10:15:16.000Z</published>
-    <summary>Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe — ★ 1937 (544.8/day)</summary>
-    <author><name>QwinkleTee</name></author>
+    <id>https://github.com/Misakago/langcore-live2d-studio</id>
+    <title>Misakago/langcore-live2d-studio</title>
+    <link href="https://github.com/Misakago/langcore-live2d-studio"/>
+    <updated>2026-12-11T09:28:44.000Z</updated>
+    <published>2026-12-09T12:17:22.000Z</published>
+    <summary>Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill) — ★ 2662 (1043.9/day)</summary>
+    <author><name>Misakago</name></author>
   </entry>
   <entry>
-    <id>https://github.com/sai2fast/zword</id>
-    <title>sai2fast/zword</title>
-    <link href="https://github.com/sai2fast/zword"/>
-    <updated>2026-12-10T19:39:23.000Z</updated>
-    <published>2026-12-07T06:58:03.000Z</published>
-    <summary>The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. — ★ 2350 (496.4/day)</summary>
-    <author><name>sai2fast</name></author>
+    <id>https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop</id>
+    <title>MeshInfiltratorGuide/Lossless-Scaling-Desktop</title>
+    <link href="https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop"/>
+    <updated>2026-12-12T01:22:17.000Z</updated>
+    <published>2026-12-12T01:20:05.000Z</published>
+    <summary>Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — ★ 961 (961.0/day)</summary>
+    <author><name>MeshInfiltratorGuide</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/larpcity/larp</id>
+    <title>larpcity/larp</title>
+    <link href="https://github.com/larpcity/larp"/>
+    <updated>2026-12-12T02:40:47.000Z</updated>
+    <published>2026-12-05T11:09:19.000Z</published>
+    <summary>LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp — ★ 16140 (617.4/day)</summary>
+    <author><name>larpcity</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/51bodila/quant-trading-math</id>
+    <title>51bodila/quant-trading-math</title>
+    <link href="https://github.com/51bodila/quant-trading-math"/>
+    <updated>2026-12-10T17:31:23.000Z</updated>
+    <published>2026-12-09T22:03:13.000Z</published>
+    <summary>The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included. — ★ 3472 (612.9/day)</summary>
+    <author><name>51bodila</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/mrnote-ai/MRNote</id>
+    <title>mrnote-ai/MRNote</title>
+    <link href="https://github.com/mrnote-ai/MRNote"/>
+    <updated>2026-12-09T22:02:40.000Z</updated>
+    <published>2026-12-02T12:46:30.000Z</published>
+    <summary>There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub). — ★ 1901 (602.2/day)</summary>
+    <author><name>mrnote-ai</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/anshpay/simbox</id>
+    <title>anshpay/simbox</title>
+    <link href="https://github.com/anshpay/simbox"/>
+    <updated>2026-12-11T19:43:03.000Z</updated>
+    <published>2026-12-08T11:49:20.000Z</published>
+    <summary>Run Apple&#39;s ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM. — ★ 2059 (567.5/day)</summary>
+    <author><name>anshpay</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/HKUDS/Game-Anything</id>
+    <title>HKUDS/Game-Anything</title>
+    <link href="https://github.com/HKUDS/Game-Anything"/>
+    <updated>2026-12-11T18:09:00.000Z</updated>
+    <published>2026-12-06T05:12:35.000Z</published>
+    <summary>Game-Anything: Play Games. Learn Anything — ★ 6242 (475.5/day)</summary>
+    <author><name>HKUDS</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/CustodianSpire/Lossless-Scaling-2026</id>
+    <title>CustodianSpire/Lossless-Scaling-2026</title>
+    <link href="https://github.com/CustodianSpire/Lossless-Scaling-2026"/>
+    <updated>2026-12-11T09:23:55.000Z</updated>
+    <published>2026-12-11T09:21:52.000Z</published>
+    <summary>Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — ★ 466 (466.0/day)</summary>
+    <author><name>CustodianSpire</name></author>
   </entry>
   <entry>
     <id>https://github.com/ampdonortrolley/antimicrox-Enhanced</id>
@@ -210,7 +147,7 @@
     <link href="https://github.com/ampdonortrolley/antimicrox-Enhanced"/>
     <updated>2026-12-11T00:27:56.000Z</updated>
     <published>2026-12-10T23:55:23.000Z</published>
-    <summary>Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles, gyro aiming, macro recorder, 1 000 Hz polling, latency monitor. Windows x64. — ★ 477 (477.0/day)</summary>
+    <summary>Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles, gyro aiming, macro recorder, 1 000 Hz polling, latency monitor. Windows x64. — ★ 477 (424.4/day)</summary>
     <author><name>ampdonortrolley</name></author>
   </entry>
   <entry>
@@ -219,7 +156,7 @@
     <link href="https://github.com/Archmorattle/ExplorerPatcher-Enhanced"/>
     <updated>2026-12-11T00:31:59.000Z</updated>
     <published>2026-12-10T23:55:24.000Z</published>
-    <summary>Unofficial enhanced fork of ExplorerPatcher 26100.6 (GPL-2.0). Settings GUI over the INI, presets, crash guard, one-command rollback, update channels. Windows 11 22H2+ x64. — ★ 476 (476.0/day)</summary>
+    <summary>Unofficial enhanced fork of ExplorerPatcher 26100.6 (GPL-2.0). Settings GUI over the INI, presets, crash guard, one-command rollback, update channels. Windows 11 22H2+ x64. — ★ 476 (423.5/day)</summary>
     <author><name>Archmorattle</name></author>
   </entry>
   <entry>
@@ -228,7 +165,7 @@
     <link href="https://github.com/ActivistHide/BorderlessGaming-Enhanced"/>
     <updated>2026-12-11T00:33:37.000Z</updated>
     <published>2026-12-10T23:55:23.000Z</published>
-    <summary>Unofficial enhanced fork of Borderless Gaming 9.5.9 (GPL-2.0). Rule engine, profiles, HDR10, DPI scaling, anti-cheat safe mode. Windows 10/11 x64, installer and portable ZIP. — ★ 475 (475.0/day)</summary>
+    <summary>Unofficial enhanced fork of Borderless Gaming 9.5.9 (GPL-2.0). Rule engine, profiles, HDR10, DPI scaling, anti-cheat safe mode. Windows 10/11 x64, installer and portable ZIP. — ★ 475 (422.6/day)</summary>
     <author><name>ActivistHide</name></author>
   </entry>
   <entry>
@@ -237,7 +174,7 @@
     <link href="https://github.com/AmberVendorRuminate/btcrecover-Enhanced"/>
     <updated>2026-12-11T00:34:55.000Z</updated>
     <published>2026-12-10T23:55:23.000Z</published>
-    <summary>Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline. — ★ 474 (474.0/day)</summary>
+    <summary>Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline. — ★ 474 (421.7/day)</summary>
     <author><name>AmberVendorRuminate</name></author>
   </entry>
   <entry>
@@ -246,8 +183,17 @@
     <link href="https://github.com/Archivelyafill/ludusavi-Enhanced"/>
     <updated>2026-12-11T00:36:02.000Z</updated>
     <published>2026-12-10T23:55:25.000Z</published>
-    <summary>Unofficial enhanced fork of ludusavi 0.25.0 (MIT). Automatic encrypted save backups, dedup store, WebDAV/S3/SFTP sync, diff-verified restores. Windows x64. — ★ 472 (472.0/day)</summary>
+    <summary>Unofficial enhanced fork of ludusavi 0.25.0 (MIT). Automatic encrypted save backups, dedup store, WebDAV/S3/SFTP sync, diff-verified restores. Windows x64. — ★ 472 (419.9/day)</summary>
     <author><name>Archivelyafill</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Covex-Code/covex-neuron</id>
+    <title>Covex-Code/covex-neuron</title>
+    <link href="https://github.com/Covex-Code/covex-neuron"/>
+    <updated>2026-12-12T02:36:20.000Z</updated>
+    <published>2026-12-05T14:06:06.000Z</published>
+    <summary>Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM. — ★ 3382 (419.3/day)</summary>
+    <author><name>Covex-Code</name></author>
   </entry>
   <entry>
     <id>https://github.com/AdmiralForum50/QuickLook-Enhanced</id>
@@ -255,7 +201,7 @@
     <link href="https://github.com/AdmiralForum50/QuickLook-Enhanced"/>
     <updated>2026-12-11T00:37:03.000Z</updated>
     <published>2026-12-10T23:55:25.000Z</published>
-    <summary>Unofficial enhanced fork of QuickLook 4.1.0 (GPL-3.0). Space-bar previews for 180+ formats incl. RAW, HEIC, archives, fonts. Low-RAM mode, GPU video, plugin SDK. Windows x64. — ★ 471 (471.0/day)</summary>
+    <summary>Unofficial enhanced fork of QuickLook 4.1.0 (GPL-3.0). Space-bar previews for 180+ formats incl. RAW, HEIC, archives, fonts. Low-RAM mode, GPU video, plugin SDK. Windows x64. — ★ 471 (419.0/day)</summary>
     <author><name>AdmiralForum50</name></author>
   </entry>
   <entry>
@@ -264,7 +210,7 @@
     <link href="https://github.com/agentassistantrouter/r2modman-Enhanced"/>
     <updated>2026-12-11T00:38:19.000Z</updated>
     <published>2026-12-10T23:55:25.000Z</published>
-    <summary>Unofficial enhanced fork of r2modmanPlus 3.1.44 (MIT). Snapshots with diff restore, dependency graph, offline cache, share codes. Thunderstore client for Windows x64. — ★ 470 (470.0/day)</summary>
+    <summary>Unofficial enhanced fork of r2modmanPlus 3.1.44 (MIT). Snapshots with diff restore, dependency graph, offline cache, share codes. Thunderstore client for Windows x64. — ★ 470 (418.1/day)</summary>
     <author><name>agentassistantrouter</name></author>
   </entry>
   <entry>
@@ -273,7 +219,61 @@
     <link href="https://github.com/AreaScreenSteal/Optimizer-Enhanced"/>
     <updated>2026-12-11T00:39:38.000Z</updated>
     <published>2026-12-10T23:55:26.000Z</published>
-    <summary>Unofficial enhanced fork of Optimizer 16.7 (GPL-3.0). Profiles, registry undo points with diffed restore, telemetry endpoint map, conflict review. Windows 10/11 x64. — ★ 468 (468.0/day)</summary>
+    <summary>Unofficial enhanced fork of Optimizer 16.7 (GPL-3.0). Profiles, registry undo points with diffed restore, telemetry endpoint map, conflict review. Windows 10/11 x64. — ★ 468 (416.4/day)</summary>
     <author><name>AreaScreenSteal</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/AlchemistModify/Sparrow-Wallet-Enhanced</id>
+    <title>AlchemistModify/Sparrow-Wallet-Enhanced</title>
+    <link href="https://github.com/AlchemistModify/Sparrow-Wallet-Enhanced"/>
+    <updated>2026-12-11T00:40:21.000Z</updated>
+    <published>2026-12-10T23:55:26.000Z</published>
+    <summary>Unofficial enhanced fork of Sparrow Wallet 2.3.0 (Apache-2.0). Portable vault, batch PSBT payouts, device fingerprint pinning, UTXO health. Windows x64, bundled JRE. — ★ 466 (414.6/day)</summary>
+    <author><name>AlchemistModify</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/AssassinMedicStage/vanitygen-plusplus-Enhanced</id>
+    <title>AssassinMedicStage/vanitygen-plusplus-Enhanced</title>
+    <link href="https://github.com/AssassinMedicStage/vanitygen-plusplus-Enhanced"/>
+    <updated>2026-12-11T00:42:11.000Z</updated>
+    <published>2026-12-10T23:55:26.000Z</published>
+    <summary>Unofficial enhanced fork of vanitygen-plusplus 0.2.1 (AGPL-3.0). GUI vanity address generator, 100+ chains, GPU+CPU scheduler, verified exports, offline by default. Windows x64. — ★ 465 (413.7/day)</summary>
+    <author><name>AssassinMedicStage</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/sai2fast/zword</id>
+    <title>sai2fast/zword</title>
+    <link href="https://github.com/sai2fast/zword"/>
+    <updated>2026-12-10T19:39:23.000Z</updated>
+    <published>2026-12-07T06:58:03.000Z</published>
+    <summary>The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. — ★ 2528 (400.6/day)</summary>
+    <author><name>sai2fast</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/maobao-ai/banana3-25d-parallax</id>
+    <title>maobao-ai/banana3-25d-parallax</title>
+    <link href="https://github.com/maobao-ai/banana3-25d-parallax"/>
+    <updated>2026-12-11T01:07:39.000Z</updated>
+    <published>2026-12-09T16:31:18.000Z</published>
+    <summary>Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill) — ★ 910 (390.8/day)</summary>
+    <author><name>maobao-ai</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/ACE-Music/ACE-Music-V1-Flash</id>
+    <title>ACE-Music/ACE-Music-V1-Flash</title>
+    <link href="https://github.com/ACE-Music/ACE-Music-V1-Flash"/>
+    <updated>2026-12-11T20:56:00.000Z</updated>
+    <published>2026-12-11T04:21:45.000Z</published>
+    <summary>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. — ★ 362 (362.0/day)</summary>
+    <author><name>ACE-Music</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/matedor159/almacen-mvp</id>
+    <title>matedor159/almacen-mvp</title>
+    <link href="https://github.com/matedor159/almacen-mvp"/>
+    <updated>2026-12-11T20:51:14.000Z</updated>
+    <published>2026-12-11T20:12:46.000Z</published>
+    <summary>Gestión de almacén para Windows de MVP Labs. Inventario, movimientos, vales y Excel con uso local gratuito. — ★ 337 (337.0/day)</summary>
+    <author><name>matedor159</name></author>
   </entry>
 </feed>
