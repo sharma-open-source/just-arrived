@@ -5,86 +5,50 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2026-12-13T23:08:13.455Z</updated>
-  <entry>
-    <id>https://github.com/skuza-oss/vodka</id>
-    <title>skuza-oss/vodka</title>
-    <link href="https://github.com/skuza-oss/vodka"/>
-    <updated>2026-12-13T17:15:46.000Z</updated>
-    <published>2026-12-06T21:12:44.000Z</published>
-    <summary>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9 — ★ 8036 (3036.6/day)</summary>
-    <author><name>skuza-oss</name></author>
-  </entry>
+  <updated>2026-12-14T10:42:22.582Z</updated>
   <entry>
     <id>https://github.com/wrong-nebula/sculta</id>
     <title>wrong-nebula/sculta</title>
     <link href="https://github.com/wrong-nebula/sculta"/>
-    <updated>2026-12-13T12:46:48.000Z</updated>
+    <updated>2026-12-14T09:00:39.000Z</updated>
     <published>2026-12-02T18:09:07.000Z</published>
-    <summary>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server — ★ 23351 (2791.7/day)</summary>
+    <summary>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server — ★ 24975 (4049.5/day)</summary>
     <author><name>wrong-nebula</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/skuza-oss/vodka</id>
+    <title>skuza-oss/vodka</title>
+    <link href="https://github.com/skuza-oss/vodka"/>
+    <updated>2026-12-14T01:22:46.000Z</updated>
+    <published>2026-12-06T21:12:44.000Z</published>
+    <summary>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9 — ★ 8933 (2598.7/day)</summary>
+    <author><name>skuza-oss</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/LewisOrton/tailremote</id>
+    <title>LewisOrton/tailremote</title>
+    <link href="https://github.com/LewisOrton/tailremote"/>
+    <updated>2026-12-14T06:55:56.000Z</updated>
+    <published>2026-12-02T11:33:28.000Z</published>
+    <summary>0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale. — ★ 3263 (1779.3/day)</summary>
+    <author><name>LewisOrton</name></author>
   </entry>
   <entry>
     <id>https://github.com/tiann/iDroid</id>
     <title>tiann/iDroid</title>
     <link href="https://github.com/tiann/iDroid"/>
-    <updated>2026-12-13T23:00:55.000Z</updated>
+    <updated>2026-12-14T10:37:33.000Z</updated>
     <published>2026-12-09T12:52:57.000Z</published>
-    <summary>Open an app. You&#39;re in iOS. — ★ 11464 (2646.1/day)</summary>
+    <summary>Open an app. You&#39;re in iOS. — ★ 12261 (1713.6/day)</summary>
     <author><name>tiann</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/51bodila/all-uncensored-ai</id>
-    <title>51bodila/all-uncensored-ai</title>
-    <link href="https://github.com/51bodila/all-uncensored-ai"/>
-    <updated>2026-12-10T23:26:39.000Z</updated>
-    <published>2026-12-10T16:25:28.000Z</published>
-    <summary>Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. — ★ 6190 (1717.9/day)</summary>
-    <author><name>51bodila</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/RitOnchain/awesome-free-ai-apis</id>
-    <title>RitOnchain/awesome-free-ai-apis</title>
-    <link href="https://github.com/RitOnchain/awesome-free-ai-apis"/>
-    <updated>2026-12-10T21:54:21.000Z</updated>
-    <published>2026-12-10T15:21:20.000Z</published>
-    <summary>Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month. — ★ 2722 (1056.5/day)</summary>
-    <author><name>RitOnchain</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/anshpay/simbox</id>
-    <title>anshpay/simbox</title>
-    <link href="https://github.com/anshpay/simbox"/>
-    <updated>2026-12-13T22:40:51.000Z</updated>
-    <published>2026-12-08T11:49:20.000Z</published>
-    <summary>Run Apple&#39;s ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM. — ★ 3120 (999.5/day)</summary>
-    <author><name>anshpay</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/anomalyco/blood</id>
-    <title>anomalyco/blood</title>
-    <link href="https://github.com/anomalyco/blood"/>
-    <updated>2026-12-13T22:36:04.000Z</updated>
-    <published>2026-12-12T01:26:58.000Z</published>
-    <summary>A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler. — ★ 1536 (806.9/day)</summary>
-    <author><name>anomalyco</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/mrnote-ai/MRNote</id>
-    <title>mrnote-ai/MRNote</title>
-    <link href="https://github.com/mrnote-ai/MRNote"/>
-    <updated>2026-12-12T22:49:07.000Z</updated>
-    <published>2026-12-02T12:46:30.000Z</published>
-    <summary>There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub). — ★ 2774 (781.5/day)</summary>
-    <author><name>mrnote-ai</name></author>
   </entry>
   <entry>
     <id>https://github.com/ACE-Music/ACE-Music-V1-Flash</id>
     <title>ACE-Music/ACE-Music-V1-Flash</title>
     <link href="https://github.com/ACE-Music/ACE-Music-V1-Flash"/>
-    <updated>2026-12-13T17:09:06.000Z</updated>
+    <updated>2026-12-14T01:59:24.000Z</updated>
     <published>2026-12-11T04:21:45.000Z</published>
-    <summary>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. — ★ 1949 (700.5/day)</summary>
+    <summary>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. — ★ 2209 (765.5/day)</summary>
     <author><name>ACE-Music</name></author>
   </entry>
   <entry>
@@ -93,80 +57,53 @@
     <link href="https://github.com/petergpt/cpp-3d-styles"/>
     <updated>2026-12-12T23:04:18.000Z</updated>
     <published>2026-12-11T16:31:45.000Z</published>
-    <summary>Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene. — ★ 1238 (544.1/day)</summary>
+    <summary>Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene. — ★ 1458 (661.8/day)</summary>
     <author><name>petergpt</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/mikutyan4/P-Accept</id>
+    <title>mikutyan4/P-Accept</title>
+    <link href="https://github.com/mikutyan4/P-Accept"/>
+    <updated>2026-12-14T10:10:13.000Z</updated>
+    <published>2026-12-08T08:20:41.000Z</published>
+    <summary>Calibrated paper acceptance probability &amp; positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill. — ★ 971 (594.7/day)</summary>
+    <author><name>mikutyan4</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/51bodila/all-uncensored-ai</id>
+    <title>51bodila/all-uncensored-ai</title>
+    <link href="https://github.com/51bodila/all-uncensored-ai"/>
+    <updated>2026-12-14T08:12:37.000Z</updated>
+    <published>2026-12-10T16:25:28.000Z</published>
+    <summary>Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. — ★ 6476 (591.3/day)</summary>
+    <author><name>51bodila</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/anomalyco/blood</id>
+    <title>anomalyco/blood</title>
+    <link href="https://github.com/anomalyco/blood"/>
+    <updated>2026-12-13T22:36:04.000Z</updated>
+    <published>2026-12-12T01:26:58.000Z</published>
+    <summary>A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler. — ★ 1681 (571.9/day)</summary>
+    <author><name>anomalyco</name></author>
   </entry>
   <entry>
     <id>https://github.com/HKUDS/Game-Anything</id>
     <title>HKUDS/Game-Anything</title>
     <link href="https://github.com/HKUDS/Game-Anything"/>
-    <updated>2026-12-13T09:29:44.000Z</updated>
+    <updated>2026-12-14T10:12:41.000Z</updated>
     <published>2026-12-06T05:12:35.000Z</published>
-    <summary>Game-Anything: Play Games. Learn Anything — ★ 7010 (508.6/day)</summary>
+    <summary>Game-Anything: Play Games. Learn Anything — ★ 7214 (532.5/day)</summary>
     <author><name>HKUDS</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/LewisOrton/tailremote</id>
-    <title>LewisOrton/tailremote</title>
-    <link href="https://github.com/LewisOrton/tailremote"/>
-    <updated>2026-12-13T08:57:48.000Z</updated>
-    <published>2026-12-02T11:33:28.000Z</published>
-    <summary>0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale. — ★ 1577 (496.9/day)</summary>
-    <author><name>LewisOrton</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/QwenLM/Qwen-SVG</id>
-    <title>QwenLM/Qwen-SVG</title>
-    <link href="https://github.com/QwenLM/Qwen-SVG"/>
-    <updated>2026-12-11T06:28:27.000Z</updated>
-    <published>2026-12-08T14:10:15.000Z</published>
-    <summary>No description. — ★ 3094 (493.4/day)</summary>
-    <author><name>QwenLM</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/51bodila/awesome-chatgpt-trading</id>
-    <title>51bodila/awesome-chatgpt-trading</title>
-    <link href="https://github.com/51bodila/awesome-chatgpt-trading"/>
-    <updated>2026-12-12T11:46:44.000Z</updated>
-    <published>2026-12-11T21:31:11.000Z</published>
-    <summary>Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex. — ★ 988 (477.9/day)</summary>
-    <author><name>51bodila</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/larpcity/larp</id>
-    <title>larpcity/larp</title>
-    <link href="https://github.com/larpcity/larp"/>
-    <updated>2026-12-13T23:05:51.000Z</updated>
-    <published>2026-12-05T11:09:19.000Z</published>
-    <summary>LarpCity main repository. — ★ 16731 (471.5/day)</summary>
-    <author><name>larpcity</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/warpdotdev/open-factory-spec</id>
-    <title>warpdotdev/open-factory-spec</title>
-    <link href="https://github.com/warpdotdev/open-factory-spec"/>
-    <updated>2026-12-11T22:36:27.000Z</updated>
-    <published>2026-12-09T22:12:08.000Z</published>
-    <summary>Open Factory Spec is an open, declarative specification for building software factories. — ★ 1235 (457.2/day)</summary>
-    <author><name>warpdotdev</name></author>
   </entry>
   <entry>
     <id>https://github.com/huami1314/Facet</id>
     <title>huami1314/Facet</title>
     <link href="https://github.com/huami1314/Facet"/>
-    <updated>2026-12-13T14:09:41.000Z</updated>
+    <updated>2026-12-14T10:32:18.000Z</updated>
     <published>2026-12-12T11:38:12.000Z</published>
-    <summary>iOS Wallet card face, status bar &amp; system customization utility (iOS 16.0–27.3 RC) — ★ 673 (455.0/day)</summary>
+    <summary>iOS Wallet card face, status bar &amp; system customization utility (iOS 16.0–27.3 RC) — ★ 814 (414.9/day)</summary>
     <author><name>huami1314</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Misakago/langcore-live2d-studio</id>
-    <title>Misakago/langcore-live2d-studio</title>
-    <link href="https://github.com/Misakago/langcore-live2d-studio"/>
-    <updated>2026-12-13T15:17:14.000Z</updated>
-    <published>2026-12-09T12:17:22.000Z</published>
-    <summary>Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill) — ★ 3088 (435.8/day)</summary>
-    <author><name>Misakago</name></author>
   </entry>
   <entry>
     <id>https://github.com/lovisdotio/cloud-lab</id>
@@ -174,53 +111,80 @@
     <link href="https://github.com/lovisdotio/cloud-lab"/>
     <updated>2026-12-13T21:33:56.000Z</updated>
     <published>2026-12-12T17:49:42.000Z</published>
-    <summary>Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline. — ★ 490 (401.2/day)</summary>
+    <summary>Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline. — ★ 609 (357.6/day)</summary>
     <author><name>lovisdotio</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/ShintoKosei/Opusetta</id>
-    <title>ShintoKosei/Opusetta</title>
-    <link href="https://github.com/ShintoKosei/Opusetta"/>
-    <updated>2026-12-13T16:28:42.000Z</updated>
-    <published>2026-12-11T22:53:47.000Z</published>
-    <summary>LSPosed (API 102) Device Region &amp; Environment Guard Module for Android — ★ 789 (392.5/day)</summary>
-    <author><name>ShintoKosei</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/hejingzhouai/geminidock</id>
-    <title>hejingzhouai/geminidock</title>
-    <link href="https://github.com/hejingzhouai/geminidock"/>
-    <updated>2026-12-13T10:12:03.000Z</updated>
-    <published>2026-12-12T03:51:51.000Z</published>
-    <summary>GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp; CLI — ★ 679 (376.6/day)</summary>
-    <author><name>hejingzhouai</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/51bodila/quant-trading-math</id>
-    <title>51bodila/quant-trading-math</title>
-    <link href="https://github.com/51bodila/quant-trading-math"/>
-    <updated>2026-12-10T17:31:23.000Z</updated>
-    <published>2026-12-09T22:03:13.000Z</published>
-    <summary>The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included. — ★ 3771 (338.6/day)</summary>
-    <author><name>51bodila</name></author>
   </entry>
   <entry>
     <id>https://github.com/erick-hj010/vpngate-auto-sub</id>
     <title>erick-hj010/vpngate-auto-sub</title>
     <link href="https://github.com/erick-hj010/vpngate-auto-sub"/>
-    <updated>2026-12-13T17:30:30.000Z</updated>
+    <updated>2026-12-14T08:35:35.000Z</updated>
     <published>2026-12-09T15:29:28.000Z</published>
-    <summary>把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班 — ★ 772 (322.3/day)</summary>
+    <summary>把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班 — ★ 841 (349.9/day)</summary>
     <author><name>erick-hj010</name></author>
   </entry>
   <entry>
-    <id>https://github.com/anomalyco/tear</id>
-    <title>anomalyco/tear</title>
-    <link href="https://github.com/anomalyco/tear"/>
-    <updated>2026-12-13T17:40:09.000Z</updated>
-    <published>2026-12-10T17:27:35.000Z</published>
-    <summary>Deterministic simulation and model-based testing. Verify your code. — ★ 1740 (296.3/day)</summary>
-    <author><name>anomalyco</name></author>
+    <id>https://github.com/cayden970207/nb3-pixel-character-craft</id>
+    <title>cayden970207/nb3-pixel-character-craft</title>
+    <link href="https://github.com/cayden970207/nb3-pixel-character-craft"/>
+    <updated>2026-12-13T14:13:28.000Z</updated>
+    <published>2026-12-13T03:00:55.000Z</published>
+    <summary>Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir Top-Down mannequins + lossless grid extractor &amp; auto-mirror sheet assembler. — ★ 456 (345.3/day)</summary>
+    <author><name>cayden970207</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/ShintoKosei/Opusetta</id>
+    <title>ShintoKosei/Opusetta</title>
+    <link href="https://github.com/ShintoKosei/Opusetta"/>
+    <updated>2026-12-14T10:22:38.000Z</updated>
+    <published>2026-12-11T22:53:47.000Z</published>
+    <summary>LSPosed (API 102) Device Region &amp; Environment Guard Module for Android — ★ 860 (345.1/day)</summary>
+    <author><name>ShintoKosei</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/anshpay/simbox</id>
+    <title>anshpay/simbox</title>
+    <link href="https://github.com/anshpay/simbox"/>
+    <updated>2026-12-14T10:33:18.000Z</updated>
+    <published>2026-12-08T11:49:20.000Z</published>
+    <summary>Run Apple&#39;s ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM. — ★ 3253 (341.6/day)</summary>
+    <author><name>anshpay</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/larpcity/larp</id>
+    <title>larpcity/larp</title>
+    <link href="https://github.com/larpcity/larp"/>
+    <updated>2026-12-14T10:36:54.000Z</updated>
+    <published>2026-12-05T11:09:19.000Z</published>
+    <summary>LarpCity main repository. — ★ 16843 (302.9/day)</summary>
+    <author><name>larpcity</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/mrnote-ai/MRNote</id>
+    <title>mrnote-ai/MRNote</title>
+    <link href="https://github.com/mrnote-ai/MRNote"/>
+    <updated>2026-12-12T22:49:07.000Z</updated>
+    <published>2026-12-02T12:46:30.000Z</published>
+    <summary>There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub). — ★ 2845 (294.6/day)</summary>
+    <author><name>mrnote-ai</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Lunarion31/Sweep</id>
+    <title>Lunarion31/Sweep</title>
+    <link href="https://github.com/Lunarion31/Sweep"/>
+    <updated>2026-12-13T18:57:24.000Z</updated>
+    <published>2026-12-13T07:41:12.000Z</published>
+    <summary>A free Mac cleaner and storage monitor — ★ 325 (288.7/day)</summary>
+    <author><name>Lunarion31</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/MemoryRookTunnel/Lossless-Scaling-Desktop</id>
+    <title>MemoryRookTunnel/Lossless-Scaling-Desktop</title>
+    <link href="https://github.com/MemoryRookTunnel/Lossless-Scaling-Desktop"/>
+    <updated>2026-12-13T18:34:25.000Z</updated>
+    <published>2026-12-13T18:32:35.000Z</published>
+    <summary>Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — ★ 275 (275.0/day)</summary>
+    <author><name>MemoryRookTunnel</name></author>
   </entry>
   <entry>
     <id>https://github.com/FONSmartChain/fsc-signet</id>
@@ -228,8 +192,26 @@
     <link href="https://github.com/FONSmartChain/fsc-signet"/>
     <updated>2026-12-13T17:38:45.000Z</updated>
     <published>2026-12-13T13:26:05.000Z</published>
-    <summary>Lightweight Ethereum Key Manager &amp; RPC Client in Elixir — ★ 269 (269.0/day)</summary>
+    <summary>Lightweight Ethereum Key Manager &amp; RPC Client in Elixir — ★ 270 (270.0/day)</summary>
     <author><name>FONSmartChain</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Exploit-Garbage/Plumb</id>
+    <title>Exploit-Garbage/Plumb</title>
+    <link href="https://github.com/Exploit-Garbage/Plumb"/>
+    <updated>2026-12-14T06:19:26.000Z</updated>
+    <published>2026-12-12T12:06:44.000Z</published>
+    <summary>Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces. — ★ 518 (266.8/day)</summary>
+    <author><name>Exploit-Garbage</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/hejingzhouai/geminidock</id>
+    <title>hejingzhouai/geminidock</title>
+    <link href="https://github.com/hejingzhouai/geminidock"/>
+    <updated>2026-12-14T06:01:32.000Z</updated>
+    <published>2026-12-12T03:51:51.000Z</published>
+    <summary>GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp; CLI — ★ 740 (265.5/day)</summary>
+    <author><name>hejingzhouai</name></author>
   </entry>
   <entry>
     <id>https://github.com/zhenbai123/GPT-code-video-skills</id>
@@ -237,43 +219,61 @@
     <link href="https://github.com/zhenbai123/GPT-code-video-skills"/>
     <updated>2026-12-12T10:33:25.000Z</updated>
     <published>2026-12-12T08:03:30.000Z</published>
-    <summary>GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本 — ★ 432 (265.3/day)</summary>
+    <summary>GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本 — ★ 557 (263.9/day)</summary>
     <author><name>zhenbai123</name></author>
   </entry>
   <entry>
-    <id>https://github.com/copymuse/iReloc</id>
-    <title>copymuse/iReloc</title>
-    <link href="https://github.com/copymuse/iReloc"/>
-    <updated>2026-12-10T12:20:09.000Z</updated>
-    <published>2026-12-02T15:02:45.000Z</published>
-    <summary>iOS accessory-level location simulator(Virtual Accessory GPS)  — ★ 829 (262.2/day)</summary>
-    <author><name>copymuse</name></author>
+    <id>https://github.com/xsser/agx</id>
+    <title>xsser/agx</title>
+    <link href="https://github.com/xsser/agx"/>
+    <updated>2026-12-14T08:52:11.000Z</updated>
+    <published>2026-12-12T09:11:12.000Z</published>
+    <summary>2x your Antigravity &amp; Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK &amp; Terminal TUI. — ★ 445 (242.7/day)</summary>
+    <author><name>xsser</name></author>
   </entry>
   <entry>
-    <id>https://github.com/Exploit-Garbage/Plumb</id>
-    <title>Exploit-Garbage/Plumb</title>
-    <link href="https://github.com/Exploit-Garbage/Plumb"/>
-    <updated>2026-12-12T16:51:40.000Z</updated>
-    <published>2026-12-12T12:06:44.000Z</published>
-    <summary>Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces. — ★ 382 (261.8/day)</summary>
-    <author><name>Exploit-Garbage</name></author>
+    <id>https://github.com/Rover1218/PixelPerch</id>
+    <title>Rover1218/PixelPerch</title>
+    <link href="https://github.com/Rover1218/PixelPerch"/>
+    <updated>2026-12-14T06:46:04.000Z</updated>
+    <published>2026-12-07T09:36:26.000Z</published>
+    <summary>A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust. — ★ 898 (231.7/day)</summary>
+    <author><name>Rover1218</name></author>
   </entry>
   <entry>
-    <id>https://github.com/lostfnm/hotd0g</id>
-    <title>lostfnm/hotd0g</title>
-    <link href="https://github.com/lostfnm/hotd0g"/>
-    <updated>2026-12-11T23:09:26.000Z</updated>
-    <published>2026-12-11T20:58:48.000Z</published>
-    <summary>No description. — ★ 516 (246.9/day)</summary>
-    <author><name>lostfnm</name></author>
+    <id>https://github.com/Misakago/banana-live2d-studio</id>
+    <title>Misakago/banana-live2d-studio</title>
+    <link href="https://github.com/Misakago/banana-live2d-studio"/>
+    <updated>2026-12-14T10:08:15.000Z</updated>
+    <published>2026-12-09T12:17:22.000Z</published>
+    <summary>Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools. — ★ 3179 (220.6/day)</summary>
+    <author><name>Misakago</name></author>
   </entry>
   <entry>
-    <id>https://github.com/papapitufo/atlas</id>
-    <title>papapitufo/atlas</title>
-    <link href="https://github.com/papapitufo/atlas"/>
-    <updated>2026-12-12T03:12:51.000Z</updated>
-    <published>2026-12-07T16:42:54.000Z</published>
-    <summary>Claude Code plugin: see a codebase as nested boxes, and what changed — ★ 743 (234.2/day)</summary>
-    <author><name>papapitufo</name></author>
+    <id>https://github.com/seek0999v2/Polaris</id>
+    <title>seek0999v2/Polaris</title>
+    <link href="https://github.com/seek0999v2/Polaris"/>
+    <updated>2026-12-14T09:41:05.000Z</updated>
+    <published>2026-12-10T09:14:48.000Z</published>
+    <summary>Free Fortnite companion app for Windows: today&#39;s item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed. — ★ 687 (218.5/day)</summary>
+    <author><name>seek0999v2</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/QwenLM/Qwen-SVG</id>
+    <title>QwenLM/Qwen-SVG</title>
+    <link href="https://github.com/QwenLM/Qwen-SVG"/>
+    <updated>2026-12-11T06:28:27.000Z</updated>
+    <published>2026-12-08T14:10:15.000Z</published>
+    <summary>No description. — ★ 3173 (217.8/day)</summary>
+    <author><name>QwenLM</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Dgkncn/antigravity-breakarmor</id>
+    <title>Dgkncn/antigravity-breakarmor</title>
+    <link href="https://github.com/Dgkncn/antigravity-breakarmor"/>
+    <updated>2026-12-12T02:53:03.000Z</updated>
+    <published>2026-12-12T02:50:44.000Z</published>
+    <summary>Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创 — ★ 438 (205.4/day)</summary>
+    <author><name>Dgkncn</name></author>
   </entry>
 </feed>
