@@ -5,69 +5,78 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2026-12-15T07:58:21.873Z</updated>
+  <updated>2026-12-16T03:42:58.909Z</updated>
   <entry>
-    <id>https://github.com/LewisOrton/tailremote</id>
-    <title>LewisOrton/tailremote</title>
-    <link href="https://github.com/LewisOrton/tailremote"/>
-    <updated>2026-12-14T22:02:26.000Z</updated>
-    <published>2026-12-02T11:33:28.000Z</published>
-    <summary>The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. — ★ 5839 (3199.2/day)</summary>
-    <author><name>LewisOrton</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/wrong-nebula/sculta</id>
-    <title>wrong-nebula/sculta</title>
-    <link href="https://github.com/wrong-nebula/sculta"/>
-    <updated>2026-12-14T15:15:39.000Z</updated>
-    <published>2026-12-02T18:09:07.000Z</published>
-    <summary>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server — ★ 26933 (2688.8/day)</summary>
-    <author><name>wrong-nebula</name></author>
+    <id>https://github.com/walidboulanouar/freefall</id>
+    <title>walidboulanouar/freefall</title>
+    <link href="https://github.com/walidboulanouar/freefall"/>
+    <updated>2026-12-16T02:44:17.000Z</updated>
+    <published>2026-12-15T00:03:35.000Z</published>
+    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ★ 8479 (7357.9/day)</summary>
+    <author><name>walidboulanouar</name></author>
   </entry>
   <entry>
     <id>https://github.com/skuza-oss/vodka</id>
     <title>skuza-oss/vodka</title>
     <link href="https://github.com/skuza-oss/vodka"/>
-    <updated>2026-12-15T05:57:36.000Z</updated>
+    <updated>2026-12-16T01:10:41.000Z</updated>
     <published>2026-12-06T21:12:44.000Z</published>
-    <summary>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9 — ★ 10401 (1775.3/day)</summary>
+    <summary>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9 — ★ 11569 (2281.7/day)</summary>
     <author><name>skuza-oss</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/philschmidd/veyra-wallet</id>
-    <title>philschmidd/veyra-wallet</title>
-    <link href="https://github.com/philschmidd/veyra-wallet"/>
-    <updated>2026-12-14T13:01:19.000Z</updated>
-    <published>2026-12-14T12:56:57.000Z</published>
-    <summary>Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture. — ★ 1626 (1626.0/day)</summary>
-    <author><name>philschmidd</name></author>
   </entry>
   <entry>
     <id>https://github.com/tiann/iDroid</id>
     <title>tiann/iDroid</title>
     <link href="https://github.com/tiann/iDroid"/>
-    <updated>2026-12-15T07:40:35.000Z</updated>
+    <updated>2026-12-16T02:51:39.000Z</updated>
     <published>2026-12-09T12:52:57.000Z</published>
-    <summary>Open an app. You&#39;re in iOS. — ★ 13383 (1440.5/day)</summary>
+    <summary>Open an app. You&#39;re in iOS. — ★ 14094 (1586.4/day)</summary>
     <author><name>tiann</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/walidboulanouar/freefall</id>
-    <title>walidboulanouar/freefall</title>
-    <link href="https://github.com/walidboulanouar/freefall"/>
-    <updated>2026-12-15T02:43:50.000Z</updated>
-    <published>2026-12-15T00:03:35.000Z</published>
-    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ★ 496 (496.0/day)</summary>
-    <author><name>walidboulanouar</name></author>
   </entry>
   <entry>
     <id>https://github.com/doorlessai/explainer-video</id>
     <title>doorlessai/explainer-video</title>
     <link href="https://github.com/doorlessai/explainer-video"/>
-    <updated>2026-12-15T05:30:46.000Z</updated>
+    <updated>2026-12-16T03:17:19.000Z</updated>
     <published>2026-12-06T11:32:02.000Z</published>
-    <summary>Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &amp; more) in pure Three.js &amp; Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity &amp; Cursor. — ★ 1034 (460.9/day)</summary>
+    <summary>Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &amp; more) in pure Three.js &amp; Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity &amp; Cursor. — ★ 1921 (1227.0/day)</summary>
     <author><name>doorlessai</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/saadkamal/opensky</id>
+    <title>saadkamal/opensky</title>
+    <link href="https://github.com/saadkamal/opensky"/>
+    <updated>2026-12-16T03:07:11.000Z</updated>
+    <published>2026-12-14T22:23:08.000Z</published>
+    <summary>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. — ★ 1028 (841.2/day)</summary>
+    <author><name>saadkamal</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/future-agi/omega</id>
+    <title>future-agi/omega</title>
+    <link href="https://github.com/future-agi/omega"/>
+    <updated>2026-12-16T03:32:21.000Z</updated>
+    <published>2026-12-10T07:24:56.000Z</published>
+    <summary>Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) — ★ 914 (640.8/day)</summary>
+    <author><name>future-agi</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/lostfnm/hotd0g</id>
+    <title>lostfnm/hotd0g</title>
+    <link href="https://github.com/lostfnm/hotd0g"/>
+    <updated>2026-12-11T23:09:26.000Z</updated>
+    <published>2026-12-11T20:58:48.000Z</published>
+    <summary>No description. — ★ 1315 (613.9/day)</summary>
+    <author><name>lostfnm</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/HKUDS/Game-Anything</id>
+    <title>HKUDS/Game-Anything</title>
+    <link href="https://github.com/HKUDS/Game-Anything"/>
+    <updated>2026-12-16T02:57:24.000Z</updated>
+    <published>2026-12-06T05:12:35.000Z</published>
+    <summary>Game-Anything: Play Games. Learn Anything — ★ 7834 (536.9/day)</summary>
+    <author><name>HKUDS</name></author>
   </entry>
   <entry>
     <id>https://github.com/51bodila/all-uncensored-ai</id>
@@ -75,8 +84,17 @@
     <link href="https://github.com/51bodila/all-uncensored-ai"/>
     <updated>2026-12-14T08:12:37.000Z</updated>
     <published>2026-12-10T16:25:28.000Z</published>
-    <summary>Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. — ★ 6765 (431.6/day)</summary>
+    <summary>Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. — ★ 7023 (472.8/day)</summary>
     <author><name>51bodila</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/ACE-Music/ACE-Music-V1-Flash</id>
+    <title>ACE-Music/ACE-Music-V1-Flash</title>
+    <link href="https://github.com/ACE-Music/ACE-Music-V1-Flash"/>
+    <updated>2026-12-16T03:09:42.000Z</updated>
+    <published>2026-12-11T04:21:45.000Z</published>
+    <summary>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. — ★ 2737 (457.2/day)</summary>
+    <author><name>ACE-Music</name></author>
   </entry>
   <entry>
     <id>https://github.com/petergpt/cpp-3d-styles</id>
@@ -84,80 +102,8 @@
     <link href="https://github.com/petergpt/cpp-3d-styles"/>
     <updated>2026-12-12T23:04:18.000Z</updated>
     <published>2026-12-11T16:31:45.000Z</published>
-    <summary>Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene. — ★ 1800 (421.9/day)</summary>
+    <summary>Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene. — ★ 1985 (456.3/day)</summary>
     <author><name>petergpt</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/ACE-Music/ACE-Music-V1-Flash</id>
-    <title>ACE-Music/ACE-Music-V1-Flash</title>
-    <link href="https://github.com/ACE-Music/ACE-Music-V1-Flash"/>
-    <updated>2026-12-15T07:36:17.000Z</updated>
-    <published>2026-12-11T04:21:45.000Z</published>
-    <summary>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. — ★ 2511 (421.1/day)</summary>
-    <author><name>ACE-Music</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/markmini1234/ARTEX-Ultra</id>
-    <title>markmini1234/ARTEX-Ultra</title>
-    <link href="https://github.com/markmini1234/ARTEX-Ultra"/>
-    <updated>2026-12-14T14:17:34.000Z</updated>
-    <published>2026-12-06T05:32:21.000Z</published>
-    <summary>No description. — ★ 764 (411.4/day)</summary>
-    <author><name>markmini1234</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/HKUDS/Game-Anything</id>
-    <title>HKUDS/Game-Anything</title>
-    <link href="https://github.com/HKUDS/Game-Anything"/>
-    <updated>2026-12-14T13:39:17.000Z</updated>
-    <published>2026-12-06T05:12:35.000Z</published>
-    <summary>Game-Anything: Play Games. Learn Anything — ★ 7538 (396.3/day)</summary>
-    <author><name>HKUDS</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/cayden970207/nb3-pixel-character-craft</id>
-    <title>cayden970207/nb3-pixel-character-craft</title>
-    <link href="https://github.com/cayden970207/nb3-pixel-character-craft"/>
-    <updated>2026-12-14T17:39:00.000Z</updated>
-    <published>2026-12-13T03:00:55.000Z</published>
-    <summary>Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir Top-Down mannequins + lossless grid extractor &amp; auto-mirror sheet assembler. — ★ 706 (389.6/day)</summary>
-    <author><name>cayden970207</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/mikutyan4/P-Accept</id>
-    <title>mikutyan4/P-Accept</title>
-    <link href="https://github.com/mikutyan4/P-Accept"/>
-    <updated>2026-12-15T04:26:46.000Z</updated>
-    <published>2026-12-08T08:20:41.000Z</published>
-    <summary>Calibrated paper acceptance probability &amp; positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill. — ★ 1121 (363.3/day)</summary>
-    <author><name>mikutyan4</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/bharinosha/portfolio-analysis</id>
-    <title>bharinosha/portfolio-analysis</title>
-    <link href="https://github.com/bharinosha/portfolio-analysis"/>
-    <updated>2026-12-15T00:02:21.000Z</updated>
-    <published>2026-12-13T23:27:31.000Z</published>
-    <summary>Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key. — ★ 483 (356.5/day)</summary>
-    <author><name>bharinosha</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/vanwayplus/open_solved_jepa</id>
-    <title>vanwayplus/open_solved_jepa</title>
-    <link href="https://github.com/vanwayplus/open_solved_jepa"/>
-    <updated>2026-12-15T06:33:17.000Z</updated>
-    <published>2026-12-14T12:38:15.000Z</published>
-    <summary>No description. — ★ 351 (351.0/day)</summary>
-    <author><name>vanwayplus</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/zhenbai123/GPT-code-video-skills</id>
-    <title>zhenbai123/GPT-code-video-skills</title>
-    <link href="https://github.com/zhenbai123/GPT-code-video-skills"/>
-    <updated>2026-12-12T10:33:25.000Z</updated>
-    <published>2026-12-12T08:03:30.000Z</published>
-    <summary>GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本 — ★ 840 (306.3/day)</summary>
-    <author><name>zhenbai123</name></author>
   </entry>
   <entry>
     <id>https://github.com/erkamyaman/sleepytoken</id>
@@ -165,44 +111,17 @@
     <link href="https://github.com/erkamyaman/sleepytoken"/>
     <updated>2026-12-14T20:46:12.000Z</updated>
     <published>2026-12-08T11:07:44.000Z</published>
-    <summary>Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. — ★ 1614 (303.3/day)</summary>
+    <summary>Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. — ★ 1860 (454.6/day)</summary>
     <author><name>erkamyaman</name></author>
   </entry>
   <entry>
-    <id>https://github.com/joranemla/hotd0g-files</id>
-    <title>joranemla/hotd0g-files</title>
-    <link href="https://github.com/joranemla/hotd0g-files"/>
-    <updated>2026-12-15T04:38:40.000Z</updated>
-    <published>2026-12-14T23:03:52.000Z</published>
-    <summary>A hotd0g file browser for iOS 15-27. — ★ 303 (303.0/day)</summary>
-    <author><name>joranemla</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/anomalyco/blood</id>
-    <title>anomalyco/blood</title>
-    <link href="https://github.com/anomalyco/blood"/>
-    <updated>2026-12-13T22:36:04.000Z</updated>
-    <published>2026-12-12T01:26:58.000Z</published>
-    <summary>A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler. — ★ 1931 (296.5/day)</summary>
-    <author><name>anomalyco</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/RitOnchain/awesome-free-fable</id>
-    <title>RitOnchain/awesome-free-fable</title>
-    <link href="https://github.com/RitOnchain/awesome-free-fable"/>
-    <updated>2026-12-14T18:48:47.000Z</updated>
-    <published>2026-12-14T10:48:45.000Z</published>
-    <summary>Run a free, local coding AI distilled from Fable 5&#39;s coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key. — ★ 260 (260.0/day)</summary>
-    <author><name>RitOnchain</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/future-agi/omega</id>
-    <title>future-agi/omega</title>
-    <link href="https://github.com/future-agi/omega"/>
-    <updated>2026-12-15T07:48:26.000Z</updated>
-    <published>2026-12-10T07:24:56.000Z</published>
-    <summary>Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) — ★ 454 (247.0/day)</summary>
-    <author><name>future-agi</name></author>
+    <id>https://github.com/markmini1234/ARTEX-Ultra</id>
+    <title>markmini1234/ARTEX-Ultra</title>
+    <link href="https://github.com/markmini1234/ARTEX-Ultra"/>
+    <updated>2026-12-14T14:17:34.000Z</updated>
+    <published>2026-12-06T05:32:21.000Z</published>
+    <summary>No description. — ★ 982 (445.1/day)</summary>
+    <author><name>markmini1234</name></author>
   </entry>
   <entry>
     <id>https://github.com/IdentityCop/car-negotiation-skill</id>
@@ -210,70 +129,151 @@
     <link href="https://github.com/IdentityCop/car-negotiation-skill"/>
     <updated>2026-12-15T00:58:34.000Z</updated>
     <published>2026-12-15T00:43:49.000Z</published>
-    <summary>No description. — ★ 235 (235.0/day)</summary>
+    <summary>No description. — ★ 490 (435.8/day)</summary>
     <author><name>IdentityCop</name></author>
   </entry>
   <entry>
-    <id>https://github.com/soflomart/proof-of-humanity</id>
-    <title>soflomart/proof-of-humanity</title>
-    <link href="https://github.com/soflomart/proof-of-humanity"/>
-    <updated>2026-12-14T19:28:09.000Z</updated>
-    <published>2026-12-14T17:40:54.000Z</published>
-    <summary>Web4 - the human-only layer of the internet. Proof of personhood, Proof-of-Process for content, an Agent Shield against AI crawlers, and a sealed archive of the pre-2022 human web. — ★ 234 (234.0/day)</summary>
-    <author><name>soflomart</name></author>
+    <id>https://github.com/sarvarbekabdupattoyev/dictator-win</id>
+    <title>sarvarbekabdupattoyev/dictator-win</title>
+    <link href="https://github.com/sarvarbekabdupattoyev/dictator-win"/>
+    <updated>2026-12-07T16:33:50.000Z</updated>
+    <published>2026-12-03T11:33:09.000Z</published>
+    <summary>Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph. — ★ 1297 (406.1/day)</summary>
+    <author><name>sarvarbekabdupattoyev</name></author>
   </entry>
   <entry>
-    <id>https://github.com/larpcity/larp</id>
-    <title>larpcity/larp</title>
-    <link href="https://github.com/larpcity/larp"/>
-    <updated>2026-12-15T07:47:58.000Z</updated>
-    <published>2026-12-05T11:09:19.000Z</published>
-    <summary>LarpCity main repository. — ★ 17041 (232.7/day)</summary>
-    <author><name>larpcity</name></author>
+    <id>https://github.com/anomalyco/blood</id>
+    <title>anomalyco/blood</title>
+    <link href="https://github.com/anomalyco/blood"/>
+    <updated>2026-12-13T22:36:04.000Z</updated>
+    <published>2026-12-12T01:26:58.000Z</published>
+    <summary>A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler. — ★ 2106 (368.0/day)</summary>
+    <author><name>anomalyco</name></author>
   </entry>
   <entry>
-    <id>https://github.com/ds-kimi/keytremor</id>
-    <title>ds-kimi/keytremor</title>
-    <link href="https://github.com/ds-kimi/keytremor"/>
-    <updated>2026-12-15T06:28:12.000Z</updated>
-    <published>2026-12-14T05:09:41.000Z</published>
-    <summary>Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses. — ★ 258 (230.9/day)</summary>
-    <author><name>ds-kimi</name></author>
+    <id>https://github.com/icodehq/icode-dive</id>
+    <title>icodehq/icode-dive</title>
+    <link href="https://github.com/icodehq/icode-dive"/>
+    <updated>2026-12-16T03:34:22.000Z</updated>
+    <published>2026-12-15T07:17:07.000Z</published>
+    <summary>Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development). — ★ 367 (367.0/day)</summary>
+    <author><name>icodehq</name></author>
   </entry>
   <entry>
-    <id>https://github.com/copymuse/iReloc</id>
-    <title>copymuse/iReloc</title>
-    <link href="https://github.com/copymuse/iReloc"/>
-    <updated>2026-12-10T12:20:09.000Z</updated>
-    <published>2026-12-02T15:02:45.000Z</published>
-    <summary>iOS accessory-level location simulator(Virtual Accessory GPS)  — ★ 1121 (219.2/day)</summary>
-    <author><name>copymuse</name></author>
+    <id>https://github.com/zhenbai123/GPT-code-video-skills</id>
+    <title>zhenbai123/GPT-code-video-skills</title>
+    <link href="https://github.com/zhenbai123/GPT-code-video-skills"/>
+    <updated>2026-12-12T10:33:25.000Z</updated>
+    <published>2026-12-12T08:03:30.000Z</published>
+    <summary>GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本 — ★ 955 (344.6/day)</summary>
+    <author><name>zhenbai123</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/cayden970207/nb3-pixel-character-craft</id>
+    <title>cayden970207/nb3-pixel-character-craft</title>
+    <link href="https://github.com/cayden970207/nb3-pixel-character-craft"/>
+    <updated>2026-12-14T17:39:00.000Z</updated>
+    <published>2026-12-13T03:00:55.000Z</published>
+    <summary>Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir Top-Down mannequins + lossless grid extractor &amp; auto-mirror sheet assembler. — ★ 845 (336.8/day)</summary>
+    <author><name>cayden970207</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/vanwayplus/open_solved_jepa</id>
+    <title>vanwayplus/open_solved_jepa</title>
+    <link href="https://github.com/vanwayplus/open_solved_jepa"/>
+    <updated>2026-12-16T02:46:08.000Z</updated>
+    <published>2026-12-14T12:38:15.000Z</published>
+    <summary>No description. — ★ 492 (302.2/day)</summary>
+    <author><name>vanwayplus</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/HACKER2025998/cvedeck</id>
+    <title>HACKER2025998/cvedeck</title>
+    <link href="https://github.com/HACKER2025998/cvedeck"/>
+    <updated>2026-12-05T09:08:57.000Z</updated>
+    <published>2026-12-05T08:42:29.000Z</published>
+    <summary>Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV, EPSS, Exploit-DB, Metasploit, nuclei, ATT&amp;CK, Vulhub, Claude assistant. — ★ 461 (292.7/day)</summary>
+    <author><name>HACKER2025998</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/geohot0199/JEPA</id>
+    <title>geohot0199/JEPA</title>
+    <link href="https://github.com/geohot0199/JEPA"/>
+    <updated>2026-12-15T14:38:02.000Z</updated>
+    <published>2026-12-15T12:19:44.000Z</published>
+    <summary>Here is it what you need.  — ★ 285 (285.0/day)</summary>
+    <author><name>geohot0199</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Rover1218/PixelPerch</id>
+    <title>Rover1218/PixelPerch</title>
+    <link href="https://github.com/Rover1218/PixelPerch"/>
+    <updated>2026-12-15T21:30:25.000Z</updated>
+    <published>2026-12-07T09:36:26.000Z</published>
+    <summary>A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust. — ★ 1226 (284.0/day)</summary>
+    <author><name>Rover1218</name></author>
   </entry>
   <entry>
     <id>https://github.com/SamG-Coder/ProcThreeTree</id>
     <title>SamG-Coder/ProcThreeTree</title>
     <link href="https://github.com/SamG-Coder/ProcThreeTree"/>
-    <updated>2026-12-15T06:06:46.000Z</updated>
+    <updated>2026-12-16T03:24:29.000Z</updated>
     <published>2026-12-11T20:35:36.000Z</published>
-    <summary>No description. — ★ 645 (218.4/day)</summary>
+    <summary>No description. — ★ 767 (281.4/day)</summary>
     <author><name>SamG-Coder</name></author>
   </entry>
   <entry>
-    <id>https://github.com/current/matter</id>
-    <title>current/matter</title>
-    <link href="https://github.com/current/matter"/>
-    <updated>2026-12-15T06:17:22.000Z</updated>
-    <published>2026-12-15T01:23:47.000Z</published>
-    <summary>The best way to control Claude Code, Codex and more from any computer or phone — ★ 211 (211.0/day)</summary>
-    <author><name>current</name></author>
+    <id>https://github.com/ds-kimi/keytremor</id>
+    <title>ds-kimi/keytremor</title>
+    <link href="https://github.com/ds-kimi/keytremor"/>
+    <updated>2026-12-16T01:40:59.000Z</updated>
+    <published>2026-12-14T05:09:41.000Z</published>
+    <summary>Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses. — ★ 528 (272.2/day)</summary>
+    <author><name>ds-kimi</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/joranemla/hotd0g-files</id>
+    <title>joranemla/hotd0g-files</title>
+    <link href="https://github.com/joranemla/hotd0g-files"/>
+    <updated>2026-12-15T04:38:40.000Z</updated>
+    <published>2026-12-14T23:03:52.000Z</published>
+    <summary>A hotd0g file browser for iOS 15-27. — ★ 313 (262.2/day)</summary>
+    <author><name>joranemla</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/gogoymh/ontology-anything</id>
+    <title>gogoymh/ontology-anything</title>
+    <link href="https://github.com/gogoymh/ontology-anything"/>
+    <updated>2026-12-16T02:32:31.000Z</updated>
+    <published>2026-12-06T03:33:08.000Z</published>
+    <summary>Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP &amp; gRPC engine. — ★ 884 (255.4/day)</summary>
+    <author><name>gogoymh</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/RitOnchain/awesome-free-fable</id>
+    <title>RitOnchain/awesome-free-fable</title>
+    <link href="https://github.com/RitOnchain/awesome-free-fable"/>
+    <updated>2026-12-14T18:48:47.000Z</updated>
+    <published>2026-12-14T10:48:45.000Z</published>
+    <summary>Run a free, local coding AI distilled from Fable 5&#39;s coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key. — ★ 422 (247.6/day)</summary>
+    <author><name>RitOnchain</name></author>
   </entry>
   <entry>
     <id>https://github.com/Misakago/langcore-live2d-studio</id>
     <title>Misakago/langcore-live2d-studio</title>
     <link href="https://github.com/Misakago/langcore-live2d-studio"/>
-    <updated>2026-12-15T07:47:32.000Z</updated>
+    <updated>2026-12-15T15:01:01.000Z</updated>
     <published>2026-12-09T12:17:22.000Z</published>
-    <summary>LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 — ★ 3365 (207.9/day)</summary>
+    <summary>LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 — ★ 3455 (239.0/day)</summary>
     <author><name>Misakago</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/bharinosha/portfolio-analysis</id>
+    <title>bharinosha/portfolio-analysis</title>
+    <link href="https://github.com/bharinosha/portfolio-analysis"/>
+    <updated>2026-12-15T00:02:21.000Z</updated>
+    <published>2026-12-13T23:27:31.000Z</published>
+    <summary>Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key. — ★ 483 (221.8/day)</summary>
+    <author><name>bharinosha</name></author>
   </entry>
 </feed>
