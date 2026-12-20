@@ -5,14 +5,14 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2026-12-19T23:00:22.656Z</updated>
+  <updated>2026-12-20T01:53:10.958Z</updated>
   <entry>
     <id>https://github.com/anthropics/rattle</id>
     <title>anthropics/rattle</title>
     <link href="https://github.com/anthropics/rattle"/>
     <updated>2026-12-17T18:59:46.000Z</updated>
     <published>2026-12-17T15:10:54.000Z</published>
-    <summary>No description. — ★ 20608 (8859.7/day)</summary>
+    <summary>No description. — ★ 21185 (14449.3/day)</summary>
     <author><name>anthropics</name></author>
   </entry>
   <entry>
@@ -21,7 +21,7 @@
     <link href="https://github.com/walidboulanouar/freefall"/>
     <updated>2026-12-18T07:10:27.000Z</updated>
     <published>2026-12-15T00:03:35.000Z</published>
-    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ★ 33688 (4077.9/day)</summary>
+    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ★ 33910 (3419.3/day)</summary>
     <author><name>walidboulanouar</name></author>
   </entry>
   <entry>
@@ -30,7 +30,7 @@
     <link href="https://github.com/jonathanmuller/NoModem"/>
     <updated>2026-12-17T09:39:45.000Z</updated>
     <published>2026-12-17T08:51:46.000Z</published>
-    <summary>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. — ★ 5264 (2033.0/day)</summary>
+    <summary>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. — ★ 5572 (3400.7/day)</summary>
     <author><name>jonathanmuller</name></author>
   </entry>
   <entry>
@@ -39,7 +39,7 @@
     <link href="https://github.com/the-shop/mitnc"/>
     <updated>2026-12-19T13:25:03.000Z</updated>
     <published>2026-12-19T13:24:49.000Z</published>
-    <summary>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC — ★ 1406 (1406.0/day)</summary>
+    <summary>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC — ★ 2004 (2004.0/day)</summary>
     <author><name>the-shop</name></author>
   </entry>
   <entry>
@@ -48,44 +48,17 @@
     <link href="https://github.com/azakhary/humanoit"/>
     <updated>2026-12-18T23:24:22.000Z</updated>
     <published>2026-12-15T16:09:30.000Z</published>
-    <summary>Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. — ★ 4073 (1267.2/day)</summary>
+    <summary>Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. — ★ 4191 (1936.8/day)</summary>
     <author><name>azakhary</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator</id>
-    <title>stefaniaeth2/uncensored-ai-photo-video-generator</title>
-    <link href="https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"/>
-    <updated>2026-12-18T16:17:03.000Z</updated>
-    <published>2026-12-18T16:12:00.000Z</published>
-    <summary>Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com — ★ 1442 (1123.4/day)</summary>
-    <author><name>stefaniaeth2</name></author>
   </entry>
   <entry>
     <id>https://github.com/Bndrwe/bob</id>
     <title>Bndrwe/bob</title>
     <link href="https://github.com/Bndrwe/bob"/>
-    <updated>2026-12-19T22:54:23.000Z</updated>
+    <updated>2026-12-20T00:24:55.000Z</updated>
     <published>2026-12-18T20:56:48.000Z</published>
-    <summary>3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies. — ★ 1144 (1053.6/day)</summary>
+    <summary>3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies. — ★ 1269 (1052.4/day)</summary>
     <author><name>Bndrwe</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/lymvista/DeskDive</id>
-    <title>lymvista/DeskDive</title>
-    <link href="https://github.com/lymvista/DeskDive"/>
-    <updated>2026-12-19T18:09:03.000Z</updated>
-    <published>2026-12-15T09:45:49.000Z</published>
-    <summary>Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. — ★ 3979 (886.9/day)</summary>
-    <author><name>lymvista</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/skuza-oss/vodka</id>
-    <title>skuza-oss/vodka</title>
-    <link href="https://github.com/skuza-oss/vodka"/>
-    <updated>2026-12-19T05:31:05.000Z</updated>
-    <published>2026-12-06T21:12:44.000Z</published>
-    <summary>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9 — ★ 14959 (857.8/day)</summary>
-    <author><name>skuza-oss</name></author>
   </entry>
   <entry>
     <id>https://github.com/ACE-Music/ACE-Music-V1-Flash</id>
@@ -93,35 +66,53 @@
     <link href="https://github.com/ACE-Music/ACE-Music-V1-Flash"/>
     <updated>2026-12-19T12:25:33.000Z</updated>
     <published>2026-12-11T04:21:45.000Z</published>
-    <summary>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. — ★ 5415 (850.1/day)</summary>
+    <summary>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. — ★ 5539 (851.1/day)</summary>
     <author><name>ACE-Music</name></author>
   </entry>
   <entry>
     <id>https://github.com/tiann/iDroid</id>
     <title>tiann/iDroid</title>
     <link href="https://github.com/tiann/iDroid"/>
-    <updated>2026-12-19T14:51:16.000Z</updated>
+    <updated>2026-12-19T23:42:06.000Z</updated>
     <published>2026-12-09T12:52:57.000Z</published>
-    <summary>Open an app. You&#39;re in iOS. — ★ 17022 (786.8/day)</summary>
+    <summary>Open an app. You&#39;re in iOS. — ★ 17090 (840.9/day)</summary>
     <author><name>tiann</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/lymvista/DeskDive</id>
+    <title>lymvista/DeskDive</title>
+    <link href="https://github.com/lymvista/DeskDive"/>
+    <updated>2026-12-20T01:40:05.000Z</updated>
+    <published>2026-12-15T09:45:49.000Z</published>
+    <summary>Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. — ★ 4030 (782.5/day)</summary>
+    <author><name>lymvista</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/MURAD135/AgeBloom</id>
+    <title>MURAD135/AgeBloom</title>
+    <link href="https://github.com/MURAD135/AgeBloom"/>
+    <updated>2026-12-19T23:31:26.000Z</updated>
+    <published>2026-12-15T13:46:53.000Z</published>
+    <summary>A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser. — ★ 956 (557.2/day)</summary>
+    <author><name>MURAD135</name></author>
   </entry>
   <entry>
     <id>https://github.com/saadkamal/opensky</id>
     <title>saadkamal/opensky</title>
     <link href="https://github.com/saadkamal/opensky"/>
-    <updated>2026-12-19T17:57:21.000Z</updated>
+    <updated>2026-12-20T01:34:39.000Z</updated>
     <published>2026-12-14T22:23:08.000Z</published>
-    <summary>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. — ★ 6172 (715.3/day)</summary>
+    <summary>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. — ★ 6209 (552.6/day)</summary>
     <author><name>saadkamal</name></author>
   </entry>
   <entry>
-    <id>https://github.com/51bodila/101-percent-of-astra-6.3</id>
-    <title>51bodila/101-percent-of-astra-6.3</title>
-    <link href="https://github.com/51bodila/101-percent-of-astra-6.3"/>
-    <updated>2026-12-18T17:55:35.000Z</updated>
-    <published>2026-12-17T17:43:09.000Z</published>
-    <summary>unlock 101% of GPT-6.3 Astra, set up the way OpenAI&#39;s engineers recommend. full AGENTS.md, one install — ★ 1268 (571.1/day)</summary>
-    <author><name>51bodila</name></author>
+    <id>https://github.com/khanhduytran0/3uFPSync</id>
+    <title>khanhduytran0/3uFPSync</title>
+    <link href="https://github.com/khanhduytran0/3uFPSync"/>
+    <updated>2026-12-19T10:30:45.000Z</updated>
+    <published>2026-12-19T10:07:18.000Z</published>
+    <summary>Standalone script to install 3uTools&#39; FairPlay creds to device, allow permasigning of delisted apps — ★ 523 (523.0/day)</summary>
+    <author><name>khanhduytran0</name></author>
   </entry>
   <entry>
     <id>https://github.com/Dreamulworship/Lossless-Scaling-2026</id>
@@ -133,49 +124,13 @@
     <author><name>Dreamulworship</name></author>
   </entry>
   <entry>
-    <id>https://github.com/khanhduytran0/3uFPSync</id>
-    <title>khanhduytran0/3uFPSync</title>
-    <link href="https://github.com/khanhduytran0/3uFPSync"/>
-    <updated>2026-12-19T10:30:45.000Z</updated>
-    <published>2026-12-19T10:07:18.000Z</published>
-    <summary>Standalone script to install 3uTools&#39; FairPlay creds to device, allow permasigning of delisted apps — ★ 391 (391.0/day)</summary>
-    <author><name>khanhduytran0</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/doorlessai/explainer-video</id>
-    <title>doorlessai/explainer-video</title>
-    <link href="https://github.com/doorlessai/explainer-video"/>
-    <updated>2026-12-18T05:23:44.000Z</updated>
-    <published>2026-12-06T11:32:02.000Z</published>
-    <summary>Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &amp; more) in pure Three.js &amp; Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity &amp; Cursor. — ★ 3937 (382.4/day)</summary>
-    <author><name>doorlessai</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/SirilLM/siri-llm</id>
-    <title>SirilLM/siri-llm</title>
-    <link href="https://github.com/SirilLM/siri-llm"/>
-    <updated>2026-12-18T05:50:39.000Z</updated>
-    <published>2026-12-16T14:01:50.000Z</published>
-    <summary>Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 — ★ 2238 (378.3/day)</summary>
-    <author><name>SirilLM</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/51bodila/all-uncensored-ai</id>
-    <title>51bodila/all-uncensored-ai</title>
-    <link href="https://github.com/51bodila/all-uncensored-ai"/>
-    <updated>2026-12-18T20:22:39.000Z</updated>
-    <published>2026-12-10T16:25:28.000Z</published>
-    <summary>Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. — ★ 8138 (372.7/day)</summary>
-    <author><name>51bodila</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/web-casa/divemakeup</id>
-    <title>web-casa/divemakeup</title>
-    <link href="https://github.com/web-casa/divemakeup"/>
-    <updated>2026-12-19T21:36:04.000Z</updated>
-    <published>2026-12-17T04:27:51.000Z</published>
-    <summary>Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp; MCP. — ★ 1024 (369.3/day)</summary>
-    <author><name>web-casa</name></author>
+    <id>https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator</id>
+    <title>stefaniaeth2/uncensored-ai-photo-video-generator</title>
+    <link href="https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"/>
+    <updated>2026-12-18T16:17:03.000Z</updated>
+    <published>2026-12-18T16:12:00.000Z</published>
+    <summary>Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com — ★ 1442 (447.8/day)</summary>
+    <author><name>stefaniaeth2</name></author>
   </entry>
   <entry>
     <id>https://github.com/emberian/swarmholler</id>
@@ -183,8 +138,62 @@
     <link href="https://github.com/emberian/swarmholler"/>
     <updated>2026-12-17T01:41:57.000Z</updated>
     <published>2026-12-16T21:24:57.000Z</published>
-    <summary>Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. — ★ 986 (321.6/day)</summary>
+    <summary>Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. — ★ 1149 (360.6/day)</summary>
     <author><name>emberian</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/web-casa/divemakeup</id>
+    <title>web-casa/divemakeup</title>
+    <link href="https://github.com/web-casa/divemakeup"/>
+    <updated>2026-12-19T21:36:04.000Z</updated>
+    <published>2026-12-17T04:27:51.000Z</published>
+    <summary>Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp; MCP. — ★ 1051 (314.3/day)</summary>
+    <author><name>web-casa</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/51bodila/101-percent-of-astra-6.3</id>
+    <title>51bodila/101-percent-of-astra-6.3</title>
+    <link href="https://github.com/51bodila/101-percent-of-astra-6.3"/>
+    <updated>2026-12-18T17:55:35.000Z</updated>
+    <published>2026-12-17T17:43:09.000Z</published>
+    <summary>unlock 101% of GPT-6.3 Astra, set up the way OpenAI&#39;s engineers recommend. full AGENTS.md, one install — ★ 1286 (301.3/day)</summary>
+    <author><name>51bodila</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/rustyardorg/rustyard</id>
+    <title>rustyardorg/rustyard</title>
+    <link href="https://github.com/rustyardorg/rustyard"/>
+    <updated>2026-12-20T00:32:53.000Z</updated>
+    <published>2026-12-14T13:17:13.000Z</published>
+    <summary>Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. — ★ 669 (276.3/day)</summary>
+    <author><name>rustyardorg</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/marcoarment/flame</id>
+    <title>marcoarment/flame</title>
+    <link href="https://github.com/marcoarment/flame"/>
+    <updated>2026-12-18T14:32:31.000Z</updated>
+    <published>2026-12-08T01:33:00.000Z</published>
+    <summary>Forecast&#39;s modifications to the LAME MP3 encoder — ★ 660 (255.0/day)</summary>
+    <author><name>marcoarment</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings</id>
+    <title>TestingSpecialist999/Global-AI-API-Gateway-Rankings</title>
+    <link href="https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings"/>
+    <updated>2026-12-19T06:50:24.000Z</updated>
+    <published>2026-12-18T09:07:51.000Z</published>
+    <summary>关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 ·  — ★ 421 (247.9/day)</summary>
+    <author><name>TestingSpecialist999</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/DeepCybo-PhysAI/360-JEPA</id>
+    <title>DeepCybo-PhysAI/360-JEPA</title>
+    <link href="https://github.com/DeepCybo-PhysAI/360-JEPA"/>
+    <updated>2026-12-19T12:53:37.000Z</updated>
+    <published>2026-12-11T08:45:47.000Z</published>
+    <summary>360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench — ★ 1060 (244.8/day)</summary>
+    <author><name>DeepCybo-PhysAI</name></author>
   </entry>
   <entry>
     <id>https://github.com/yushu-ing/MacOverseas</id>
@@ -192,53 +201,8 @@
     <link href="https://github.com/yushu-ing/MacOverseas"/>
     <updated>2026-12-19T19:09:16.000Z</updated>
     <published>2026-12-16T07:40:07.000Z</published>
-    <summary>【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence &amp; ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English） — ★ 1109 (308.9/day)</summary>
+    <summary>【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence &amp; ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English） — ★ 1115 (231.8/day)</summary>
     <author><name>yushu-ing</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/nexu-io/opentv</id>
-    <title>nexu-io/opentv</title>
-    <link href="https://github.com/nexu-io/opentv"/>
-    <updated>2026-12-19T17:11:57.000Z</updated>
-    <published>2026-12-14T16:35:31.000Z</published>
-    <summary>🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok. — ★ 1615 (303.8/day)</summary>
-    <author><name>nexu-io</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/IA-pour-adultes/ai-best-video-tool</id>
-    <title>IA-pour-adultes/ai-best-video-tool</title>
-    <link href="https://github.com/IA-pour-adultes/ai-best-video-tool"/>
-    <updated>2026-12-14T07:54:39.000Z</updated>
-    <published>2026-12-14T07:54:36.000Z</published>
-    <summary>Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git — ★ 997 (292.1/day)</summary>
-    <author><name>IA-pour-adultes</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/jd-opensource/AnyDive</id>
-    <title>jd-opensource/AnyDive</title>
-    <link href="https://github.com/jd-opensource/AnyDive"/>
-    <updated>2026-12-19T14:07:23.000Z</updated>
-    <published>2026-12-17T05:47:05.000Z</published>
-    <summary>A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots. — ★ 653 (240.3/day)</summary>
-    <author><name>jd-opensource</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/arkanapatrick/AI-Waifu-Generator</id>
-    <title>arkanapatrick/AI-Waifu-Generator</title>
-    <link href="https://github.com/arkanapatrick/AI-Waifu-Generator"/>
-    <updated>2026-12-17T18:15:09.000Z</updated>
-    <published>2026-12-17T18:14:39.000Z</published>
-    <summary>AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss — ★ 503 (228.8/day)</summary>
-    <author><name>arkanapatrick</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/erlansandi76/AI-Futa-Manhwa-Generator</id>
-    <title>erlansandi76/AI-Futa-Manhwa-Generator</title>
-    <link href="https://github.com/erlansandi76/AI-Futa-Manhwa-Generator"/>
-    <updated>2026-12-17T18:21:20.000Z</updated>
-    <published>2026-12-17T18:20:29.000Z</published>
-    <summary>Uncensored AI futa &amp; manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn — ★ 500 (227.9/day)</summary>
-    <author><name>erlansandi76</name></author>
   </entry>
   <entry>
     <id>https://github.com/mirabase/mirabase</id>
@@ -246,26 +210,44 @@
     <link href="https://github.com/mirabase/mirabase"/>
     <updated>2026-12-19T18:16:08.000Z</updated>
     <published>2026-12-07T09:34:39.000Z</published>
-    <summary>An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task. — ★ 915 (223.6/day)</summary>
+    <summary>An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task. — ★ 916 (229.9/day)</summary>
     <author><name>mirabase</name></author>
   </entry>
   <entry>
-    <id>https://github.com/MURAD135/AgeBloom</id>
-    <title>MURAD135/AgeBloom</title>
-    <link href="https://github.com/MURAD135/AgeBloom"/>
-    <updated>2026-12-15T13:47:55.000Z</updated>
-    <published>2026-12-15T13:46:53.000Z</published>
-    <summary>A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser. — ★ 956 (218.0/day)</summary>
-    <author><name>MURAD135</name></author>
+    <id>https://github.com/SirilLM/siri-llm</id>
+    <title>SirilLM/siri-llm</title>
+    <link href="https://github.com/SirilLM/siri-llm"/>
+    <updated>2026-12-18T05:50:39.000Z</updated>
+    <published>2026-12-16T14:01:50.000Z</published>
+    <summary>Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 — ★ 2260 (225.3/day)</summary>
+    <author><name>SirilLM</name></author>
   </entry>
   <entry>
-    <id>https://github.com/anbianpatrick/AI-Manga-Girl-Generator</id>
-    <title>anbianpatrick/AI-Manga-Girl-Generator</title>
-    <link href="https://github.com/anbianpatrick/AI-Manga-Girl-Generator"/>
-    <updated>2026-12-17T16:16:27.000Z</updated>
-    <published>2026-12-17T16:15:28.000Z</published>
-    <summary>AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga reader or downloader. Runs in the browser, 18+. Try it: https://dchai.in/g/github.com/ss — ★ 495 (217.0/day)</summary>
-    <author><name>anbianpatrick</name></author>
+    <id>https://github.com/IA-pour-adultes/ai-best-video-tool</id>
+    <title>IA-pour-adultes/ai-best-video-tool</title>
+    <link href="https://github.com/IA-pour-adultes/ai-best-video-tool"/>
+    <updated>2026-12-14T07:54:39.000Z</updated>
+    <published>2026-12-14T07:54:36.000Z</published>
+    <summary>Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git — ★ 997 (224.4/day)</summary>
+    <author><name>IA-pour-adultes</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/51bodila/all-uncensored-ai</id>
+    <title>51bodila/all-uncensored-ai</title>
+    <link href="https://github.com/51bodila/all-uncensored-ai"/>
+    <updated>2026-12-18T20:22:39.000Z</updated>
+    <published>2026-12-10T16:25:28.000Z</published>
+    <summary>Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. — ★ 8148 (217.9/day)</summary>
+    <author><name>51bodila</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/KhairallahA/awesome-free-ai</id>
+    <title>KhairallahA/awesome-free-ai</title>
+    <link href="https://github.com/KhairallahA/awesome-free-ai"/>
+    <updated>2026-12-16T14:01:40.000Z</updated>
+    <published>2026-12-15T15:15:56.000Z</published>
+    <summary>Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs &amp; 110 model endpoints that cost $0 — ★ 474 (209.5/day)</summary>
+    <author><name>KhairallahA</name></author>
   </entry>
   <entry>
     <id>https://github.com/fundotinc/joyride</id>
@@ -273,7 +255,25 @@
     <link href="https://github.com/fundotinc/joyride"/>
     <updated>2026-12-19T00:41:44.000Z</updated>
     <published>2026-12-16T01:03:43.000Z</published>
-    <summary>Skydive foreground prototype for stock Android — ★ 614 (216.0/day)</summary>
+    <summary>Skydive foreground prototype for stock Android — ★ 626 (197.5/day)</summary>
     <author><name>fundotinc</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/xuliang2024/lowb</id>
+    <title>xuliang2024/lowb</title>
+    <link href="https://github.com/xuliang2024/lowb"/>
+    <updated>2026-12-19T06:32:17.000Z</updated>
+    <published>2026-12-16T14:46:24.000Z</published>
+    <summary>AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription &amp; API relay price comparison tracker. — ★ 722 (191.0/day)</summary>
+    <author><name>xuliang2024</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/future-agi/omega</id>
+    <title>future-agi/omega</title>
+    <link href="https://github.com/future-agi/omega"/>
+    <updated>2026-12-20T01:02:11.000Z</updated>
+    <published>2026-12-10T07:24:56.000Z</published>
+    <summary>Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) — ★ 2217 (170.6/day)</summary>
+    <author><name>future-agi</name></author>
   </entry>
 </feed>
