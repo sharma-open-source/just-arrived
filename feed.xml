@@ -5,14 +5,14 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2026-12-22T07:02:35.019Z</updated>
+  <updated>2026-12-22T14:58:58.924Z</updated>
   <entry>
     <id>https://github.com/the-shop/mitnc</id>
     <title>the-shop/mitnc</title>
     <link href="https://github.com/the-shop/mitnc"/>
     <updated>2026-12-19T13:25:03.000Z</updated>
     <published>2026-12-19T13:24:49.000Z</published>
-    <summary>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC — ★ 20390 (6689.0/day)</summary>
+    <summary>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC — ★ 21397 (5946.6/day)</summary>
     <author><name>the-shop</name></author>
   </entry>
   <entry>
@@ -21,7 +21,7 @@
     <link href="https://github.com/anthropics/rattle"/>
     <updated>2026-12-17T18:59:46.000Z</updated>
     <published>2026-12-17T15:10:54.000Z</published>
-    <summary>No description. — ★ 30340 (3801.4/day)</summary>
+    <summary>No description. — ★ 31049 (3463.7/day)</summary>
     <author><name>anthropics</name></author>
   </entry>
   <entry>
@@ -30,7 +30,7 @@
     <link href="https://github.com/walidboulanouar/freefall"/>
     <updated>2026-12-21T03:58:22.000Z</updated>
     <published>2026-12-15T00:03:35.000Z</published>
-    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ★ 39002 (2331.0/day)</summary>
+    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ★ 39652 (2256.4/day)</summary>
     <author><name>walidboulanouar</name></author>
   </entry>
   <entry>
@@ -39,8 +39,17 @@
     <link href="https://github.com/jonathanmuller/NoModem"/>
     <updated>2026-12-21T20:29:29.000Z</updated>
     <published>2026-12-17T08:51:46.000Z</published>
-    <summary>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. — ★ 9900 (1867.1/day)</summary>
+    <summary>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. — ★ 10319 (1744.8/day)</summary>
     <author><name>jonathanmuller</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/21ar/open-ui</id>
+    <title>21ar/open-ui</title>
+    <link href="https://github.com/21ar/open-ui"/>
+    <updated>2026-12-22T06:04:38.000Z</updated>
+    <published>2026-12-21T06:15:06.000Z</published>
+    <summary>No description. — ★ 1596 (1170.3/day)</summary>
+    <author><name>21ar</name></author>
   </entry>
   <entry>
     <id>https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator</id>
@@ -48,8 +57,17 @@
     <link href="https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"/>
     <updated>2026-12-17T18:51:53.000Z</updated>
     <published>2026-12-17T18:51:24.000Z</published>
-    <summary>Anime AI image &amp; video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss — ★ 2226 (1376.9/day)</summary>
+    <summary>Anime AI image &amp; video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss — ★ 2232 (1100.2/day)</summary>
     <author><name>julianpatrick73</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/ACE-Music/ACE-Music-V1-Flash</id>
+    <title>ACE-Music/ACE-Music-V1-Flash</title>
+    <link href="https://github.com/ACE-Music/ACE-Music-V1-Flash"/>
+    <updated>2026-12-22T14:20:23.000Z</updated>
+    <published>2026-12-11T04:21:45.000Z</published>
+    <summary>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. — ★ 7620 (855.1/day)</summary>
+    <author><name>ACE-Music</name></author>
   </entry>
   <entry>
     <id>https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator</id>
@@ -57,17 +75,8 @@
     <link href="https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator"/>
     <updated>2026-12-15T16:28:45.000Z</updated>
     <published>2026-12-15T16:19:47.000Z</published>
-    <summary>AI girlfriend photo &amp; video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn — ★ 1742 (1014.3/day)</summary>
+    <summary>AI girlfriend photo &amp; video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn — ★ 1741 (807.1/day)</summary>
     <author><name>jasersandi</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/ACE-Music/ACE-Music-V1-Flash</id>
-    <title>ACE-Music/ACE-Music-V1-Flash</title>
-    <link href="https://github.com/ACE-Music/ACE-Music-V1-Flash"/>
-    <updated>2026-12-22T06:01:42.000Z</updated>
-    <published>2026-12-11T04:21:45.000Z</published>
-    <summary>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. — ★ 7531 (1005.1/day)</summary>
-    <author><name>ACE-Music</name></author>
   </entry>
   <entry>
     <id>https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator</id>
@@ -75,26 +84,17 @@
     <link href="https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator"/>
     <updated>2026-12-15T16:44:05.000Z</updated>
     <published>2026-12-15T16:38:48.000Z</published>
-    <summary>Uncensored AI image &amp; video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn — ★ 1781 (998.9/day)</summary>
+    <summary>Uncensored AI image &amp; video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn — ★ 1781 (795.4/day)</summary>
     <author><name>kesnsandi</name></author>
   </entry>
   <entry>
     <id>https://github.com/azakhary/humanoit</id>
     <title>azakhary/humanoit</title>
     <link href="https://github.com/azakhary/humanoit"/>
-    <updated>2026-12-21T13:16:17.000Z</updated>
+    <updated>2026-12-22T14:56:05.000Z</updated>
     <published>2026-12-15T16:09:30.000Z</published>
-    <summary>Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. — ★ 6410 (805.6/day)</summary>
+    <summary>Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. — ★ 6612 (765.9/day)</summary>
     <author><name>azakhary</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Sudhendra/pretrain-index</id>
-    <title>Sudhendra/pretrain-index</title>
-    <link href="https://github.com/Sudhendra/pretrain-index"/>
-    <updated>2026-12-22T06:44:40.000Z</updated>
-    <published>2026-12-19T21:14:14.000Z</published>
-    <summary>Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp; MCP — ★ 1690 (765.4/day)</summary>
-    <author><name>Sudhendra</name></author>
   </entry>
   <entry>
     <id>https://github.com/whstudio123/ChipCell</id>
@@ -102,8 +102,35 @@
     <link href="https://github.com/whstudio123/ChipCell"/>
     <updated>2026-12-22T05:55:05.000Z</updated>
     <published>2026-12-21T10:00:52.000Z</published>
-    <summary>A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab. — ★ 733 (733.0/day)</summary>
+    <summary>A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab. — ★ 893 (739.8/day)</summary>
     <author><name>whstudio123</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Sudhendra/pretrain-index</id>
+    <title>Sudhendra/pretrain-index</title>
+    <link href="https://github.com/Sudhendra/pretrain-index"/>
+    <updated>2026-12-22T06:44:40.000Z</updated>
+    <published>2026-12-19T21:14:14.000Z</published>
+    <summary>Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp; MCP — ★ 1716 (625.5/day)</summary>
+    <author><name>Sudhendra</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/tiann/iDroid</id>
+    <title>tiann/iDroid</title>
+    <link href="https://github.com/tiann/iDroid"/>
+    <updated>2026-12-22T14:46:39.000Z</updated>
+    <published>2026-12-09T12:52:57.000Z</published>
+    <summary>Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation. — ★ 18601 (588.6/day)</summary>
+    <author><name>tiann</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</id>
+    <title>GuangYiDing/OPPO-Pad-Mini-macOS-Release</title>
+    <link href="https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"/>
+    <updated>2026-12-22T11:37:05.000Z</updated>
+    <published>2026-12-16T14:12:21.000Z</published>
+    <summary>Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images &amp; dual-boot guides — ★ 3212 (532.5/day)</summary>
+    <author><name>GuangYiDing</name></author>
   </entry>
   <entry>
     <id>https://github.com/erlansandi76/AI-Futa-Manhwa-Generator</id>
@@ -111,7 +138,7 @@
     <link href="https://github.com/erlansandi76/AI-Futa-Manhwa-Generator"/>
     <updated>2026-12-17T18:21:20.000Z</updated>
     <published>2026-12-17T18:20:29.000Z</published>
-    <summary>Uncensored AI futa &amp; manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn — ★ 1302 (619.3/day)</summary>
+    <summary>Uncensored AI futa &amp; manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn — ★ 1300 (491.9/day)</summary>
     <author><name>erlansandi76</name></author>
   </entry>
   <entry>
@@ -120,88 +147,52 @@
     <link href="https://github.com/arkanapatrick/AI-Waifu-Generator"/>
     <updated>2026-12-17T18:15:09.000Z</updated>
     <published>2026-12-17T18:14:39.000Z</published>
-    <summary>AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss — ★ 1296 (613.1/day)</summary>
+    <summary>AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss — ★ 1295 (487.6/day)</summary>
     <author><name>arkanapatrick</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/tiann/iDroid</id>
-    <title>tiann/iDroid</title>
-    <link href="https://github.com/tiann/iDroid"/>
-    <updated>2026-12-22T05:59:11.000Z</updated>
-    <published>2026-12-09T12:52:57.000Z</published>
-    <summary>Open an app. You&#39;re in iOS. — ★ 18405 (587.6/day)</summary>
-    <author><name>tiann</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/21ar/open-ui</id>
-    <title>21ar/open-ui</title>
-    <link href="https://github.com/21ar/open-ui"/>
-    <updated>2026-12-22T06:04:38.000Z</updated>
-    <published>2026-12-21T06:15:06.000Z</published>
-    <summary>No description. — ★ 572 (553.7/day)</summary>
-    <author><name>21ar</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</id>
-    <title>GuangYiDing/OPPO-Pad-Mini-macOS-Release</title>
-    <link href="https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"/>
-    <updated>2026-12-22T02:57:41.000Z</updated>
-    <published>2026-12-16T14:12:21.000Z</published>
-    <summary>Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images &amp; dual-boot guides — ★ 3020 (529.7/day)</summary>
-    <author><name>GuangYiDing</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/saadkamal/opensky</id>
-    <title>saadkamal/opensky</title>
-    <link href="https://github.com/saadkamal/opensky"/>
-    <updated>2026-12-22T06:58:07.000Z</updated>
-    <published>2026-12-14T22:23:08.000Z</published>
-    <summary>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. — ★ 7167 (458.5/day)</summary>
-    <author><name>saadkamal</name></author>
   </entry>
   <entry>
     <id>https://github.com/lymvista/DeskDive</id>
     <title>lymvista/DeskDive</title>
     <link href="https://github.com/lymvista/DeskDive"/>
-    <updated>2026-12-22T04:55:48.000Z</updated>
+    <updated>2026-12-22T14:40:43.000Z</updated>
     <published>2026-12-15T09:45:49.000Z</published>
-    <summary>Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. — ★ 5053 (446.9/day)</summary>
+    <summary>Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. — ★ 5197 (444.5/day)</summary>
     <author><name>lymvista</name></author>
   </entry>
   <entry>
-    <id>https://github.com/Bndrwe/bob</id>
-    <title>Bndrwe/bob</title>
-    <link href="https://github.com/Bndrwe/bob"/>
-    <updated>2026-12-21T20:33:15.000Z</updated>
-    <published>2026-12-18T20:56:48.000Z</published>
-    <summary>3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies. — ★ 2898 (434.5/day)</summary>
-    <author><name>Bndrwe</name></author>
+    <id>https://github.com/saadkamal/opensky</id>
+    <title>saadkamal/opensky</title>
+    <link href="https://github.com/saadkamal/opensky"/>
+    <updated>2026-12-22T14:53:39.000Z</updated>
+    <published>2026-12-14T22:23:08.000Z</published>
+    <summary>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. — ★ 7282 (435.9/day)</summary>
+    <author><name>saadkamal</name></author>
   </entry>
   <entry>
     <id>https://github.com/aliumutidiz/frame-rust</id>
     <title>aliumutidiz/frame-rust</title>
     <link href="https://github.com/aliumutidiz/frame-rust"/>
-    <updated>2026-12-21T19:13:22.000Z</updated>
+    <updated>2026-12-22T13:54:51.000Z</updated>
     <published>2026-12-13T16:05:35.000Z</published>
-    <summary>Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web &amp; apps with low RAM/GPU usage. — ★ 1271 (431.4/day)</summary>
+    <summary>Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web &amp; apps with low RAM/GPU usage. — ★ 1359 (397.7/day)</summary>
     <author><name>aliumutidiz</name></author>
   </entry>
   <entry>
-    <id>https://github.com/khanhduytran0/3uFPSync</id>
-    <title>khanhduytran0/3uFPSync</title>
-    <link href="https://github.com/khanhduytran0/3uFPSync"/>
-    <updated>2026-12-19T10:30:45.000Z</updated>
-    <published>2026-12-19T10:07:18.000Z</published>
-    <summary>Standalone script to install 3uTools&#39; FairPlay creds to device, allow permasigning of delisted apps — ★ 2009 (363.4/day)</summary>
-    <author><name>khanhduytran0</name></author>
+    <id>https://github.com/Bndrwe/bob</id>
+    <title>Bndrwe/bob</title>
+    <link href="https://github.com/Bndrwe/bob"/>
+    <updated>2026-12-22T14:39:51.000Z</updated>
+    <published>2026-12-18T20:56:48.000Z</published>
+    <summary>3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies. — ★ 2959 (383.6/day)</summary>
+    <author><name>Bndrwe</name></author>
   </entry>
   <entry>
     <id>https://github.com/qybaihe/skyphone</id>
     <title>qybaihe/skyphone</title>
     <link href="https://github.com/qybaihe/skyphone"/>
-    <updated>2026-12-22T04:37:51.000Z</updated>
+    <updated>2026-12-22T14:52:41.000Z</updated>
     <published>2026-12-20T16:38:28.000Z</published>
-    <summary>Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&#39;s Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. — ★ 523 (326.9/day)</summary>
+    <summary>Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&#39;s Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. — ★ 721 (373.4/day)</summary>
     <author><name>qybaihe</name></author>
   </entry>
   <entry>
@@ -210,8 +201,17 @@
     <link href="https://github.com/larp-more-better/larp-more-better"/>
     <updated>2026-12-21T08:28:31.000Z</updated>
     <published>2026-12-10T22:43:24.000Z</published>
-    <summary>No description. — ★ 1405 (307.7/day)</summary>
+    <summary>No description. — ★ 1540 (328.1/day)</summary>
     <author><name>larp-more-better</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/khanhduytran0/3uFPSync</id>
+    <title>khanhduytran0/3uFPSync</title>
+    <link href="https://github.com/khanhduytran0/3uFPSync"/>
+    <updated>2026-12-19T10:30:45.000Z</updated>
+    <published>2026-12-19T10:07:18.000Z</published>
+    <summary>Standalone script to install 3uTools&#39; FairPlay creds to device, allow permasigning of delisted apps — ★ 2028 (301.1/day)</summary>
+    <author><name>khanhduytran0</name></author>
   </entry>
   <entry>
     <id>https://github.com/cicinauramaya/NemesIIS-Mitigation</id>
@@ -219,7 +219,7 @@
     <link href="https://github.com/cicinauramaya/NemesIIS-Mitigation"/>
     <updated>2026-12-20T20:43:24.000Z</updated>
     <published>2026-12-20T20:36:23.000Z</published>
-    <summary>Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability. — ★ 435 (303.2/day)</summary>
+    <summary>Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability. — ★ 472 (267.3/day)</summary>
     <author><name>cicinauramaya</name></author>
   </entry>
   <entry>
@@ -228,8 +228,17 @@
     <link href="https://github.com/emberian/swarmholler"/>
     <updated>2026-12-17T01:41:57.000Z</updated>
     <published>2026-12-16T21:24:57.000Z</published>
-    <summary>Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. — ★ 2326 (276.8/day)</summary>
+    <summary>Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. — ★ 2372 (248.7/day)</summary>
     <author><name>emberian</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/nexu-io/opentv</id>
+    <title>nexu-io/opentv</title>
+    <link href="https://github.com/nexu-io/opentv"/>
+    <updated>2026-12-22T14:47:56.000Z</updated>
+    <published>2026-12-14T16:35:31.000Z</published>
+    <summary>🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok. — ★ 2151 (235.2/day)</summary>
+    <author><name>nexu-io</name></author>
   </entry>
   <entry>
     <id>https://github.com/TiElixir/blender-anything</id>
@@ -237,7 +246,7 @@
     <link href="https://github.com/TiElixir/blender-anything"/>
     <updated>2026-12-21T21:27:56.000Z</updated>
     <published>2026-12-16T12:56:18.000Z</published>
-    <summary>Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses. — ★ 1889 (246.6/day)</summary>
+    <summary>Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses. — ★ 1934 (224.1/day)</summary>
     <author><name>TiElixir</name></author>
   </entry>
   <entry>
@@ -246,7 +255,7 @@
     <link href="https://github.com/RitOnchain/opentick"/>
     <updated>2026-12-20T10:27:21.000Z</updated>
     <published>2026-12-19T18:23:00.000Z</published>
-    <summary>Open-source TradingView alternative in one native binary, written in Anthropic&#39;s Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys. — ★ 1283 (235.0/day)</summary>
+    <summary>Open-source TradingView alternative in one native binary, written in Anthropic&#39;s Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys. — ★ 1321 (210.6/day)</summary>
     <author><name>RitOnchain</name></author>
   </entry>
   <entry>
@@ -255,25 +264,16 @@
     <link href="https://github.com/huami1314/Facet"/>
     <updated>2026-12-21T18:01:16.000Z</updated>
     <published>2026-12-12T11:38:12.000Z</published>
-    <summary>iOS Wallet card face, status bar &amp; system customization utility (iOS 26.0–27.4 beta &amp; TrollStore) — ★ 1716 (228.8/day)</summary>
+    <summary>iOS Wallet card face, status bar &amp; system customization utility (iOS 26.0–27.4 beta &amp; TrollStore) — ★ 1747 (201.3/day)</summary>
     <author><name>huami1314</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/nexu-io/opentv</id>
-    <title>nexu-io/opentv</title>
-    <link href="https://github.com/nexu-io/opentv"/>
-    <updated>2026-12-22T06:56:55.000Z</updated>
-    <published>2026-12-14T16:35:31.000Z</published>
-    <summary>🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok. — ★ 2063 (227.3/day)</summary>
-    <author><name>nexu-io</name></author>
   </entry>
   <entry>
     <id>https://github.com/soci-art/3uFPSync-iOS</id>
     <title>soci-art/3uFPSync-iOS</title>
     <link href="https://github.com/soci-art/3uFPSync-iOS"/>
-    <updated>2026-12-21T16:16:20.000Z</updated>
+    <updated>2026-12-22T11:31:29.000Z</updated>
     <published>2026-12-19T19:41:53.000Z</published>
-    <summary>移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 — ★ 908 (215.7/day)</summary>
+    <summary>移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback. — ★ 936 (189.0/day)</summary>
     <author><name>soci-art</name></author>
   </entry>
 </feed>
