@@ -5,33 +5,15 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2026-12-24T01:53:04.645Z</updated>
+  <updated>2026-12-24T08:46:29.498Z</updated>
   <entry>
     <id>https://github.com/anomalyco/blood</id>
     <title>anomalyco/blood</title>
     <link href="https://github.com/anomalyco/blood"/>
-    <updated>2026-12-24T01:50:49.000Z</updated>
+    <updated>2026-12-24T08:44:20.000Z</updated>
     <published>2026-12-12T01:26:58.000Z</published>
-    <summary>A stupidly fast language for building anything. — ★ 7505 (4248.4/day)</summary>
+    <summary>A stupidly fast language for building anything. — ★ 8143 (3822.4/day)</summary>
     <author><name>anomalyco</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/the-shop/mitnc</id>
-    <title>the-shop/mitnc</title>
-    <link href="https://github.com/the-shop/mitnc"/>
-    <updated>2026-12-23T15:41:27.000Z</updated>
-    <published>2026-12-19T13:24:49.000Z</published>
-    <summary>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC — ★ 23500 (1584.6/day)</summary>
-    <author><name>the-shop</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/PycKamil/skyfall</id>
-    <title>PycKamil/skyfall</title>
-    <link href="https://github.com/PycKamil/skyfall"/>
-    <updated>2026-12-24T00:18:48.000Z</updated>
-    <published>2026-12-19T22:45:06.000Z</published>
-    <summary>A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. — ★ 1948 (1518.7/day)</summary>
-    <author><name>PycKamil</name></author>
   </entry>
   <entry>
     <id>https://github.com/walidboulanouar/freefall</id>
@@ -39,16 +21,43 @@
     <link href="https://github.com/walidboulanouar/freefall"/>
     <updated>2026-12-23T22:29:55.000Z</updated>
     <published>2026-12-15T00:03:35.000Z</published>
-    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ★ 41684 (1507.6/day)</summary>
+    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ★ 42055 (1462.3/day)</summary>
     <author><name>walidboulanouar</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/PycKamil/skyfall</id>
+    <title>PycKamil/skyfall</title>
+    <link href="https://github.com/PycKamil/skyfall"/>
+    <updated>2026-12-24T08:19:32.000Z</updated>
+    <published>2026-12-19T22:45:06.000Z</published>
+    <summary>A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. — ★ 2291 (1450.6/day)</summary>
+    <author><name>PycKamil</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/the-shop/mitnc</id>
+    <title>the-shop/mitnc</title>
+    <link href="https://github.com/the-shop/mitnc"/>
+    <updated>2026-12-23T15:41:27.000Z</updated>
+    <published>2026-12-19T13:24:49.000Z</published>
+    <summary>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC — ★ 23752 (1436.0/day)</summary>
+    <author><name>the-shop</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Taichu-AI/ZDTaichu5.1-4B</id>
+    <title>Taichu-AI/ZDTaichu5.1-4B</title>
+    <link href="https://github.com/Taichu-AI/ZDTaichu5.1-4B"/>
+    <updated>2026-12-20T15:33:54.000Z</updated>
+    <published>2026-12-18T15:11:56.000Z</published>
+    <summary>ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action — ★ 1834 (1012.7/day)</summary>
+    <author><name>Taichu-AI</name></author>
   </entry>
   <entry>
     <id>https://github.com/21ar/open-ui</id>
     <title>21ar/open-ui</title>
     <link href="https://github.com/21ar/open-ui"/>
-    <updated>2026-12-23T12:17:07.000Z</updated>
+    <updated>2026-12-24T03:59:24.000Z</updated>
     <published>2026-12-21T06:15:06.000Z</published>
-    <summary>A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. — ★ 3647 (1059.8/day)</summary>
+    <summary>A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. — ★ 3862 (994.4/day)</summary>
     <author><name>21ar</name></author>
   </entry>
   <entry>
@@ -57,35 +66,35 @@
     <link href="https://github.com/anthropics/rattle"/>
     <updated>2026-12-17T18:59:46.000Z</updated>
     <published>2026-12-17T15:10:54.000Z</published>
-    <summary>No description. — ★ 32445 (982.8/day)</summary>
+    <summary>No description. — ★ 32620 (904.4/day)</summary>
     <author><name>anthropics</name></author>
   </entry>
   <entry>
-    <id>https://github.com/southforemancrack/Lossless-Scaling-Desktop</id>
-    <title>southforemancrack/Lossless-Scaling-Desktop</title>
-    <link href="https://github.com/southforemancrack/Lossless-Scaling-Desktop"/>
-    <updated>2026-12-23T18:02:51.000Z</updated>
-    <published>2026-12-23T18:00:47.000Z</published>
-    <summary>Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — ★ 746 (746.0/day)</summary>
-    <author><name>southforemancrack</name></author>
+    <id>https://github.com/vunokfertoas/codex-jailbreak</id>
+    <title>vunokfertoas/codex-jailbreak</title>
+    <link href="https://github.com/vunokfertoas/codex-jailbreak"/>
+    <updated>2026-12-23T22:57:29.000Z</updated>
+    <published>2026-12-21T22:18:06.000Z</published>
+    <summary>Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。 — ★ 929 (589.5/day)</summary>
+    <author><name>vunokfertoas</name></author>
   </entry>
   <entry>
-    <id>https://github.com/jonathanmuller/NoModem</id>
-    <title>jonathanmuller/NoModem</title>
-    <link href="https://github.com/jonathanmuller/NoModem"/>
-    <updated>2026-12-23T22:57:06.000Z</updated>
-    <published>2026-12-17T08:51:46.000Z</published>
-    <summary>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. — ★ 11043 (499.8/day)</summary>
-    <author><name>jonathanmuller</name></author>
+    <id>https://github.com/zeeekh35k/deepseek-pojia</id>
+    <title>zeeekh35k/deepseek-pojia</title>
+    <link href="https://github.com/zeeekh35k/deepseek-pojia"/>
+    <updated>2026-12-23T23:24:41.000Z</updated>
+    <published>2026-12-23T22:15:33.000Z</published>
+    <summary>deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 — ★ 549 (549.0/day)</summary>
+    <author><name>zeeekh35k</name></author>
   </entry>
   <entry>
-    <id>https://github.com/lymvista/DeskDive</id>
-    <title>lymvista/DeskDive</title>
-    <link href="https://github.com/lymvista/DeskDive"/>
-    <updated>2026-12-23T22:00:41.000Z</updated>
-    <published>2026-12-15T09:45:49.000Z</published>
-    <summary>Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS &amp; Windows. &lt;6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP. — ★ 5870 (471.0/day)</summary>
-    <author><name>lymvista</name></author>
+    <id>https://github.com/khang99kl/ai-pentest</id>
+    <title>khang99kl/ai-pentest</title>
+    <link href="https://github.com/khang99kl/ai-pentest"/>
+    <updated>2026-12-22T03:42:54.000Z</updated>
+    <published>2026-12-22T00:14:01.000Z</published>
+    <summary>AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 — ★ 945 (546.3/day)</summary>
+    <author><name>khang99kl</name></author>
   </entry>
   <entry>
     <id>https://github.com/houlong-xiong/Harmonic-Reasoning</id>
@@ -93,8 +102,26 @@
     <link href="https://github.com/houlong-xiong/Harmonic-Reasoning"/>
     <updated>2026-12-23T08:38:00.000Z</updated>
     <published>2026-12-23T07:30:53.000Z</published>
-    <summary>Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies. — ★ 471 (471.0/day)</summary>
+    <summary>Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies. — ★ 547 (519.7/day)</summary>
     <author><name>houlong-xiong</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/lymvista/DeskDive</id>
+    <title>lymvista/DeskDive</title>
+    <link href="https://github.com/lymvista/DeskDive"/>
+    <updated>2026-12-24T07:38:08.000Z</updated>
+    <published>2026-12-15T09:45:49.000Z</published>
+    <summary>Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS &amp; Windows. &lt;6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP. — ★ 5977 (450.4/day)</summary>
+    <author><name>lymvista</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/jonathanmuller/NoModem</id>
+    <title>jonathanmuller/NoModem</title>
+    <link href="https://github.com/jonathanmuller/NoModem"/>
+    <updated>2026-12-23T22:57:06.000Z</updated>
+    <published>2026-12-17T08:51:46.000Z</published>
+    <summary>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. — ★ 11112 (445.2/day)</summary>
+    <author><name>jonathanmuller</name></author>
   </entry>
   <entry>
     <id>https://github.com/Bndrwe/bob</id>
@@ -102,7 +129,7 @@
     <link href="https://github.com/Bndrwe/bob"/>
     <updated>2026-12-24T00:36:11.000Z</updated>
     <published>2026-12-18T20:56:48.000Z</published>
-    <summary>A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. — ★ 3515 (455.3/day)</summary>
+    <summary>A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. — ★ 3623 (438.6/day)</summary>
     <author><name>Bndrwe</name></author>
   </entry>
   <entry>
@@ -111,17 +138,26 @@
     <link href="https://github.com/azakhary/humanoit"/>
     <updated>2026-12-23T13:00:55.000Z</updated>
     <published>2026-12-15T16:09:30.000Z</published>
-    <summary>Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. — ★ 7243 (445.1/day)</summary>
+    <summary>Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. — ★ 7356 (434.2/day)</summary>
     <author><name>azakhary</name></author>
   </entry>
   <entry>
     <id>https://github.com/saadkamal/opensky</id>
     <title>saadkamal/opensky</title>
     <link href="https://github.com/saadkamal/opensky"/>
-    <updated>2026-12-24T01:45:38.000Z</updated>
+    <updated>2026-12-24T06:05:48.000Z</updated>
     <published>2026-12-14T22:23:08.000Z</published>
-    <summary>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. — ★ 7867 (433.0/day)</summary>
+    <summary>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. — ★ 7958 (408.6/day)</summary>
     <author><name>saadkamal</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/binkljinokef/dsh-purge</id>
+    <title>binkljinokef/dsh-purge</title>
+    <link href="https://github.com/binkljinokef/dsh-purge"/>
+    <updated>2026-12-23T22:58:09.000Z</updated>
+    <published>2026-12-21T22:17:21.000Z</published>
+    <summary>dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a — ★ 724 (404.9/day)</summary>
+    <author><name>binkljinokef</name></author>
   </entry>
   <entry>
     <id>https://github.com/context-dot-dev/slopsans</id>
@@ -129,44 +165,53 @@
     <link href="https://github.com/context-dot-dev/slopsans"/>
     <updated>2026-12-23T23:18:39.000Z</updated>
     <published>2026-12-22T22:20:32.000Z</published>
-    <summary>An OpenType font that underlines AI clichés as you type. Try it locally in your browser. — ★ 441 (384.3/day)</summary>
+    <summary>An OpenType font that underlines AI clichés as you type. Try it locally in your browser. — ★ 512 (356.9/day)</summary>
     <author><name>context-dot-dev</name></author>
   </entry>
   <entry>
-    <id>https://github.com/Taichu-AI/ZDTaichu5.1-4B</id>
-    <title>Taichu-AI/ZDTaichu5.1-4B</title>
-    <link href="https://github.com/Taichu-AI/ZDTaichu5.1-4B"/>
-    <updated>2026-12-20T15:33:54.000Z</updated>
-    <published>2026-12-18T15:11:56.000Z</published>
-    <summary>ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action — ★ 727 (255.9/day)</summary>
-    <author><name>Taichu-AI</name></author>
+    <id>https://github.com/erfanzar/inferrax</id>
+    <title>erfanzar/inferrax</title>
+    <link href="https://github.com/erfanzar/inferrax"/>
+    <updated>2026-12-23T19:35:01.000Z</updated>
+    <published>2026-12-22T23:17:36.000Z</published>
+    <summary>Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM — ★ 496 (355.5/day)</summary>
+    <author><name>erfanzar</name></author>
   </entry>
   <entry>
-    <id>https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</id>
-    <title>GuangYiDing/OPPO-Pad-Mini-macOS-Release</title>
-    <link href="https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"/>
-    <updated>2026-12-23T03:28:39.000Z</updated>
-    <published>2026-12-16T14:12:21.000Z</published>
-    <summary>Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images &amp; dual-boot guides — ★ 3529 (238.3/day)</summary>
-    <author><name>GuangYiDing</name></author>
+    <id>https://github.com/Reukix/Reloc2</id>
+    <title>Reukix/Reloc2</title>
+    <link href="https://github.com/Reukix/Reloc2"/>
+    <updated>2026-12-23T06:56:28.000Z</updated>
+    <published>2026-12-22T21:23:53.000Z</published>
+    <summary>Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy — ★ 434 (294.4/day)</summary>
+    <author><name>Reukix</name></author>
   </entry>
   <entry>
     <id>https://github.com/MiG-NJU/MiniSkydive</id>
     <title>MiG-NJU/MiniSkydive</title>
     <link href="https://github.com/MiG-NJU/MiniSkydive"/>
-    <updated>2026-12-23T14:13:04.000Z</updated>
+    <updated>2026-12-24T08:39:04.000Z</updated>
     <published>2026-12-16T06:32:18.000Z</published>
-    <summary>✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction — ★ 917 (229.9/day)</summary>
+    <summary>✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction — ★ 1066 (290.7/day)</summary>
     <author><name>MiG-NJU</name></author>
   </entry>
   <entry>
-    <id>https://github.com/qybaihe/skyphone</id>
-    <title>qybaihe/skyphone</title>
-    <link href="https://github.com/qybaihe/skyphone"/>
-    <updated>2026-12-23T10:48:30.000Z</updated>
-    <published>2026-12-20T16:38:28.000Z</published>
-    <summary>Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&#39;s Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. — ★ 983 (200.3/day)</summary>
-    <author><name>qybaihe</name></author>
+    <id>https://github.com/ACE-Music/ACE-Music-V1-Flash</id>
+    <title>ACE-Music/ACE-Music-V1-Flash</title>
+    <link href="https://github.com/ACE-Music/ACE-Music-V1-Flash"/>
+    <updated>2026-12-24T08:41:30.000Z</updated>
+    <published>2026-12-11T04:21:45.000Z</published>
+    <summary>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. — ★ 7961 (234.3/day)</summary>
+    <author><name>ACE-Music</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</id>
+    <title>GuangYiDing/OPPO-Pad-Mini-macOS-Release</title>
+    <link href="https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"/>
+    <updated>2026-12-24T08:37:10.000Z</updated>
+    <published>2026-12-16T14:12:21.000Z</published>
+    <summary>Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images &amp; dual-boot guides — ★ 3585 (229.2/day)</summary>
+    <author><name>GuangYiDing</name></author>
   </entry>
   <entry>
     <id>https://github.com/SamG-Coder/ProcThreeTree</id>
@@ -174,8 +219,44 @@
     <link href="https://github.com/SamG-Coder/ProcThreeTree"/>
     <updated>2026-12-23T21:40:59.000Z</updated>
     <published>2026-12-11T20:35:36.000Z</published>
-    <summary>No description. — ★ 1279 (200.3/day)</summary>
+    <summary>No description. — ★ 1374 (227.7/day)</summary>
     <author><name>SamG-Coder</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Meenic/firing-order</id>
+    <title>Meenic/firing-order</title>
+    <link href="https://github.com/Meenic/firing-order"/>
+    <updated>2026-12-24T08:00:04.000Z</updated>
+    <published>2026-12-23T17:31:53.000Z</published>
+    <summary>Nineteen engines you can drive from your terminal. Every sound is simulated live in C++ — ★ 199 (199.0/day)</summary>
+    <author><name>Meenic</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/qybaihe/skyphone</id>
+    <title>qybaihe/skyphone</title>
+    <link href="https://github.com/qybaihe/skyphone"/>
+    <updated>2026-12-24T08:29:12.000Z</updated>
+    <published>2026-12-20T16:38:28.000Z</published>
+    <summary>Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT&#39;s Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. — ★ 1027 (190.4/day)</summary>
+    <author><name>qybaihe</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/hawerjamon/vodka</id>
+    <title>hawerjamon/vodka</title>
+    <link href="https://github.com/hawerjamon/vodka"/>
+    <updated>2026-12-23T22:58:58.000Z</updated>
+    <published>2026-12-18T20:08:10.000Z</published>
+    <summary>vodka is a high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher with an HLSL shader pipeline. — ★ 468 (188.2/day)</summary>
+    <author><name>hawerjamon</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/hawerjamon/gpt-pojia</id>
+    <title>hawerjamon/gpt-pojia</title>
+    <link href="https://github.com/hawerjamon/gpt-pojia"/>
+    <updated>2026-12-23T23:25:00.000Z</updated>
+    <published>2026-12-23T22:16:27.000Z</published>
+    <summary>GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 — ★ 185 (185.0/day)</summary>
+    <author><name>hawerjamon</name></author>
   </entry>
   <entry>
     <id>https://github.com/BreadJS/elnino</id>
@@ -183,97 +264,16 @@
     <link href="https://github.com/BreadJS/elnino"/>
     <updated>2026-12-23T11:55:56.000Z</updated>
     <published>2026-12-19T22:02:52.000Z</published>
-    <summary>PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/ — ★ 473 (197.5/day)</summary>
+    <summary>PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/ — ★ 503 (177.9/day)</summary>
     <author><name>BreadJS</name></author>
   </entry>
   <entry>
-    <id>https://github.com/cihataykas/talktofit-3d-exercises</id>
-    <title>cihataykas/talktofit-3d-exercises</title>
-    <link href="https://github.com/cihataykas/talktofit-3d-exercises"/>
-    <updated>2026-12-23T17:45:29.000Z</updated>
-    <published>2026-12-23T12:08:43.000Z</published>
-    <summary>680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android. — ★ 182 (182.0/day)</summary>
-    <author><name>cihataykas</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/aliumutidiz/frame-rust</id>
-    <title>aliumutidiz/frame-rust</title>
-    <link href="https://github.com/aliumutidiz/frame-rust"/>
-    <updated>2026-12-23T19:50:53.000Z</updated>
-    <published>2026-12-13T16:05:35.000Z</published>
-    <summary>Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web &amp; apps with low RAM/GPU usage. — ★ 1630 (178.9/day)</summary>
-    <author><name>aliumutidiz</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Roboparty/INTACT-Zero</id>
-    <title>Roboparty/INTACT-Zero</title>
-    <link href="https://github.com/Roboparty/INTACT-Zero"/>
-    <updated>2026-12-23T12:59:54.000Z</updated>
-    <published>2026-12-23T11:36:39.000Z</published>
-    <summary>No description. — ★ 178 (178.0/day)</summary>
-    <author><name>Roboparty</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Xin200203/UMI-GT</id>
-    <title>Xin200203/UMI-GT</title>
-    <link href="https://github.com/Xin200203/UMI-GT"/>
-    <updated>2026-12-23T07:47:54.000Z</updated>
-    <published>2026-12-23T07:46:42.000Z</published>
-    <summary>UMI-GT: Inertially Grounded Visual Geometry for Metric End-Effector Trajectories from Handheld Demonstrations — ★ 177 (177.0/day)</summary>
-    <author><name>Xin200203</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/rustyardorg/rustyard</id>
-    <title>rustyardorg/rustyard</title>
-    <link href="https://github.com/rustyardorg/rustyard"/>
-    <updated>2026-12-23T20:16:58.000Z</updated>
-    <published>2026-12-14T13:17:13.000Z</published>
-    <summary>Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. — ★ 1383 (175.2/day)</summary>
-    <author><name>rustyardorg</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/zhosix/ldprobe</id>
-    <title>zhosix/ldprobe</title>
-    <link href="https://github.com/zhosix/ldprobe"/>
-    <updated>2026-12-23T00:42:07.000Z</updated>
-    <published>2026-12-22T23:15:07.000Z</published>
-    <summary>Loopback-VPN-free, Wi-Fi-free on-device lockdownd access on iOS 26.4+/27 — research note and diagnostic PoC. — ★ 184 (165.8/day)</summary>
-    <author><name>zhosix</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/OnlyTerp/TerpPilot</id>
-    <title>OnlyTerp/TerpPilot</title>
-    <link href="https://github.com/OnlyTerp/TerpPilot"/>
-    <updated>2026-12-24T00:32:21.000Z</updated>
-    <published>2026-12-22T22:08:04.000Z</published>
-    <summary>Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you. — ★ 180 (155.7/day)</summary>
-    <author><name>OnlyTerp</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/cayden970207/nb3-pixel-character-craft</id>
-    <title>cayden970207/nb3-pixel-character-craft</title>
-    <link href="https://github.com/cayden970207/nb3-pixel-character-craft"/>
-    <updated>2026-12-18T11:12:10.000Z</updated>
-    <published>2026-12-13T03:00:55.000Z</published>
-    <summary>Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir Top-Down mannequins + lossless grid extractor &amp; auto-mirror sheet assembler. — ★ 1615 (154.8/day)</summary>
-    <author><name>cayden970207</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/whstudio123/ChipCell</id>
-    <title>whstudio123/ChipCell</title>
-    <link href="https://github.com/whstudio123/ChipCell"/>
-    <updated>2026-12-22T05:55:05.000Z</updated>
-    <published>2026-12-21T10:00:52.000Z</published>
-    <summary>A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab. — ★ 1074 (152.1/day)</summary>
-    <author><name>whstudio123</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/nexu-io/opentv</id>
-    <title>nexu-io/opentv</title>
-    <link href="https://github.com/nexu-io/opentv"/>
-    <updated>2026-12-24T01:50:27.000Z</updated>
-    <published>2026-12-14T16:35:31.000Z</published>
-    <summary>🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok. — ★ 2359 (151.1/day)</summary>
-    <author><name>nexu-io</name></author>
+    <id>https://github.com/11charts/11charts-app</id>
+    <title>11charts/11charts-app</title>
+    <link href="https://github.com/11charts/11charts-app"/>
+    <updated>2026-12-24T01:12:04.000Z</updated>
+    <published>2026-12-12T16:47:27.000Z</published>
+    <summary>Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS. — ★ 1396 (173.6/day)</summary>
+    <author><name>11charts</name></author>
   </entry>
 </feed>
