@@ -5,14 +5,23 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2026-12-25T01:47:12.883Z</updated>
+  <updated>2026-12-25T08:57:29.556Z</updated>
+  <entry>
+    <id>https://github.com/yetone/alma</id>
+    <title>yetone/alma</title>
+    <link href="https://github.com/yetone/alma"/>
+    <updated>2026-12-25T08:52:04.000Z</updated>
+    <published>2026-12-24T12:09:19.000Z</published>
+    <summary>AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android — ★ 3077 (3077.0/day)</summary>
+    <author><name>yetone</name></author>
+  </entry>
   <entry>
     <id>https://github.com/anomalyco/blood</id>
     <title>anomalyco/blood</title>
     <link href="https://github.com/anomalyco/blood"/>
-    <updated>2026-12-25T01:45:06.000Z</updated>
+    <updated>2026-12-25T08:55:29.000Z</updated>
     <published>2026-12-12T01:26:58.000Z</published>
-    <summary>A stupidly fast language for building anything. — ★ 9770 (2606.0/day)</summary>
+    <summary>A stupidly fast language for building anything. — ★ 10257 (2393.6/day)</summary>
     <author><name>anomalyco</name></author>
   </entry>
   <entry>
@@ -21,8 +30,17 @@
     <link href="https://github.com/cvhris144/uncensored-ai-photo-video-generators"/>
     <updated>2026-12-24T08:41:38.000Z</updated>
     <published>2026-12-24T08:25:57.000Z</published>
-    <summary>Completely uncensored AI image &amp; video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com — ★ 2062 (2062.0/day)</summary>
+    <summary>Completely uncensored AI image &amp; video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com — ★ 2247 (2198.8/day)</summary>
     <author><name>cvhris144</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng</id>
+    <title>farmerjiang/Cyber-Museum-Zihan-Meng</title>
+    <link href="https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng"/>
+    <updated>2026-12-24T07:43:23.000Z</updated>
+    <published>2026-12-24T12:10:24.000Z</published>
+    <summary>赛博博物馆展品——孟子涵 — ★ 1332 (1332.0/day)</summary>
+    <author><name>farmerjiang</name></author>
   </entry>
   <entry>
     <id>https://github.com/Taichu-AI/ZDTaichu5.1-4B</id>
@@ -30,17 +48,17 @@
     <link href="https://github.com/Taichu-AI/ZDTaichu5.1-4B"/>
     <updated>2026-12-20T15:33:54.000Z</updated>
     <published>2026-12-18T15:11:56.000Z</published>
-    <summary>ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action — ★ 2521 (1520.8/day)</summary>
+    <summary>ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action — ★ 2528 (1195.0/day)</summary>
     <author><name>Taichu-AI</name></author>
   </entry>
   <entry>
-    <id>https://github.com/yetone/alma</id>
-    <title>yetone/alma</title>
-    <link href="https://github.com/yetone/alma"/>
-    <updated>2026-12-25T01:31:50.000Z</updated>
-    <published>2026-12-24T12:09:19.000Z</published>
-    <summary>AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android — ★ 1424 (1424.0/day)</summary>
-    <author><name>yetone</name></author>
+    <id>https://github.com/walidboulanouar/freefall</id>
+    <title>walidboulanouar/freefall</title>
+    <link href="https://github.com/walidboulanouar/freefall"/>
+    <updated>2026-12-25T08:11:45.000Z</updated>
+    <published>2026-12-15T00:03:35.000Z</published>
+    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ★ 43101 (1159.3/day)</summary>
+    <author><name>walidboulanouar</name></author>
   </entry>
   <entry>
     <id>https://github.com/vunokfertoas/codex-jailbreak</id>
@@ -48,17 +66,8 @@
     <link href="https://github.com/vunokfertoas/codex-jailbreak"/>
     <updated>2026-12-23T22:57:29.000Z</updated>
     <published>2026-12-21T22:18:06.000Z</published>
-    <summary>Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。 — ★ 1555 (1330.0/day)</summary>
+    <summary>Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。 — ★ 1562 (1045.7/day)</summary>
     <author><name>vunokfertoas</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/walidboulanouar/freefall</id>
-    <title>walidboulanouar/freefall</title>
-    <link href="https://github.com/walidboulanouar/freefall"/>
-    <updated>2026-12-25T00:08:45.000Z</updated>
-    <published>2026-12-15T00:03:35.000Z</published>
-    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ★ 42760 (1164.3/day)</summary>
-    <author><name>walidboulanouar</name></author>
   </entry>
   <entry>
     <id>https://github.com/adaptyteam/paywall-expert</id>
@@ -66,8 +75,26 @@
     <link href="https://github.com/adaptyteam/paywall-expert"/>
     <updated>2026-12-24T20:35:06.000Z</updated>
     <published>2026-12-24T01:17:11.000Z</published>
-    <summary>Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. — ★ 1090 (1067.7/day)</summary>
+    <summary>Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. — ★ 1151 (872.2/day)</summary>
     <author><name>adaptyteam</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/PycKamil/skyfall</id>
+    <title>PycKamil/skyfall</title>
+    <link href="https://github.com/PycKamil/skyfall"/>
+    <updated>2026-12-25T08:43:46.000Z</updated>
+    <published>2026-12-19T22:45:06.000Z</published>
+    <summary>A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. — ★ 2790 (796.6/day)</summary>
+    <author><name>PycKamil</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/the-shop/mitnc</id>
+    <title>the-shop/mitnc</title>
+    <link href="https://github.com/the-shop/mitnc"/>
+    <updated>2026-12-24T14:35:25.000Z</updated>
+    <published>2026-12-19T13:24:49.000Z</published>
+    <summary>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC — ★ 24409 (744.9/day)</summary>
+    <author><name>the-shop</name></author>
   </entry>
   <entry>
     <id>https://github.com/khang99kl/ai-pentest</id>
@@ -75,17 +102,8 @@
     <link href="https://github.com/khang99kl/ai-pentest"/>
     <updated>2026-12-22T03:42:54.000Z</updated>
     <published>2026-12-22T00:14:01.000Z</published>
-    <summary>AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 — ★ 1172 (905.6/day)</summary>
+    <summary>AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 — ★ 1173 (709.3/day)</summary>
     <author><name>khang99kl</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/PycKamil/skyfall</id>
-    <title>PycKamil/skyfall</title>
-    <link href="https://github.com/PycKamil/skyfall"/>
-    <updated>2026-12-25T00:24:25.000Z</updated>
-    <published>2026-12-19T22:45:06.000Z</published>
-    <summary>A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. — ★ 2660 (897.2/day)</summary>
-    <author><name>PycKamil</name></author>
   </entry>
   <entry>
     <id>https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator</id>
@@ -93,7 +111,7 @@
     <link href="https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator"/>
     <updated>2026-12-15T16:44:05.000Z</updated>
     <published>2026-12-15T16:38:48.000Z</published>
-    <summary>Uncensored AI image &amp; video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn — ★ 2373 (845.1/day)</summary>
+    <summary>Uncensored AI image &amp; video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn — ★ 2372 (660.5/day)</summary>
     <author><name>kesnsandi</name></author>
   </entry>
   <entry>
@@ -102,17 +120,8 @@
     <link href="https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator"/>
     <updated>2026-12-15T16:28:45.000Z</updated>
     <published>2026-12-15T16:19:47.000Z</published>
-    <summary>AI girlfriend photo &amp; video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn — ★ 2362 (845.1/day)</summary>
+    <summary>AI girlfriend photo &amp; video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn — ★ 2361 (660.5/day)</summary>
     <author><name>jasersandi</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/the-shop/mitnc</id>
-    <title>the-shop/mitnc</title>
-    <link href="https://github.com/the-shop/mitnc"/>
-    <updated>2026-12-24T14:35:25.000Z</updated>
-    <published>2026-12-19T13:24:49.000Z</published>
-    <summary>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC — ★ 24136 (698.0/day)</summary>
-    <author><name>the-shop</name></author>
   </entry>
   <entry>
     <id>https://github.com/21ar/open-ui</id>
@@ -120,7 +129,7 @@
     <link href="https://github.com/21ar/open-ui"/>
     <updated>2026-12-24T03:59:24.000Z</updated>
     <published>2026-12-21T06:15:06.000Z</published>
-    <summary>A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. — ★ 4251 (674.8/day)</summary>
+    <summary>A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. — ★ 4393 (631.3/day)</summary>
     <author><name>21ar</name></author>
   </entry>
   <entry>
@@ -129,17 +138,8 @@
     <link href="https://github.com/anthropics/rattle"/>
     <updated>2026-12-17T18:59:46.000Z</updated>
     <published>2026-12-17T15:10:54.000Z</published>
-    <summary>No description. — ★ 32968 (579.8/day)</summary>
+    <summary>No description. — ★ 33091 (543.2/day)</summary>
     <author><name>anthropics</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/binkljinokef/dsh-purge</id>
-    <title>binkljinokef/dsh-purge</title>
-    <link href="https://github.com/binkljinokef/dsh-purge"/>
-    <updated>2026-12-23T22:58:09.000Z</updated>
-    <published>2026-12-21T22:17:21.000Z</published>
-    <summary>dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a — ★ 723 (512.8/day)</summary>
-    <author><name>binkljinokef</name></author>
   </entry>
   <entry>
     <id>https://github.com/graphviceroymodify/Lossless-Scaling-Desktop</id>
@@ -151,12 +151,30 @@
     <author><name>graphviceroymodify</name></author>
   </entry>
   <entry>
+    <id>https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop</id>
+    <title>xingrui7878-crypto/LokoSpace-AI-Desktop</title>
+    <link href="https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop"/>
+    <updated>2026-12-25T03:12:58.000Z</updated>
+    <published>2026-12-22T09:24:35.000Z</published>
+    <summary>LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness &amp; AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment &amp; R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。 — ★ 1384 (464.2/day)</summary>
+    <author><name>xingrui7878-crypto</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/binkljinokef/dsh-purge</id>
+    <title>binkljinokef/dsh-purge</title>
+    <link href="https://github.com/binkljinokef/dsh-purge"/>
+    <updated>2026-12-23T22:58:09.000Z</updated>
+    <published>2026-12-21T22:17:21.000Z</published>
+    <summary>dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a — ★ 723 (401.2/day)</summary>
+    <author><name>binkljinokef</name></author>
+  </entry>
+  <entry>
     <id>https://github.com/zeeekh35k/deepseek-pojia</id>
     <title>zeeekh35k/deepseek-pojia</title>
     <link href="https://github.com/zeeekh35k/deepseek-pojia"/>
     <updated>2026-12-23T23:24:41.000Z</updated>
     <published>2026-12-23T22:15:33.000Z</published>
-    <summary>deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 — ★ 550 (479.5/day)</summary>
+    <summary>deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 — ★ 552 (381.8/day)</summary>
     <author><name>zeeekh35k</name></author>
   </entry>
   <entry>
@@ -165,7 +183,7 @@
     <link href="https://github.com/Bndrwe/bob"/>
     <updated>2026-12-24T16:53:00.000Z</updated>
     <published>2026-12-18T20:56:48.000Z</published>
-    <summary>A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies. — ★ 3855 (384.4/day)</summary>
+    <summary>A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies. — ★ 3956 (374.3/day)</summary>
     <author><name>Bndrwe</name></author>
   </entry>
   <entry>
@@ -174,44 +192,8 @@
     <link href="https://github.com/azakhary/humanoit"/>
     <updated>2026-12-24T13:21:11.000Z</updated>
     <published>2026-12-15T16:09:30.000Z</published>
-    <summary>Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. — ★ 7593 (383.4/day)</summary>
+    <summary>Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. — ★ 7672 (357.5/day)</summary>
     <author><name>azakhary</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/erfanzar/inferrax</id>
-    <title>erfanzar/inferrax</title>
-    <link href="https://github.com/erfanzar/inferrax"/>
-    <updated>2026-12-23T19:35:01.000Z</updated>
-    <published>2026-12-22T23:17:36.000Z</published>
-    <summary>Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM — ★ 681 (366.7/day)</summary>
-    <author><name>erfanzar</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Sujalx77/Rustyrar</id>
-    <title>Sujalx77/Rustyrar</title>
-    <link href="https://github.com/Sujalx77/Rustyrar"/>
-    <updated>2026-12-24T11:49:34.000Z</updated>
-    <published>2026-12-20T07:32:49.000Z</published>
-    <summary>Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2 — ★ 823 (345.3/day)</summary>
-    <author><name>Sujalx77</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop</id>
-    <title>xingrui7878-crypto/LokoSpace-AI-Desktop</title>
-    <link href="https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop"/>
-    <updated>2026-12-24T23:40:44.000Z</updated>
-    <published>2026-12-22T09:24:35.000Z</published>
-    <summary>LokoSpace AI Desktop — Multi-agent workspace, Agent Harness &amp; AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. 多智能体协作、智能体群聊、AI 插件开发与商业化、企业级 FDE 解决方案。 — ★ 859 (320.2/day)</summary>
-    <author><name>xingrui7878-crypto</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/jonathanmuller/NoModem</id>
-    <title>jonathanmuller/NoModem</title>
-    <link href="https://github.com/jonathanmuller/NoModem"/>
-    <updated>2026-12-23T22:57:06.000Z</updated>
-    <published>2026-12-17T08:51:46.000Z</published>
-    <summary>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. — ★ 11342 (319.2/day)</summary>
-    <author><name>jonathanmuller</name></author>
   </entry>
   <entry>
     <id>https://github.com/saadkamal/opensky</id>
@@ -219,8 +201,26 @@
     <link href="https://github.com/saadkamal/opensky"/>
     <updated>2026-12-24T21:17:18.000Z</updated>
     <published>2026-12-14T22:23:08.000Z</published>
-    <summary>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. — ★ 8167 (319.2/day)</summary>
+    <summary>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. — ★ 8280 (332.1/day)</summary>
     <author><name>saadkamal</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/erfanzar/inferrax</id>
+    <title>erfanzar/inferrax</title>
+    <link href="https://github.com/erfanzar/inferrax"/>
+    <updated>2026-12-23T19:35:01.000Z</updated>
+    <published>2026-12-22T23:17:36.000Z</published>
+    <summary>Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM — ★ 741 (330.6/day)</summary>
+    <author><name>erfanzar</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/jonathanmuller/NoModem</id>
+    <title>jonathanmuller/NoModem</title>
+    <link href="https://github.com/jonathanmuller/NoModem"/>
+    <updated>2026-12-23T22:57:06.000Z</updated>
+    <published>2026-12-17T08:51:46.000Z</published>
+    <summary>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. — ★ 11442 (322.6/day)</summary>
+    <author><name>jonathanmuller</name></author>
   </entry>
   <entry>
     <id>https://github.com/MiG-NJU/MiniSkydive</id>
@@ -228,26 +228,8 @@
     <link href="https://github.com/MiG-NJU/MiniSkydive"/>
     <updated>2026-12-24T16:16:37.000Z</updated>
     <published>2026-12-16T06:32:18.000Z</published>
-    <summary>✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction — ★ 1213 (312.7/day)</summary>
+    <summary>✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction — ★ 1308 (313.9/day)</summary>
     <author><name>MiG-NJU</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/lymvista/DeskDive</id>
-    <title>lymvista/DeskDive</title>
-    <link href="https://github.com/lymvista/DeskDive"/>
-    <updated>2026-12-24T09:08:51.000Z</updated>
-    <published>2026-12-15T09:45:49.000Z</published>
-    <summary>Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS &amp; Windows. &lt;6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP. — ★ 6146 (309.9/day)</summary>
-    <author><name>lymvista</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/imetn/homelab-os</id>
-    <title>imetn/homelab-os</title>
-    <link href="https://github.com/imetn/homelab-os"/>
-    <updated>2026-12-24T06:25:40.000Z</updated>
-    <published>2026-12-23T07:48:23.000Z</published>
-    <summary>OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways — ★ 541 (309.3/day)</summary>
-    <author><name>imetn</name></author>
   </entry>
   <entry>
     <id>https://github.com/BreadJS/elnino</id>
@@ -255,25 +237,43 @@
     <link href="https://github.com/BreadJS/elnino"/>
     <updated>2026-12-24T22:39:02.000Z</updated>
     <published>2026-12-19T22:02:52.000Z</published>
-    <summary>PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/ — ★ 781 (300.6/day)</summary>
+    <summary>PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/ — ★ 871 (300.7/day)</summary>
     <author><name>BreadJS</name></author>
   </entry>
   <entry>
-    <id>https://github.com/Reukix/Reloc2</id>
-    <title>Reukix/Reloc2</title>
-    <link href="https://github.com/Reukix/Reloc2"/>
-    <updated>2026-12-24T17:18:42.000Z</updated>
-    <published>2026-12-22T21:23:53.000Z</published>
-    <summary>Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy — ★ 587 (300.6/day)</summary>
-    <author><name>Reukix</name></author>
+    <id>https://github.com/imetn/homelab-os</id>
+    <title>imetn/homelab-os</title>
+    <link href="https://github.com/imetn/homelab-os"/>
+    <updated>2026-12-24T06:25:40.000Z</updated>
+    <published>2026-12-23T07:48:23.000Z</published>
+    <summary>OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways — ★ 612 (298.8/day)</summary>
+    <author><name>imetn</name></author>
   </entry>
   <entry>
-    <id>https://github.com/thom-heinrich/piratecontextprotocol</id>
-    <title>thom-heinrich/piratecontextprotocol</title>
-    <link href="https://github.com/thom-heinrich/piratecontextprotocol"/>
-    <updated>2026-12-24T15:41:25.000Z</updated>
-    <published>2026-12-20T12:23:43.000Z</published>
-    <summary>A link is all you need to connect your LLM to anything you control. That&#39;s the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it&#39;s evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich. — ★ 786 (284.8/day)</summary>
-    <author><name>thom-heinrich</name></author>
+    <id>https://github.com/Sujalx77/Rustyrar</id>
+    <title>Sujalx77/Rustyrar</title>
+    <link href="https://github.com/Sujalx77/Rustyrar"/>
+    <updated>2026-12-25T08:50:45.000Z</updated>
+    <published>2026-12-20T07:32:49.000Z</published>
+    <summary>Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2 — ★ 859 (296.4/day)</summary>
+    <author><name>Sujalx77</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/lymvista/DeskDive</id>
+    <title>lymvista/DeskDive</title>
+    <link href="https://github.com/lymvista/DeskDive"/>
+    <updated>2026-12-25T08:52:18.000Z</updated>
+    <published>2026-12-15T09:45:49.000Z</published>
+    <summary>Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS &amp; Windows. &lt;6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP. — ★ 6220 (296.4/day)</summary>
+    <author><name>lymvista</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/taehnkim/webxtract</id>
+    <title>taehnkim/webxtract</title>
+    <link href="https://github.com/taehnkim/webxtract"/>
+    <updated>2026-12-24T22:39:18.000Z</updated>
+    <published>2026-12-21T00:55:36.000Z</published>
+    <summary>99KB ML model for extracting fields from HTML — ★ 870 (274.5/day)</summary>
+    <author><name>taehnkim</name></author>
   </entry>
 </feed>
