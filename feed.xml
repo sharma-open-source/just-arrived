@@ -5,60 +5,51 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2026-12-26T14:54:01.764Z</updated>
-  <entry>
-    <id>https://github.com/yetone/alma</id>
-    <title>yetone/alma</title>
-    <link href="https://github.com/yetone/alma"/>
-    <updated>2026-12-26T14:30:06.000Z</updated>
-    <published>2026-12-24T12:09:19.000Z</published>
-    <summary>AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android — ★ 5933 (3251.4/day)</summary>
-    <author><name>yetone</name></author>
-  </entry>
+  <updated>2026-12-26T19:26:01.692Z</updated>
   <entry>
     <id>https://github.com/fursonek/smooth</id>
     <title>fursonek/smooth</title>
     <link href="https://github.com/fursonek/smooth"/>
-    <updated>2026-12-25T22:48:08.000Z</updated>
+    <updated>2026-12-26T18:20:43.000Z</updated>
     <published>2026-12-24T22:29:12.000Z</published>
-    <summary>A bar, home panel, Start and window switcher for Windows 11, written in Rust — ★ 5118 (3039.4/day)</summary>
+    <summary>A bar, home panel, Start and window switcher for Windows 11, written in Rust — ★ 5767 (3079.4/day)</summary>
     <author><name>fursonek</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/yetone/alma</id>
+    <title>yetone/alma</title>
+    <link href="https://github.com/yetone/alma"/>
+    <updated>2026-12-26T19:19:07.000Z</updated>
+    <published>2026-12-24T12:09:19.000Z</published>
+    <summary>AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android — ★ 6098 (3003.2/day)</summary>
+    <author><name>yetone</name></author>
   </entry>
   <entry>
     <id>https://github.com/anomalyco/bloodshot</id>
     <title>anomalyco/bloodshot</title>
     <link href="https://github.com/anomalyco/bloodshot"/>
-    <updated>2026-12-26T14:14:32.000Z</updated>
+    <updated>2026-12-26T18:41:35.000Z</updated>
     <published>2026-12-25T22:13:37.000Z</published>
-    <summary>A code-first film studio written in Blood — ★ 1920 (1920.0/day)</summary>
+    <summary>A code-first film studio written in Blood — ★ 2489 (2489.0/day)</summary>
     <author><name>anomalyco</name></author>
   </entry>
   <entry>
     <id>https://github.com/context-dot-dev/blood-browser</id>
     <title>context-dot-dev/blood-browser</title>
     <link href="https://github.com/context-dot-dev/blood-browser"/>
-    <updated>2026-12-26T14:32:55.000Z</updated>
+    <updated>2026-12-26T18:53:33.000Z</updated>
     <published>2026-12-25T22:36:33.000Z</published>
-    <summary>A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file — ★ 1389 (1389.0/day)</summary>
+    <summary>A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file — ★ 1788 (1788.0/day)</summary>
     <author><name>context-dot-dev</name></author>
   </entry>
   <entry>
     <id>https://github.com/walidboulanouar/freefall</id>
     <title>walidboulanouar/freefall</title>
     <link href="https://github.com/walidboulanouar/freefall"/>
-    <updated>2026-12-26T12:15:09.000Z</updated>
+    <updated>2026-12-26T17:49:21.000Z</updated>
     <published>2026-12-15T00:03:35.000Z</published>
-    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ★ 44144 (939.6/day)</summary>
+    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ★ 44325 (941.6/day)</summary>
     <author><name>walidboulanouar</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Symbolia-Assurance/hybrid-cls-v2</id>
-    <title>Symbolia-Assurance/hybrid-cls-v2</title>
-    <link href="https://github.com/Symbolia-Assurance/hybrid-cls-v2"/>
-    <updated>2026-12-26T09:46:31.000Z</updated>
-    <published>2026-12-25T01:54:16.000Z</published>
-    <summary>Efficient KV-Cache &amp; Fast-Weight Prefill for coding and language — ★ 1011 (655.9/day)</summary>
-    <author><name>Symbolia-Assurance</name></author>
   </entry>
   <entry>
     <id>https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter</id>
@@ -66,8 +57,17 @@
     <link href="https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"/>
     <updated>2026-12-24T09:02:45.000Z</updated>
     <published>2026-12-24T08:52:02.000Z</published>
-    <summary>Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com — ★ 1416 (628.9/day)</summary>
+    <summary>Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com — ★ 1873 (767.5/day)</summary>
     <author><name>arezoumarita2-spec</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Revealer-team/Terminus</id>
+    <title>Revealer-team/Terminus</title>
+    <link href="https://github.com/Revealer-team/Terminus"/>
+    <updated>2026-12-26T19:09:17.000Z</updated>
+    <published>2026-12-25T23:54:20.000Z</published>
+    <summary>No description. — ★ 696 (696.0/day)</summary>
+    <author><name>Revealer-team</name></author>
   </entry>
   <entry>
     <id>https://github.com/ThornMinister31/Lossless-Scaling-Desktop</id>
@@ -79,31 +79,31 @@
     <author><name>ThornMinister31</name></author>
   </entry>
   <entry>
+    <id>https://github.com/Symbolia-Assurance/hybrid-cls-v2</id>
+    <title>Symbolia-Assurance/hybrid-cls-v2</title>
+    <link href="https://github.com/Symbolia-Assurance/hybrid-cls-v2"/>
+    <updated>2026-12-26T09:46:31.000Z</updated>
+    <published>2026-12-25T01:54:16.000Z</published>
+    <summary>Efficient KV-Cache &amp; Fast-Weight Prefill for coding and language — ★ 1026 (592.9/day)</summary>
+    <author><name>Symbolia-Assurance</name></author>
+  </entry>
+  <entry>
     <id>https://github.com/the-shop/mitnc</id>
     <title>the-shop/mitnc</title>
     <link href="https://github.com/the-shop/mitnc"/>
     <updated>2026-12-24T14:35:25.000Z</updated>
     <published>2026-12-19T13:24:49.000Z</published>
-    <summary>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC — ★ 25021 (596.6/day)</summary>
+    <summary>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC — ★ 25127 (592.9/day)</summary>
     <author><name>the-shop</name></author>
   </entry>
   <entry>
-    <id>https://github.com/Revealer-team/Terminus</id>
-    <title>Revealer-team/Terminus</title>
-    <link href="https://github.com/Revealer-team/Terminus"/>
-    <updated>2026-12-26T03:50:47.000Z</updated>
-    <published>2026-12-25T23:54:20.000Z</published>
-    <summary>No description. — ★ 591 (591.0/day)</summary>
-    <author><name>Revealer-team</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/truezardfadilah/gta6-vodka-port</id>
-    <title>truezardfadilah/gta6-vodka-port</title>
-    <link href="https://github.com/truezardfadilah/gta6-vodka-port"/>
-    <updated>2026-12-25T17:25:44.000Z</updated>
-    <published>2026-12-25T16:54:58.000Z</published>
-    <summary>Vodka Launcher is a cross-platform PC launcher and modding platform for Grand Theft Auto VI. It provides game installation and launch management, a mod manager with dependency resolution, profiles, version control, resumable downloads, a plugin API, and a themeable ImGui UI. Built in C++20/CMake. Not affiliated with Rockstar Games. — ★ 492 (492.0/day)</summary>
-    <author><name>truezardfadilah</name></author>
+    <id>https://github.com/rysana-os/ftlc</id>
+    <title>rysana-os/ftlc</title>
+    <link href="https://github.com/rysana-os/ftlc"/>
+    <updated>2026-12-26T14:10:23.000Z</updated>
+    <published>2026-12-25T16:00:50.000Z</published>
+    <summary>FTLC is a C and C++ compiler — ★ 642 (561.9/day)</summary>
+    <author><name>rysana-os</name></author>
   </entry>
   <entry>
     <id>https://github.com/brocketdesign/cat-cursor</id>
@@ -111,7 +111,7 @@
     <link href="https://github.com/brocketdesign/cat-cursor"/>
     <updated>2026-12-26T07:49:31.000Z</updated>
     <published>2026-12-25T02:53:11.000Z</published>
-    <summary>Your Mac&#39;s pointer, replaced by an animated cat (or fox, or bunny). Make your own style. — ★ 678 (451.8/day)</summary>
+    <summary>Your Mac&#39;s pointer, replaced by an animated cat (or fox, or bunny). Make your own style. — ★ 754 (446.3/day)</summary>
     <author><name>brocketdesign</name></author>
   </entry>
   <entry>
@@ -120,17 +120,17 @@
     <link href="https://github.com/21ar/open-ui"/>
     <updated>2026-12-24T03:59:24.000Z</updated>
     <published>2026-12-21T06:15:06.000Z</published>
-    <summary>A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. — ★ 4854 (421.4/day)</summary>
+    <summary>A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. — ★ 4929 (418.8/day)</summary>
     <author><name>21ar</name></author>
   </entry>
   <entry>
-    <id>https://github.com/Cosmo/pectin</id>
-    <title>Cosmo/pectin</title>
-    <link href="https://github.com/Cosmo/pectin"/>
-    <updated>2026-12-26T03:57:50.000Z</updated>
-    <published>2026-12-16T03:30:17.000Z</published>
-    <summary>Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration. — ★ 2185 (376.3/day)</summary>
-    <author><name>Cosmo</name></author>
+    <id>https://github.com/saadkamal/opensky</id>
+    <title>saadkamal/opensky</title>
+    <link href="https://github.com/saadkamal/opensky"/>
+    <updated>2026-12-26T19:16:58.000Z</updated>
+    <published>2026-12-14T22:23:08.000Z</published>
+    <summary>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. — ★ 8784 (368.0/day)</summary>
+    <author><name>saadkamal</name></author>
   </entry>
   <entry>
     <id>https://github.com/cihataykas/talktofit-3d-exercises</id>
@@ -138,35 +138,17 @@
     <link href="https://github.com/cihataykas/talktofit-3d-exercises"/>
     <updated>2026-12-24T10:00:00.000Z</updated>
     <published>2026-12-23T12:08:43.000Z</published>
-    <summary>680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android. — ★ 903 (371.4/day)</summary>
+    <summary>680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android. — ★ 947 (357.0/day)</summary>
     <author><name>cihataykas</name></author>
   </entry>
   <entry>
-    <id>https://github.com/saadkamal/opensky</id>
-    <title>saadkamal/opensky</title>
-    <link href="https://github.com/saadkamal/opensky"/>
-    <updated>2026-12-26T14:44:42.000Z</updated>
-    <published>2026-12-14T22:23:08.000Z</published>
-    <summary>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. — ★ 8717 (369.6/day)</summary>
-    <author><name>saadkamal</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Abomination81/magic-scraper</id>
-    <title>Abomination81/magic-scraper</title>
-    <link href="https://github.com/Abomination81/magic-scraper"/>
-    <updated>2026-12-24T22:26:21.000Z</updated>
-    <published>2026-12-24T22:23:31.000Z</published>
-    <summary>A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections. — ★ 582 (344.8/day)</summary>
-    <author><name>Abomination81</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/BreadJS/elnino</id>
-    <title>BreadJS/elnino</title>
-    <link href="https://github.com/BreadJS/elnino"/>
-    <updated>2026-12-25T15:50:23.000Z</updated>
-    <published>2026-12-19T22:02:52.000Z</published>
-    <summary>PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/ — ★ 1221 (334.4/day)</summary>
-    <author><name>BreadJS</name></author>
+    <id>https://github.com/Cosmo/pectin</id>
+    <title>Cosmo/pectin</title>
+    <link href="https://github.com/Cosmo/pectin"/>
+    <updated>2026-12-26T16:01:21.000Z</updated>
+    <published>2026-12-16T03:30:17.000Z</published>
+    <summary>Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration. — ★ 2218 (355.3/day)</summary>
+    <author><name>Cosmo</name></author>
   </entry>
   <entry>
     <id>https://github.com/anthropics/rattle</id>
@@ -174,7 +156,7 @@
     <link href="https://github.com/anthropics/rattle"/>
     <updated>2026-12-17T18:59:46.000Z</updated>
     <published>2026-12-17T15:10:54.000Z</published>
-    <summary>No description. — ★ 33436 (328.2/day)</summary>
+    <summary>No description. — ★ 33490 (323.8/day)</summary>
     <author><name>anthropics</name></author>
   </entry>
   <entry>
@@ -183,8 +165,26 @@
     <link href="https://github.com/jonathanmuller/NoModem"/>
     <updated>2026-12-23T22:57:06.000Z</updated>
     <published>2026-12-17T08:51:46.000Z</published>
-    <summary>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. — ★ 11798 (324.5/day)</summary>
+    <summary>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. — ★ 11856 (322.7/day)</summary>
     <author><name>jonathanmuller</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/BreadJS/elnino</id>
+    <title>BreadJS/elnino</title>
+    <link href="https://github.com/BreadJS/elnino"/>
+    <updated>2026-12-25T15:50:23.000Z</updated>
+    <published>2026-12-19T22:02:52.000Z</published>
+    <summary>PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/ — ★ 1262 (322.1/day)</summary>
+    <author><name>BreadJS</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Abomination81/magic-scraper</id>
+    <title>Abomination81/magic-scraper</title>
+    <link href="https://github.com/Abomination81/magic-scraper"/>
+    <updated>2026-12-24T22:26:21.000Z</updated>
+    <published>2026-12-24T22:23:31.000Z</published>
+    <summary>A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections. — ★ 590 (314.4/day)</summary>
+    <author><name>Abomination81</name></author>
   </entry>
   <entry>
     <id>https://github.com/tu95/Skypro</id>
@@ -192,8 +192,17 @@
     <link href="https://github.com/tu95/Skypro"/>
     <updated>2026-12-25T08:04:58.000Z</updated>
     <published>2026-12-16T10:48:41.000Z</published>
-    <summary>Prevent target apps from detecting AI Computer Use clicks on macOS — 100% zero hooks, SIP enabled, pure Kernel Virtual HID (Apple Silicon) — ★ 1100 (322.7/day)</summary>
+    <summary>Prevent target apps from detecting AI Computer Use clicks on macOS — 100% zero hooks, SIP enabled, pure Kernel Virtual HID (Apple Silicon) — ★ 1113 (296.2/day)</summary>
     <author><name>tu95</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/aliumutidiz/frame-rust</id>
+    <title>aliumutidiz/frame-rust</title>
+    <link href="https://github.com/aliumutidiz/frame-rust"/>
+    <updated>2026-12-26T16:09:21.000Z</updated>
+    <published>2026-12-13T16:05:35.000Z</published>
+    <summary>Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web &amp; apps with low RAM/GPU usage. — ★ 2248 (288.4/day)</summary>
+    <author><name>aliumutidiz</name></author>
   </entry>
   <entry>
     <id>https://github.com/ConnorAILaurent/PawMuse</id>
@@ -201,25 +210,25 @@
     <link href="https://github.com/ConnorAILaurent/PawMuse"/>
     <updated>2026-12-26T13:43:26.000Z</updated>
     <published>2026-12-22T08:07:57.000Z</published>
-    <summary>🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows &amp; Web — ★ 801 (301.7/day)</summary>
+    <summary>🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows &amp; Web — ★ 801 (270.2/day)</summary>
     <author><name>ConnorAILaurent</name></author>
   </entry>
   <entry>
-    <id>https://github.com/aliumutidiz/frame-rust</id>
-    <title>aliumutidiz/frame-rust</title>
-    <link href="https://github.com/aliumutidiz/frame-rust"/>
-    <updated>2026-12-26T14:40:27.000Z</updated>
-    <published>2026-12-13T16:05:35.000Z</published>
-    <summary>Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web &amp; apps with low RAM/GPU usage. — ★ 2183 (281.9/day)</summary>
-    <author><name>aliumutidiz</name></author>
+    <id>https://github.com/azakhary/humanoit</id>
+    <title>azakhary/humanoit</title>
+    <link href="https://github.com/azakhary/humanoit"/>
+    <updated>2026-12-26T11:32:17.000Z</updated>
+    <published>2026-12-15T16:09:30.000Z</published>
+    <summary>Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. — ★ 8031 (263.0/day)</summary>
+    <author><name>azakhary</name></author>
   </entry>
   <entry>
     <id>https://github.com/perfree/deskglaze</id>
     <title>perfree/deskglaze</title>
     <link href="https://github.com/perfree/deskglaze"/>
-    <updated>2026-12-26T14:18:14.000Z</updated>
+    <updated>2026-12-26T16:35:37.000Z</updated>
     <published>2026-12-24T02:22:39.000Z</published>
-    <summary>No description. — ★ 495 (278.9/day)</summary>
+    <summary>No description. — ★ 512 (259.1/day)</summary>
     <author><name>perfree</name></author>
   </entry>
   <entry>
@@ -228,17 +237,8 @@
     <link href="https://github.com/Bndrwe/bob"/>
     <updated>2026-12-26T01:22:55.000Z</updated>
     <published>2026-12-18T20:56:48.000Z</published>
-    <summary>A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. — ★ 4236 (263.4/day)</summary>
+    <summary>A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. — ★ 4256 (247.0/day)</summary>
     <author><name>Bndrwe</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/azakhary/humanoit</id>
-    <title>azakhary/humanoit</title>
-    <link href="https://github.com/azakhary/humanoit"/>
-    <updated>2026-12-26T11:32:17.000Z</updated>
-    <published>2026-12-15T16:09:30.000Z</published>
-    <summary>Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. — ★ 7971 (256.6/day)</summary>
-    <author><name>azakhary</name></author>
   </entry>
   <entry>
     <id>https://github.com/PycKamil/skyfall</id>
@@ -246,34 +246,34 @@
     <link href="https://github.com/PycKamil/skyfall"/>
     <updated>2026-12-26T11:07:19.000Z</updated>
     <published>2026-12-19T22:45:06.000Z</published>
-    <summary>A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. — ★ 3025 (250.5/day)</summary>
+    <summary>A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. — ★ 3057 (242.0/day)</summary>
     <author><name>PycKamil</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/lymvista/DeskDive</id>
-    <title>lymvista/DeskDive</title>
-    <link href="https://github.com/lymvista/DeskDive"/>
-    <updated>2026-12-26T14:34:13.000Z</updated>
-    <published>2026-12-15T09:45:49.000Z</published>
-    <summary>Native Rust alternative to OpenAI Skydive (&lt;= 21 MiB) for Linux, macOS &amp; Windows. &lt;6 ms capture, instant takeover, zero telemetry, any model + MCP. — ★ 6475 (225.8/day)</summary>
-    <author><name>lymvista</name></author>
   </entry>
   <entry>
     <id>https://github.com/pingdotgg/t3os</id>
     <title>pingdotgg/t3os</title>
     <link href="https://github.com/pingdotgg/t3os"/>
-    <updated>2026-12-26T03:53:25.000Z</updated>
+    <updated>2026-12-26T19:23:12.000Z</updated>
     <published>2026-12-21T09:14:37.000Z</published>
-    <summary>An OS for your agents. Pretty sloppy. Early alpha. Be careful. — ★ 1157 (221.0/day)</summary>
+    <summary>An OS for your agents. Pretty sloppy. Early alpha. Be careful. — ★ 1270 (234.1/day)</summary>
     <author><name>pingdotgg</name></author>
   </entry>
   <entry>
-    <id>https://github.com/davynaut/mcp-compat</id>
-    <title>davynaut/mcp-compat</title>
-    <link href="https://github.com/davynaut/mcp-compat"/>
-    <updated>2026-12-26T14:30:32.000Z</updated>
-    <published>2026-12-25T13:49:27.000Z</published>
-    <summary>Test MCP bundles on Windows, macOS and Linux. A CLI and GitHub Action for packaging checks, stdio negotiation and tool discovery. — ★ 185 (177.1/day)</summary>
-    <author><name>davynaut</name></author>
+    <id>https://github.com/lymvista/DeskDive</id>
+    <title>lymvista/DeskDive</title>
+    <link href="https://github.com/lymvista/DeskDive"/>
+    <updated>2026-12-26T15:53:29.000Z</updated>
+    <published>2026-12-15T09:45:49.000Z</published>
+    <summary>Native Rust alternative to OpenAI Skydive (&lt;= 21 MiB) for Linux, macOS &amp; Windows. &lt;6 ms capture, instant takeover, zero telemetry, any model + MCP. — ★ 6505 (218.8/day)</summary>
+    <author><name>lymvista</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/gwevans/skills</id>
+    <title>gwevans/skills</title>
+    <link href="https://github.com/gwevans/skills"/>
+    <updated>2026-12-26T17:22:48.000Z</updated>
+    <published>2026-12-22T23:08:52.000Z</published>
+    <summary>Skills for coding agents — ★ 674 (175.3/day)</summary>
+    <author><name>gwevans</name></author>
   </entry>
 </feed>
