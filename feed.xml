@@ -5,24 +5,15 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2026-12-29T23:30:53.495Z</updated>
+  <updated>2026-12-30T03:45:47.732Z</updated>
   <entry>
     <id>https://github.com/andrew-babo/gflow4ai</id>
     <title>andrew-babo/gflow4ai</title>
     <link href="https://github.com/andrew-babo/gflow4ai"/>
     <updated>2026-12-29T10:59:01.000Z</updated>
     <published>2026-12-29T09:47:29.000Z</published>
-    <summary>GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. — ★ 2063 (2063.0/day)</summary>
+    <summary>GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. — ★ 2089 (2089.0/day)</summary>
     <author><name>andrew-babo</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/fursonek/smooth</id>
-    <title>fursonek/smooth</title>
-    <link href="https://github.com/fursonek/smooth"/>
-    <updated>2026-12-29T15:32:21.000Z</updated>
-    <published>2026-12-24T22:29:12.000Z</published>
-    <summary>A bar, home panel, Start and window switcher for Windows 11, written in Rust — ★ 11994 (1777.5/day)</summary>
-    <author><name>fursonek</name></author>
   </entry>
   <entry>
     <id>https://github.com/constantterm/gln</id>
@@ -30,35 +21,35 @@
     <link href="https://github.com/constantterm/gln"/>
     <updated>2026-12-29T06:49:31.000Z</updated>
     <published>2026-12-29T06:10:22.000Z</published>
-    <summary>No description. — ★ 1290 (1290.0/day)</summary>
+    <summary>No description. — ★ 1574 (1574.0/day)</summary>
     <author><name>constantterm</name></author>
   </entry>
   <entry>
-    <id>https://github.com/anomalyco/bloodshot</id>
-    <title>anomalyco/bloodshot</title>
-    <link href="https://github.com/anomalyco/bloodshot"/>
-    <updated>2026-12-29T23:28:42.000Z</updated>
-    <published>2026-12-25T22:13:37.000Z</published>
-    <summary>A code-first film studio written in Blood — ★ 6831 (1238.5/day)</summary>
-    <author><name>anomalyco</name></author>
+    <id>https://github.com/fursonek/smooth</id>
+    <title>fursonek/smooth</title>
+    <link href="https://github.com/fursonek/smooth"/>
+    <updated>2026-12-29T15:32:21.000Z</updated>
+    <published>2026-12-24T22:29:12.000Z</published>
+    <summary>A bar, home panel, Start and window switcher for Windows 11, written in Rust — ★ 12221 (1554.3/day)</summary>
+    <author><name>fursonek</name></author>
   </entry>
   <entry>
     <id>https://github.com/zhinea/tinydroid</id>
     <title>zhinea/tinydroid</title>
     <link href="https://github.com/zhinea/tinydroid"/>
-    <updated>2026-12-29T16:33:35.000Z</updated>
+    <updated>2026-12-30T03:24:51.000Z</updated>
     <published>2026-12-28T04:20:34.000Z</published>
-    <summary>An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. — ★ 2204 (1225.2/day)</summary>
+    <summary>An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. — ★ 2515 (1272.9/day)</summary>
     <author><name>zhinea</name></author>
   </entry>
   <entry>
-    <id>https://github.com/LiteLoaderCC/LiteloaderCC</id>
-    <title>LiteLoaderCC/LiteloaderCC</title>
-    <link href="https://github.com/LiteLoaderCC/LiteloaderCC"/>
-    <updated>2026-12-29T13:40:13.000Z</updated>
-    <published>2026-12-23T04:35:10.000Z</published>
-    <summary>轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ — ★ 3096 (1131.4/day)</summary>
-    <author><name>LiteLoaderCC</name></author>
+    <id>https://github.com/anomalyco/bloodshot</id>
+    <title>anomalyco/bloodshot</title>
+    <link href="https://github.com/anomalyco/bloodshot"/>
+    <updated>2026-12-30T03:38:35.000Z</updated>
+    <published>2026-12-25T22:13:37.000Z</published>
+    <summary>A code-first film studio written in Blood — ★ 6981 (1184.3/day)</summary>
+    <author><name>anomalyco</name></author>
   </entry>
   <entry>
     <id>https://github.com/FogTsuchikage/Lossless-Scaling-Desktop</id>
@@ -70,31 +61,40 @@
     <author><name>FogTsuchikage</name></author>
   </entry>
   <entry>
+    <id>https://github.com/NarYuki/Droidmony</id>
+    <title>NarYuki/Droidmony</title>
+    <link href="https://github.com/NarYuki/Droidmony"/>
+    <updated>2026-12-30T03:40:47.000Z</updated>
+    <published>2026-12-28T08:05:24.000Z</published>
+    <summary>HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root — ★ 1707 (938.1/day)</summary>
+    <author><name>NarYuki</name></author>
+  </entry>
+  <entry>
     <id>https://github.com/context-dot-dev/blood-browser</id>
     <title>context-dot-dev/blood-browser</title>
     <link href="https://github.com/context-dot-dev/blood-browser"/>
     <updated>2026-12-29T17:21:50.000Z</updated>
     <published>2026-12-25T22:36:33.000Z</published>
-    <summary>A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file — ★ 4937 (901.1/day)</summary>
+    <summary>A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file — ★ 5011 (773.7/day)</summary>
     <author><name>context-dot-dev</name></author>
   </entry>
   <entry>
-    <id>https://github.com/NarYuki/Droidmony</id>
-    <title>NarYuki/Droidmony</title>
-    <link href="https://github.com/NarYuki/Droidmony"/>
-    <updated>2026-12-29T23:15:16.000Z</updated>
-    <published>2026-12-28T08:05:24.000Z</published>
-    <summary>HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root — ★ 1446 (880.3/day)</summary>
-    <author><name>NarYuki</name></author>
+    <id>https://github.com/everettjf/PocketNT</id>
+    <title>everettjf/PocketNT</title>
+    <link href="https://github.com/everettjf/PocketNT"/>
+    <updated>2026-12-30T02:28:55.000Z</updated>
+    <published>2026-12-26T01:02:34.000Z</published>
+    <summary>Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows&#39; own translator. A user-mode NT kernel. — ★ 2539 (750.3/day)</summary>
+    <author><name>everettjf</name></author>
   </entry>
   <entry>
-    <id>https://github.com/yetone/alma</id>
-    <title>yetone/alma</title>
-    <link href="https://github.com/yetone/alma"/>
-    <updated>2026-12-29T21:33:59.000Z</updated>
-    <published>2026-12-24T12:09:19.000Z</published>
-    <summary>AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android — ★ 8030 (616.7/day)</summary>
-    <author><name>yetone</name></author>
+    <id>https://github.com/LiteLoaderCC/LiteloaderCC</id>
+    <title>LiteLoaderCC/LiteloaderCC</title>
+    <link href="https://github.com/LiteLoaderCC/LiteloaderCC"/>
+    <updated>2026-12-29T13:40:13.000Z</updated>
+    <published>2026-12-23T04:35:10.000Z</published>
+    <summary>轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ — ★ 3158 (695.9/day)</summary>
+    <author><name>LiteLoaderCC</name></author>
   </entry>
   <entry>
     <id>https://github.com/Hyori14/Test</id>
@@ -102,62 +102,8 @@
     <link href="https://github.com/Hyori14/Test"/>
     <updated>2026-12-29T09:18:27.000Z</updated>
     <published>2026-12-29T09:18:25.000Z</published>
-    <summary>No description. — ★ 613 (613.0/day)</summary>
+    <summary>No description. — ★ 669 (669.0/day)</summary>
     <author><name>Hyori14</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/everettjf/PocketNT</id>
-    <title>everettjf/PocketNT</title>
-    <link href="https://github.com/everettjf/PocketNT"/>
-    <updated>2026-12-29T22:38:54.000Z</updated>
-    <published>2026-12-26T01:02:34.000Z</published>
-    <summary>Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows&#39; own translator. A user-mode NT kernel. — ★ 2375 (580.9/day)</summary>
-    <author><name>everettjf</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/anomalyco/switchblade</id>
-    <title>anomalyco/switchblade</title>
-    <link href="https://github.com/anomalyco/switchblade"/>
-    <updated>2026-12-29T23:23:45.000Z</updated>
-    <published>2026-12-28T21:47:40.000Z</published>
-    <summary>A native keyboard launcher for macOS, Windows, and Linux, written in Blood. — ★ 540 (503.9/day)</summary>
-    <author><name>anomalyco</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/21ar/open-ui</id>
-    <title>21ar/open-ui</title>
-    <link href="https://github.com/21ar/open-ui"/>
-    <updated>2026-12-28T22:38:26.000Z</updated>
-    <published>2026-12-21T06:15:06.000Z</published>
-    <summary>A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. — ★ 6376 (487.4/day)</summary>
-    <author><name>21ar</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/canaone-ca/canada-one</id>
-    <title>canaone-ca/canada-one</title>
-    <link href="https://github.com/canaone-ca/canada-one"/>
-    <updated>2026-12-29T07:11:51.000Z</updated>
-    <published>2026-12-24T10:10:00.000Z</published>
-    <summary>Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services. — ★ 1956 (486.4/day)</summary>
-    <author><name>canaone-ca</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/SandAI-org/MAGI-2</id>
-    <title>SandAI-org/MAGI-2</title>
-    <link href="https://github.com/SandAI-org/MAGI-2"/>
-    <updated>2026-12-29T03:48:39.000Z</updated>
-    <published>2026-12-28T14:07:39.000Z</published>
-    <summary>Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V) — ★ 657 (472.3/day)</summary>
-    <author><name>SandAI-org</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/EddizEge/nobody</id>
-    <title>EddizEge/nobody</title>
-    <link href="https://github.com/EddizEge/nobody"/>
-    <updated>2026-12-28T08:20:02.000Z</updated>
-    <published>2026-12-27T20:51:38.000Z</published>
-    <summary>A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans. — ★ 941 (445.8/day)</summary>
-    <author><name>EddizEge</name></author>
   </entry>
   <entry>
     <id>https://github.com/thom-heinrich/piratecontextprotocol</id>
@@ -165,34 +111,88 @@
     <link href="https://github.com/thom-heinrich/piratecontextprotocol"/>
     <updated>2026-12-29T19:00:36.000Z</updated>
     <published>2026-12-20T12:23:43.000Z</published>
-    <summary>New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That&#39;s the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich. — ★ 1950 (394.5/day)</summary>
+    <summary>New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That&#39;s the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich. — ★ 1973 (610.3/day)</summary>
     <author><name>thom-heinrich</name></author>
   </entry>
   <entry>
-    <id>https://github.com/farrashaykar/not-just-x</id>
-    <title>farrashaykar/not-just-x</title>
-    <link href="https://github.com/farrashaykar/not-just-x"/>
-    <updated>2026-12-29T17:59:56.000Z</updated>
-    <published>2026-12-28T07:09:24.000Z</published>
-    <summary>Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required. — ★ 659 (391.9/day)</summary>
-    <author><name>farrashaykar</name></author>
+    <id>https://github.com/anomalyco/switchblade</id>
+    <title>anomalyco/switchblade</title>
+    <link href="https://github.com/anomalyco/switchblade"/>
+    <updated>2026-12-30T03:42:34.000Z</updated>
+    <published>2026-12-28T21:47:40.000Z</published>
+    <summary>A native keyboard launcher for macOS, Windows, and Linux, written in Blood. — ★ 590 (472.5/day)</summary>
+    <author><name>anomalyco</name></author>
   </entry>
   <entry>
-    <id>https://github.com/AgentlyLabs/OpenFactory</id>
-    <title>AgentlyLabs/OpenFactory</title>
-    <link href="https://github.com/AgentlyLabs/OpenFactory"/>
-    <updated>2026-12-29T22:54:13.000Z</updated>
-    <published>2026-12-24T15:28:49.000Z</published>
-    <summary>The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions. — ★ 1164 (367.2/day)</summary>
-    <author><name>AgentlyLabs</name></author>
+    <id>https://github.com/SandAI-org/MAGI-2</id>
+    <title>SandAI-org/MAGI-2</title>
+    <link href="https://github.com/SandAI-org/MAGI-2"/>
+    <updated>2026-12-29T03:48:39.000Z</updated>
+    <published>2026-12-28T14:07:39.000Z</published>
+    <summary>Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V) — ★ 690 (440.0/day)</summary>
+    <author><name>SandAI-org</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/AliSharjeell/BUADive</id>
+    <title>AliSharjeell/BUADive</title>
+    <link href="https://github.com/AliSharjeell/BUADive"/>
+    <updated>2026-12-29T23:44:34.000Z</updated>
+    <published>2026-12-25T15:26:17.000Z</published>
+    <summary>Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task — ★ 1032 (408.0/day)</summary>
+    <author><name>AliSharjeell</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/EddizEge/nobody</id>
+    <title>EddizEge/nobody</title>
+    <link href="https://github.com/EddizEge/nobody"/>
+    <updated>2026-12-28T08:20:02.000Z</updated>
+    <published>2026-12-27T20:51:38.000Z</published>
+    <summary>A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans. — ★ 992 (392.5/day)</summary>
+    <author><name>EddizEge</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/yetone/alma</id>
+    <title>yetone/alma</title>
+    <link href="https://github.com/yetone/alma"/>
+    <updated>2026-12-30T01:26:34.000Z</updated>
+    <published>2026-12-24T12:09:19.000Z</published>
+    <summary>AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android — ★ 8089 (388.1/day)</summary>
+    <author><name>yetone</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/21ar/open-ui</id>
+    <title>21ar/open-ui</title>
+    <link href="https://github.com/21ar/open-ui"/>
+    <updated>2026-12-28T22:38:26.000Z</updated>
+    <published>2026-12-21T06:15:06.000Z</published>
+    <summary>A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers. — ★ 6407 (377.8/day)</summary>
+    <author><name>21ar</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Bndrwe/bob</id>
+    <title>Bndrwe/bob</title>
+    <link href="https://github.com/Bndrwe/bob"/>
+    <updated>2026-12-30T00:40:23.000Z</updated>
+    <published>2026-12-18T20:56:48.000Z</published>
+    <summary>A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. — ★ 4999 (370.0/day)</summary>
+    <author><name>Bndrwe</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/every-app/openhawk</id>
+    <title>every-app/openhawk</title>
+    <link href="https://github.com/every-app/openhawk"/>
+    <updated>2026-12-30T03:20:16.000Z</updated>
+    <published>2026-12-28T18:16:03.000Z</published>
+    <summary>The PostHog alternative that&#39;s 10x cheaper, 10x easier to self-host, and 100% open source. — ★ 512 (366.9/day)</summary>
+    <author><name>every-app</name></author>
   </entry>
   <entry>
     <id>https://github.com/WindySha/WinDroid</id>
     <title>WindySha/WinDroid</title>
     <link href="https://github.com/WindySha/WinDroid"/>
-    <updated>2026-12-29T22:56:34.000Z</updated>
+    <updated>2026-12-30T01:46:24.000Z</updated>
     <published>2026-12-28T08:46:30.000Z</published>
-    <summary>Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine. — ★ 513 (317.8/day)</summary>
+    <summary>Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine. — ★ 612 (341.7/day)</summary>
     <author><name>WindySha</name></author>
   </entry>
   <entry>
@@ -201,7 +201,7 @@
     <link href="https://github.com/the-shop/mitnc"/>
     <updated>2026-12-28T10:53:04.000Z</updated>
     <published>2026-12-19T13:24:49.000Z</published>
-    <summary>MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating — ★ 26100 (316.7/day)</summary>
+    <summary>MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating — ★ 26137 (291.3/day)</summary>
     <author><name>the-shop</name></author>
   </entry>
   <entry>
@@ -210,26 +210,26 @@
     <link href="https://github.com/anthropics/rattle"/>
     <updated>2026-12-17T18:59:46.000Z</updated>
     <published>2026-12-17T15:10:54.000Z</published>
-    <summary>No description. — ★ 34350 (288.4/day)</summary>
+    <summary>No description. — ★ 34386 (275.8/day)</summary>
     <author><name>anthropics</name></author>
   </entry>
   <entry>
-    <id>https://github.com/Bndrwe/bob</id>
-    <title>Bndrwe/bob</title>
-    <link href="https://github.com/Bndrwe/bob"/>
-    <updated>2026-12-28T07:53:12.000Z</updated>
-    <published>2026-12-18T20:56:48.000Z</published>
-    <summary>A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. — ★ 4932 (279.8/day)</summary>
-    <author><name>Bndrwe</name></author>
+    <id>https://github.com/realMatthewhsu/folkbench-mcp</id>
+    <title>realMatthewhsu/folkbench-mcp</title>
+    <link href="https://github.com/realMatthewhsu/folkbench-mcp"/>
+    <updated>2026-12-29T16:50:53.000Z</updated>
+    <published>2026-12-22T10:16:06.000Z</published>
+    <summary>Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。 — ★ 876 (268.8/day)</summary>
+    <author><name>realMatthewhsu</name></author>
   </entry>
   <entry>
-    <id>https://github.com/brocketdesign/cat-cursor</id>
-    <title>brocketdesign/cat-cursor</title>
-    <link href="https://github.com/brocketdesign/cat-cursor"/>
-    <updated>2026-12-26T07:49:31.000Z</updated>
-    <published>2026-12-25T02:53:11.000Z</published>
-    <summary>Your Mac&#39;s pointer, replaced by an animated cat (or fox, or bunny). Make your own style. — ★ 1636 (271.8/day)</summary>
-    <author><name>brocketdesign</name></author>
+    <id>https://github.com/AgentlyLabs/OpenFactory</id>
+    <title>AgentlyLabs/OpenFactory</title>
+    <link href="https://github.com/AgentlyLabs/OpenFactory"/>
+    <updated>2026-12-30T02:31:26.000Z</updated>
+    <published>2026-12-24T15:28:49.000Z</published>
+    <summary>The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions. — ★ 1201 (266.3/day)</summary>
+    <author><name>AgentlyLabs</name></author>
   </entry>
   <entry>
     <id>https://github.com/andrewtdiz/anime-pilot</id>
@@ -237,43 +237,43 @@
     <link href="https://github.com/andrewtdiz/anime-pilot"/>
     <updated>2026-12-26T04:18:55.000Z</updated>
     <published>2026-12-26T03:51:49.000Z</published>
-    <summary>An anime character built from code in Clay Engine — ★ 1098 (260.6/day)</summary>
+    <summary>An anime character built from code in Clay Engine — ★ 1126 (233.4/day)</summary>
     <author><name>andrewtdiz</name></author>
   </entry>
   <entry>
-    <id>https://github.com/rysana-os/ftlc</id>
-    <title>rysana-os/ftlc</title>
-    <link href="https://github.com/rysana-os/ftlc"/>
-    <updated>2026-12-29T14:02:16.000Z</updated>
-    <published>2026-12-25T16:00:50.000Z</published>
-    <summary>FTLC is a C and C++ compiler — ★ 2052 (243.5/day)</summary>
-    <author><name>rysana-os</name></author>
+    <id>https://github.com/pandaJS404/ViewRS</id>
+    <title>pandaJS404/ViewRS</title>
+    <link href="https://github.com/pandaJS404/ViewRS"/>
+    <updated>2026-12-30T03:29:28.000Z</updated>
+    <published>2026-12-20T10:46:49.000Z</published>
+    <summary>纯原生极简 GPU 加速跨平台图片查看器 | Fast, minimalist GPU-accelerated image viewer (Rust + GPUI, MIT, ~7 MB installer / ~21 MB unpacked, 30 MB RAM, SVG/JXL, EXIF/AI metadata, crop/convert/print) — ★ 714 (182.4/day)</summary>
+    <author><name>pandaJS404</name></author>
   </entry>
   <entry>
-    <id>https://github.com/devzeroo/PacketTriage</id>
-    <title>devzeroo/PacketTriage</title>
-    <link href="https://github.com/devzeroo/PacketTriage"/>
-    <updated>2026-12-28T02:05:03.000Z</updated>
-    <published>2026-12-23T17:13:21.000Z</published>
-    <summary>See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser. — ★ 1060 (233.9/day)</summary>
-    <author><name>devzeroo</name></author>
+    <id>https://github.com/elsyegvirre/TokenPulse</id>
+    <title>elsyegvirre/TokenPulse</title>
+    <link href="https://github.com/elsyegvirre/TokenPulse"/>
+    <updated>2026-12-29T12:17:46.000Z</updated>
+    <published>2026-12-29T11:58:24.000Z</published>
+    <summary>System tray kill-switch &amp; real-time cost tracker for AI APIs and local agents. Stop runaway scripts from draining your wallet. — ★ 179 (179.0/day)</summary>
+    <author><name>elsyegvirre</name></author>
   </entry>
   <entry>
-    <id>https://github.com/AliSharjeell/BUADive</id>
-    <title>AliSharjeell/BUADive</title>
-    <link href="https://github.com/AliSharjeell/BUADive"/>
-    <updated>2026-12-29T22:55:45.000Z</updated>
-    <published>2026-12-25T15:26:17.000Z</published>
-    <summary>Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task — ★ 983 (226.7/day)</summary>
-    <author><name>AliSharjeell</name></author>
+    <id>https://github.com/elsyegvirre/ClipBrain</id>
+    <title>elsyegvirre/ClipBrain</title>
+    <link href="https://github.com/elsyegvirre/ClipBrain"/>
+    <updated>2026-12-29T12:17:26.000Z</updated>
+    <published>2026-12-29T12:10:09.000Z</published>
+    <summary>AI-powered clipboard manager that runs 100% locally. Fix grammar, extract data, translate, and format text with one hotkey. — ★ 175 (175.0/day)</summary>
+    <author><name>elsyegvirre</name></author>
   </entry>
   <entry>
-    <id>https://github.com/saieno/FF6-HD2D</id>
-    <title>saieno/FF6-HD2D</title>
-    <link href="https://github.com/saieno/FF6-HD2D"/>
-    <updated>2026-12-27T05:57:34.000Z</updated>
-    <published>2026-12-26T19:43:08.000Z</published>
-    <summary>Unofficial HD-2D player for Final Fantasy VI on SNES. Windows and Linux downloads, release notes and bug reports. Requires your own ROM. — ★ 673 (213.1/day)</summary>
-    <author><name>saieno</name></author>
+    <id>https://github.com/brocketdesign/cat-cursor</id>
+    <title>brocketdesign/cat-cursor</title>
+    <link href="https://github.com/brocketdesign/cat-cursor"/>
+    <updated>2026-12-26T07:49:31.000Z</updated>
+    <published>2026-12-25T02:53:11.000Z</published>
+    <summary>Your Mac&#39;s pointer, replaced by an animated cat (or fox, or bunny). Make your own style. — ★ 1663 (173.8/day)</summary>
+    <author><name>brocketdesign</name></author>
   </entry>
 </feed>
