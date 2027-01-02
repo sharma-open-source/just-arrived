@@ -5,114 +5,33 @@
   <link href="https://sharma-open-source.github.io/just-arrived/feed.xml" rel="self"/>
   <link href="https://sharma-open-source.github.io/just-arrived/"/>
   <id>https://sharma-open-source.github.io/just-arrived/</id>
-  <updated>2027-01-02T10:49:03.522Z</updated>
-  <entry>
-    <id>https://github.com/DeadInternetStudios/wet-pixels</id>
-    <title>DeadInternetStudios/wet-pixels</title>
-    <link href="https://github.com/DeadInternetStudios/wet-pixels"/>
-    <updated>2027-01-02T10:18:36.000Z</updated>
-    <published>2026-12-30T17:21:59.000Z</published>
-    <summary>Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. — ★ 5740 (1394.5/day)</summary>
-    <author><name>DeadInternetStudios</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/fursonek/smooth</id>
-    <title>fursonek/smooth</title>
-    <link href="https://github.com/fursonek/smooth"/>
-    <updated>2027-01-01T20:32:32.000Z</updated>
-    <published>2026-12-24T22:29:12.000Z</published>
-    <summary>A bar, home panel, Start and window switcher for Windows 11, written in Rust — ★ 16014 (1261.4/day)</summary>
-    <author><name>fursonek</name></author>
-  </entry>
+  <updated>2027-01-02T17:25:09.385Z</updated>
   <entry>
     <id>https://github.com/Momentumicompact/Lossless-Scaling-Desktop</id>
     <title>Momentumicompact/Lossless-Scaling-Desktop</title>
     <link href="https://github.com/Momentumicompact/Lossless-Scaling-Desktop"/>
     <updated>2027-01-01T22:47:49.000Z</updated>
     <published>2027-01-01T22:44:30.000Z</published>
-    <summary>Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — ★ 1150 (1150.0/day)</summary>
+    <summary>Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — ★ 1520 (1520.0/day)</summary>
     <author><name>Momentumicompact</name></author>
   </entry>
   <entry>
-    <id>https://github.com/mino-minomushi/NatuPy</id>
-    <title>mino-minomushi/NatuPy</title>
-    <link href="https://github.com/mino-minomushi/NatuPy"/>
-    <updated>2027-01-02T08:26:19.000Z</updated>
-    <published>2026-12-29T07:20:14.000Z</published>
-    <summary>自然な乳揺れを、科学する。Natural Breast Motion Physics in Python — ★ 2833 (1104.3/day)</summary>
-    <author><name>mino-minomushi</name></author>
+    <id>https://github.com/fursonek/smooth</id>
+    <title>fursonek/smooth</title>
+    <link href="https://github.com/fursonek/smooth"/>
+    <updated>2027-01-02T15:43:29.000Z</updated>
+    <published>2026-12-24T22:29:12.000Z</published>
+    <summary>A bar, home panel, Start and window switcher for Windows 11, written in Rust — ★ 16519 (1353.0/day)</summary>
+    <author><name>fursonek</name></author>
   </entry>
   <entry>
-    <id>https://github.com/colombo-77/Trapman</id>
-    <title>colombo-77/Trapman</title>
-    <link href="https://github.com/colombo-77/Trapman"/>
-    <updated>2027-01-02T09:19:23.000Z</updated>
-    <published>2026-12-28T20:59:58.000Z</published>
-    <summary>Endless honeypot maze for AI attack agents — ★ 2836 (1091.2/day)</summary>
-    <author><name>colombo-77</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/anomalyco/bleed</id>
-    <title>anomalyco/bleed</title>
-    <link href="https://github.com/anomalyco/bleed"/>
-    <updated>2027-01-02T08:31:55.000Z</updated>
-    <published>2026-12-29T14:47:44.000Z</published>
-    <summary>A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account. — ★ 2386 (1051.2/day)</summary>
-    <author><name>anomalyco</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/zhinea/tinydroid</id>
-    <title>zhinea/tinydroid</title>
-    <link href="https://github.com/zhinea/tinydroid"/>
-    <updated>2027-01-02T10:31:32.000Z</updated>
-    <published>2026-12-28T04:20:34.000Z</published>
-    <summary>An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. — ★ 5834 (1041.5/day)</summary>
-    <author><name>zhinea</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/everettjf/PocketNT</id>
-    <title>everettjf/PocketNT</title>
-    <link href="https://github.com/everettjf/PocketNT"/>
-    <updated>2027-01-02T10:28:50.000Z</updated>
-    <published>2026-12-26T01:02:34.000Z</published>
-    <summary>Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows&#39; own translator. A user-mode NT kernel. — ★ 5644 (974.7/day)</summary>
-    <author><name>everettjf</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/destacalestari56/wan-motion-review</id>
-    <title>destacalestari56/wan-motion-review</title>
-    <link href="https://github.com/destacalestari56/wan-motion-review"/>
-    <updated>2026-12-31T20:57:52.000Z</updated>
-    <published>2026-12-31T20:57:16.000Z</published>
-    <summary>Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/ — ★ 1444 (915.3/day)</summary>
-    <author><name>destacalestari56</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/yasirnoori/unslop-dashboard</id>
-    <title>yasirnoori/unslop-dashboard</title>
-    <link href="https://github.com/yasirnoori/unslop-dashboard"/>
-    <updated>2026-12-31T07:13:43.000Z</updated>
-    <published>2026-12-31T07:01:02.000Z</published>
-    <summary>A Claude skill that turns a vibecoded dashboard into one that looks designed. — ★ 1573 (893.3/day)</summary>
-    <author><name>yasirnoori</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/achimala/superdream</id>
-    <title>achimala/superdream</title>
-    <link href="https://github.com/achimala/superdream"/>
-    <updated>2027-01-02T08:28:27.000Z</updated>
-    <published>2027-01-01T05:02:37.000Z</published>
-    <summary>An iOS emulator that gives classic games modern graphics. — ★ 1049 (845.6/day)</summary>
-    <author><name>achimala</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/koalabrezo/ValEngine</id>
-    <title>koalabrezo/ValEngine</title>
-    <link href="https://github.com/koalabrezo/ValEngine"/>
-    <updated>2027-01-02T06:01:45.000Z</updated>
-    <published>2027-01-01T03:20:58.000Z</published>
-    <summary>Free, open-source, fan-made VALORANT trainer with its own engine. — ★ 1096 (835.9/day)</summary>
-    <author><name>koalabrezo</name></author>
+    <id>https://github.com/DeadInternetStudios/wet-pixels</id>
+    <title>DeadInternetStudios/wet-pixels</title>
+    <link href="https://github.com/DeadInternetStudios/wet-pixels"/>
+    <updated>2027-01-02T13:22:54.000Z</updated>
+    <published>2026-12-30T17:21:59.000Z</published>
+    <summary>Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. — ★ 5966 (1303.2/day)</summary>
+    <author><name>DeadInternetStudios</name></author>
   </entry>
   <entry>
     <id>https://github.com/indahcajames65/wan-video-cost-comparison</id>
@@ -120,8 +39,107 @@
     <link href="https://github.com/indahcajames65/wan-video-cost-comparison"/>
     <updated>2026-12-31T20:45:16.000Z</updated>
     <published>2026-12-31T20:44:38.000Z</published>
-    <summary>Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second.  — ★ 1369 (801.7/day)</summary>
+    <summary>Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second.  — ★ 2244 (1180.9/day)</summary>
     <author><name>indahcajames65</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/colombo-77/Trapman</id>
+    <title>colombo-77/Trapman</title>
+    <link href="https://github.com/colombo-77/Trapman"/>
+    <updated>2027-01-02T09:19:23.000Z</updated>
+    <published>2026-12-28T20:59:58.000Z</published>
+    <summary>Endless honeypot maze for AI attack agents — ★ 3245 (1154.3/day)</summary>
+    <author><name>colombo-77</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/zhinea/tinydroid</id>
+    <title>zhinea/tinydroid</title>
+    <link href="https://github.com/zhinea/tinydroid"/>
+    <updated>2027-01-02T16:43:26.000Z</updated>
+    <published>2026-12-28T04:20:34.000Z</published>
+    <summary>An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. — ★ 6118 (1040.1/day)</summary>
+    <author><name>zhinea</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/anomalyco/bleed</id>
+    <title>anomalyco/bleed</title>
+    <link href="https://github.com/anomalyco/bleed"/>
+    <updated>2027-01-02T16:06:42.000Z</updated>
+    <published>2026-12-29T14:47:44.000Z</published>
+    <summary>A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account. — ★ 2640 (1030.8/day)</summary>
+    <author><name>anomalyco</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/mino-minomushi/NatuPy</id>
+    <title>mino-minomushi/NatuPy</title>
+    <link href="https://github.com/mino-minomushi/NatuPy"/>
+    <updated>2027-01-02T08:26:19.000Z</updated>
+    <published>2026-12-29T07:20:14.000Z</published>
+    <summary>自然な乳揺れを、科学する。Natural Breast Motion Physics in Python — ★ 2979 (1012.9/day)</summary>
+    <author><name>mino-minomushi</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/everettjf/PocketNT</id>
+    <title>everettjf/PocketNT</title>
+    <link href="https://github.com/everettjf/PocketNT"/>
+    <updated>2027-01-02T17:18:13.000Z</updated>
+    <published>2026-12-26T01:02:34.000Z</published>
+    <summary>Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows&#39; own translator. A user-mode NT kernel. — ★ 5966 (1005.9/day)</summary>
+    <author><name>everettjf</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/chayanforyou/OpenScanner</id>
+    <title>chayanforyou/OpenScanner</title>
+    <link href="https://github.com/chayanforyou/OpenScanner"/>
+    <updated>2027-01-02T17:15:37.000Z</updated>
+    <published>2026-12-31T10:15:46.000Z</published>
+    <summary>A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads. — ★ 2192 (953.8/day)</summary>
+    <author><name>chayanforyou</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/yasirnoori/unslop-dashboard</id>
+    <title>yasirnoori/unslop-dashboard</title>
+    <link href="https://github.com/yasirnoori/unslop-dashboard"/>
+    <updated>2026-12-31T07:13:43.000Z</updated>
+    <published>2026-12-31T07:01:02.000Z</published>
+    <summary>A Claude skill that turns a vibecoded dashboard into one that looks designed. — ★ 1829 (899.3/day)</summary>
+    <author><name>yasirnoori</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/destacalestari56/wan-motion-review</id>
+    <title>destacalestari56/wan-motion-review</title>
+    <link href="https://github.com/destacalestari56/wan-motion-review"/>
+    <updated>2026-12-31T20:57:52.000Z</updated>
+    <published>2026-12-31T20:57:16.000Z</published>
+    <summary>Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/ — ★ 1625 (877.1/day)</summary>
+    <author><name>destacalestari56</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/koalabrezo/ValEngine</id>
+    <title>koalabrezo/ValEngine</title>
+    <link href="https://github.com/koalabrezo/ValEngine"/>
+    <updated>2027-01-02T17:17:11.000Z</updated>
+    <published>2027-01-01T03:20:58.000Z</published>
+    <summary>Free, open-source, fan-made VALORANT trainer with its own engine. — ★ 1343 (846.7/day)</summary>
+    <author><name>koalabrezo</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/RiteshwarDunzo/GTA-6-PC</id>
+    <title>RiteshwarDunzo/GTA-6-PC</title>
+    <link href="https://github.com/RiteshwarDunzo/GTA-6-PC"/>
+    <updated>2027-01-02T11:44:04.000Z</updated>
+    <published>2027-01-02T11:41:33.000Z</published>
+    <summary>VODKA is an open-source Direct3D 12 compatibility layer that runs your own Xbox Series build of GTA VI on Windows 10/11 with native mouse &amp; keyboard — ★ 811 (811.0/day)</summary>
+    <author><name>RiteshwarDunzo</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/achimala/superdream</id>
+    <title>achimala/superdream</title>
+    <link href="https://github.com/achimala/superdream"/>
+    <updated>2027-01-02T16:55:48.000Z</updated>
+    <published>2027-01-01T05:02:37.000Z</published>
+    <summary>An iOS emulator that gives classic games modern graphics. — ★ 1149 (758.1/day)</summary>
+    <author><name>achimala</name></author>
   </entry>
   <entry>
     <id>https://github.com/anomalyco/bloodshot</id>
@@ -129,8 +147,17 @@
     <link href="https://github.com/anomalyco/bloodshot"/>
     <updated>2027-01-01T22:29:50.000Z</updated>
     <published>2026-12-25T22:13:37.000Z</published>
-    <summary>A code-first film studio written in Blood — ★ 9371 (659.0/day)</summary>
+    <summary>A code-first film studio written in Blood — ★ 9668 (726.0/day)</summary>
     <author><name>anomalyco</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/34306/TrollStore3-Installer</id>
+    <title>34306/TrollStore3-Installer</title>
+    <link href="https://github.com/34306/TrollStore3-Installer"/>
+    <updated>2027-01-02T17:04:27.000Z</updated>
+    <published>2027-01-02T07:45:51.000Z</published>
+    <summary>random installer for trollstore3 — ★ 721 (721.0/day)</summary>
+    <author><name>34306</name></author>
   </entry>
   <entry>
     <id>https://github.com/Accio-org/SkyCUA</id>
@@ -138,34 +165,34 @@
     <link href="https://github.com/Accio-org/SkyCUA"/>
     <updated>2026-12-31T07:18:56.000Z</updated>
     <published>2026-12-30T15:14:54.000Z</published>
-    <summary>⚡ SkyCUA | Real-time computer use — act fast, think when needed. — ★ 1394 (495.1/day)</summary>
+    <summary>⚡ SkyCUA | Real-time computer use — act fast, think when needed. — ★ 1606 (519.7/day)</summary>
     <author><name>Accio-org</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/chayanforyou/OpenScanner</id>
-    <title>chayanforyou/OpenScanner</title>
-    <link href="https://github.com/chayanforyou/OpenScanner"/>
-    <updated>2027-01-02T09:34:32.000Z</updated>
-    <published>2026-12-31T10:15:46.000Z</published>
-    <summary>A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads. — ★ 994 (491.3/day)</summary>
-    <author><name>chayanforyou</name></author>
   </entry>
   <entry>
     <id>https://github.com/SenmuuuuW/dsh-Grind</id>
     <title>SenmuuuuW/dsh-Grind</title>
     <link href="https://github.com/SenmuuuuW/dsh-Grind"/>
-    <updated>2027-01-02T08:20:19.000Z</updated>
+    <updated>2027-01-02T13:06:13.000Z</updated>
     <published>2026-12-25T02:58:40.000Z</published>
-    <summary>DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。 — ★ 1487 (466.0/day)</summary>
+    <summary>DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。 — ★ 1617 (467.0/day)</summary>
     <author><name>SenmuuuuW</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/harshabuddala/bloodytube</id>
+    <title>harshabuddala/bloodytube</title>
+    <link href="https://github.com/harshabuddala/bloodytube"/>
+    <updated>2027-01-01T18:22:24.000Z</updated>
+    <published>2026-12-31T06:25:34.000Z</published>
+    <summary>YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. Written in Blood. — ★ 1090 (443.4/day)</summary>
+    <author><name>harshabuddala</name></author>
   </entry>
   <entry>
     <id>https://github.com/context-dot-dev/blood-browser</id>
     <title>context-dot-dev/blood-browser</title>
     <link href="https://github.com/context-dot-dev/blood-browser"/>
-    <updated>2027-01-02T10:45:05.000Z</updated>
+    <updated>2027-01-02T17:04:54.000Z</updated>
     <published>2026-12-25T22:36:33.000Z</published>
-    <summary>A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file — ★ 6504 (436.3/day)</summary>
+    <summary>A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file — ★ 6616 (431.7/day)</summary>
     <author><name>context-dot-dev</name></author>
   </entry>
   <entry>
@@ -174,106 +201,79 @@
     <link href="https://github.com/34306/jinsb"/>
     <updated>2027-01-02T10:24:27.000Z</updated>
     <published>2026-12-30T14:23:02.000Z</published>
-    <summary>a random injection tool for sb and apps — ★ 1473 (398.4/day)</summary>
+    <summary>a random injection tool for sb and apps — ★ 1584 (399.2/day)</summary>
     <author><name>34306</name></author>
   </entry>
   <entry>
     <id>https://github.com/NarYuki/Droidmony</id>
     <title>NarYuki/Droidmony</title>
     <link href="https://github.com/NarYuki/Droidmony"/>
-    <updated>2027-01-02T10:43:10.000Z</updated>
+    <updated>2027-01-02T16:58:43.000Z</updated>
     <published>2026-12-28T08:05:24.000Z</published>
-    <summary>HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root — ★ 3767 (370.9/day)</summary>
+    <summary>HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root — ★ 3869 (370.8/day)</summary>
     <author><name>NarYuki</name></author>
   </entry>
   <entry>
-    <id>https://github.com/harshabuddala/bloodytube</id>
-    <title>harshabuddala/bloodytube</title>
-    <link href="https://github.com/harshabuddala/bloodytube"/>
-    <updated>2027-01-01T18:22:24.000Z</updated>
-    <published>2026-12-31T06:25:34.000Z</published>
-    <summary>YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. Written in Blood. — ★ 792 (362.8/day)</summary>
-    <author><name>harshabuddala</name></author>
+    <id>https://github.com/enzoreael/freeside</id>
+    <title>enzoreael/freeside</title>
+    <link href="https://github.com/enzoreael/freeside"/>
+    <updated>2027-01-02T09:21:25.000Z</updated>
+    <published>2026-12-30T13:47:55.000Z</published>
+    <summary>On-device IPA signer and installer for iPhone, powered by lara-f2 / lara-nonce — ★ 991 (314.5/day)</summary>
+    <author><name>enzoreael</name></author>
+  </entry>
+  <entry>
+    <id>https://github.com/Angelydapeely56/Mystify</id>
+    <title>Angelydapeely56/Mystify</title>
+    <link href="https://github.com/Angelydapeely56/Mystify"/>
+    <updated>2027-01-02T16:12:51.000Z</updated>
+    <published>2026-12-24T15:17:01.000Z</published>
+    <summary>Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, and manage your queue with undo. — ★ 1388 (311.7/day)</summary>
+    <author><name>Angelydapeely56</name></author>
   </entry>
   <entry>
     <id>https://github.com/AliSharjeell/BUADive</id>
     <title>AliSharjeell/BUADive</title>
     <link href="https://github.com/AliSharjeell/BUADive"/>
-    <updated>2027-01-02T07:44:21.000Z</updated>
+    <updated>2027-01-02T16:50:59.000Z</updated>
     <published>2026-12-25T15:26:17.000Z</published>
-    <summary>an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task — ★ 1868 (298.5/day)</summary>
+    <summary>an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task — ★ 1952 (299.6/day)</summary>
     <author><name>AliSharjeell</name></author>
   </entry>
   <entry>
     <id>https://github.com/Dafenxz0/blooddesk</id>
     <title>Dafenxz0/blooddesk</title>
     <link href="https://github.com/Dafenxz0/blooddesk"/>
-    <updated>2027-01-02T03:03:00.000Z</updated>
+    <updated>2027-01-02T17:02:38.000Z</updated>
     <published>2026-12-26T23:14:01.000Z</published>
-    <summary>Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer. — ★ 1211 (288.8/day)</summary>
+    <summary>Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer. — ★ 1304 (296.7/day)</summary>
     <author><name>Dafenxz0</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/anomalyco/switchblade</id>
-    <title>anomalyco/switchblade</title>
-    <link href="https://github.com/anomalyco/switchblade"/>
-    <updated>2027-01-02T10:41:57.000Z</updated>
-    <published>2026-12-28T21:47:40.000Z</published>
-    <summary>A native keyboard launcher for macOS, Windows, and Linux, written in Blood. — ★ 1505 (282.6/day)</summary>
-    <author><name>anomalyco</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/Angelydapeely56/Mystify</id>
-    <title>Angelydapeely56/Mystify</title>
-    <link href="https://github.com/Angelydapeely56/Mystify"/>
-    <updated>2027-01-02T10:01:45.000Z</updated>
-    <published>2026-12-24T15:17:01.000Z</published>
-    <summary>Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, and manage your queue with undo. — ★ 1259 (281.9/day)</summary>
-    <author><name>Angelydapeely56</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/toyxyz/Anime-Character-AI-Guide</id>
-    <title>toyxyz/Anime-Character-AI-Guide</title>
-    <link href="https://github.com/toyxyz/Anime-Character-AI-Guide"/>
-    <updated>2026-12-31T22:32:48.000Z</updated>
-    <published>2026-12-30T08:02:13.000Z</published>
-    <summary>A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents. — ★ 920 (253.7/day)</summary>
-    <author><name>toyxyz</name></author>
   </entry>
   <entry>
     <id>https://github.com/iagoesteevezz/toysRust</id>
     <title>iagoesteevezz/toysRust</title>
     <link href="https://github.com/iagoesteevezz/toysRust"/>
-    <updated>2027-01-02T10:36:06.000Z</updated>
+    <updated>2027-01-02T17:22:15.000Z</updated>
     <published>2026-12-27T13:01:40.000Z</published>
-    <summary>A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process. — ★ 1485 (251.4/day)</summary>
+    <summary>A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process. — ★ 1824 (295.0/day)</summary>
     <author><name>iagoesteevezz</name></author>
   </entry>
   <entry>
-    <id>https://github.com/realMatthewhsu/folkbench-mcp</id>
-    <title>realMatthewhsu/folkbench-mcp</title>
-    <link href="https://github.com/realMatthewhsu/folkbench-mcp"/>
-    <updated>2026-12-29T16:50:53.000Z</updated>
-    <published>2026-12-22T10:16:06.000Z</published>
-    <summary>Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。 — ★ 1415 (246.1/day)</summary>
-    <author><name>realMatthewhsu</name></author>
+    <id>https://github.com/di404/lvdou-tts</id>
+    <title>di404/lvdou-tts</title>
+    <link href="https://github.com/di404/lvdou-tts"/>
+    <updated>2027-01-01T17:21:40.000Z</updated>
+    <published>2026-12-31T07:13:12.000Z</published>
+    <summary>绿豆 TTS — 89 KB 的中文神经网络语音合成，在浏览器里离线运行 — ★ 697 (287.4/day)</summary>
+    <author><name>di404</name></author>
   </entry>
   <entry>
-    <id>https://github.com/Zefan-Cai/LastKV</id>
-    <title>Zefan-Cai/LastKV</title>
-    <link href="https://github.com/Zefan-Cai/LastKV"/>
-    <updated>2027-01-02T08:31:56.000Z</updated>
-    <published>2026-12-30T04:50:30.000Z</published>
-    <summary>No description. — ★ 968 (199.9/day)</summary>
-    <author><name>Zefan-Cai</name></author>
-  </entry>
-  <entry>
-    <id>https://github.com/pingdotgg/t3os</id>
-    <title>pingdotgg/t3os</title>
-    <link href="https://github.com/pingdotgg/t3os"/>
-    <updated>2027-01-01T23:29:24.000Z</updated>
-    <published>2026-12-21T09:14:37.000Z</published>
-    <summary>An OS for your agents. Pretty sloppy. Early alpha. Be careful. — ★ 2416 (199.9/day)</summary>
-    <author><name>pingdotgg</name></author>
+    <id>https://github.com/anomalyco/switchblade</id>
+    <title>anomalyco/switchblade</title>
+    <link href="https://github.com/anomalyco/switchblade"/>
+    <updated>2027-01-02T17:01:37.000Z</updated>
+    <published>2026-12-28T21:47:40.000Z</published>
+    <summary>A native keyboard launcher for macOS, Windows, and Linux, written in Blood. — ★ 1568 (274.1/day)</summary>
+    <author><name>anomalyco</name></author>
   </entry>
 </feed>
